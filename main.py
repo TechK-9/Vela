@@ -721,7 +721,7 @@ def build_question(
     scored.sort(key=lambda item: (-item[0], rng.random()))
     # 检测词的全部义项都是正确答案，再混入干扰项；
     # 每个选项携带来源单词的词性，题目顶部不再显示检测词词性
-    pairs = _sense_pairs(target)
+    pairs = _meaning_pos_pairs(target)
     pairs += [(meaning, pos) for _score, meaning, pos in scored[:count]]
     rng.shuffle(pairs)
     return Question(
@@ -798,6 +798,11 @@ def _pos_badge(pos: str, *, size: float = 13) -> ft.Container:
 def _sense_pairs(word: Word) -> list[tuple[str, str]]:
     """返回单词的 [(词性, 义项)]；没有逐义项词性时用整体词性补齐。"""
     return [(sense.pos, sense.meaning) for sense in word.sense_list()]
+
+
+def _meaning_pos_pairs(word: Word) -> list[tuple[str, str]]:
+    """出题用的 [(义项, 词性)]，与 _sense_pairs 的字段顺序相反。"""
+    return [(sense.meaning, sense.pos) for sense in word.sense_list()]
 
 
 def _meaning_pos_text(word: Word) -> str:
@@ -2001,7 +2006,7 @@ class EnglishStudyApp:
                             used.add(meaning)
                             distractors.append((meaning, word.pos_for(meaning)))
                 self.rng.shuffle(distractors)
-                pairs = _sense_pairs(target)
+                pairs = _meaning_pos_pairs(target)
                 pairs += distractors[:3]
                 self.rng.shuffle(pairs)
                 return Question(
