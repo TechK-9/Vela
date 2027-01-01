@@ -77,8 +77,9 @@ English_study/
 
 在 [Releases](https://github.com/TechK-9/Vela/releases) 页面下载预编译版本，无需安装 Python 环境：
 
-- **Windows x64**：下载 `Vela-1.1.0-windows-x64.zip`，解压后双击 `Vela.exe`
-- **Linux x64**：下载 `Vela-1.1.0-linux-x64.tar.gz`，解压后执行 `./Vela`
+- **Windows x64**：下载 `Vela-1.1.1-windows-x64.exe` 直接双击运行，或下载 `Vela-1.1.1-windows-x64.zip` 解压后运行 `Vela.exe`
+- **Debian / Ubuntu x64**：下载 `Vela-1.1.1-linux-amd64.deb`，执行 `sudo dpkg -i Vela-1.1.1-linux-amd64.deb` 安装，之后在应用菜单里点「Vela 词帆」或命令行执行 `vela`
+- **其它 Linux x64**：下载 `Vela-1.1.1-linux-x64.tar.gz`，解压后执行 `./Vela`
 
 打包版本的数据保存在用户数据目录（Windows 为 `%APPDATA%\EnglishStudy`，Linux 为 `~/.local/share/english-study`），重新安装不会覆盖学习记录。各版本的更新内容见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
 
@@ -729,10 +730,11 @@ python main.py
 
 Windows 与 Linux 安装包由 GitHub Actions 自动构建，本地无需 Flutter 工具链与 Visual Studio。
 
-- 触发方式：推送 `v*` 标签（如 `v1.1.0`），或在 Actions 页手动运行 `Build packages`
+- 触发方式：推送 `v*` 标签（如 `v1.1.1`），或在 Actions 页手动运行 `Build packages`
 - 构建配置：`.github/workflows/build.yml`
 - 打包方式：`flet pack`（PyInstaller 路线），Windows 产出 `Vela.exe`，Linux 产出可执行文件 `Vela`
-- 产物命名：`Vela-<版本>-windows-x64.zip`、`Vela-<版本>-linux-x64.tar.gz`；推送标签时自动创建对应 Release
+- 产物命名：`Vela-<版本>-windows-x64.exe`、`Vela-<版本>-windows-x64.zip`、`Vela-<版本>-linux-amd64.deb`、`Vela-<版本>-linux-x64.tar.gz`；推送标签时自动创建对应 Release
+- Debian 包由 `packaging/build_deb.sh` 生成：程序安装到 `/opt/vela`，命令入口为 `/usr/bin/vela`，同时注册桌面菜单与图标
 
 PyInstaller 不支持交叉编译，因此 Windows 包在 `windows-latest` 上构建、Linux 包在 `ubuntu-22.04` 上构建，两条流水线并行执行。
 
@@ -747,6 +749,14 @@ python make_seed.py
 ```
 
 Windows 本机打包时把图标换成 `assets/icon.ico`，数据分隔符换成分号（`--add-data "assets;assets"`）。
+
+在 Linux 上继续生成 Debian 安装包（需要 `dpkg-deb`，Debian / Ubuntu 自带）：
+
+```bash
+bash packaging/build_deb.sh 1.1.1 dist
+```
+
+脚本会把 `dist/` 内容安装到 `/opt/vela`，并写入 `/usr/bin/vela` 启动脚本、`.desktop` 菜单项与 256x256 图标，依赖声明为 GTK3、libsecret 与 GStreamer 运行库。
 
 ### 打包后的数据存放
 

@@ -55,19 +55,24 @@ jobs:
             --distpath dist `
             --yes
 
-      - name: Package zip
+      - name: Package zip and exe
         shell: pwsh
         run: |
           if (-not (Test-Path "dist/Vela.exe")) { throw "未找到 dist/Vela.exe，打包失败" }
           $name = "Vela-$env:VERSION-windows-x64.zip"
           Compress-Archive -Path "dist/*" -DestinationPath $name
+          $exe = "Vela-$env:VERSION-windows-x64.exe"
+          Copy-Item "dist/Vela.exe" $exe
           "PACKAGE_NAME=$name" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "PACKAGE_EXE=$exe" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
           Get-ChildItem dist | Select-Object Name, Length
 
       - uses: actions/upload-artifact@v4
         with:
           name: windows-x64
-          path: ${{ env.PACKAGE_NAME }}
+          path: |
+            ${{ env.PACKAGE_NAME }}
+            ${{ env.PACKAGE_EXE }}
           if-no-files-found: error
 
   linux:
@@ -121,10 +126,19 @@ jobs:
           echo "PACKAGE_NAME=$name" >> "$GITHUB_ENV"
           ls -lh dist "$name"
 
+      - name: Build Debian package
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash packaging/build_deb.sh "${VERSION}" dist
+          echo "PACKAGE_DEB=Vela-${VERSION}-linux-amd64.deb" >> "$GITHUB_ENV"
+
       - uses: actions/upload-artifact@v4
         with:
           name: linux-x64
-          path: ${{ env.PACKAGE_NAME }}
+          path: |
+            ${{ env.PACKAGE_NAME }}
+            ${{ env.PACKAGE_DEB }}
           if-no-files-found: error
 
   release:
