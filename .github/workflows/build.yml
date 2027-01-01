@@ -12,6 +12,8 @@ permissions:
 env:
   FLET_VERSION: "1.0.3"
   PYTHON_VERSION: "3.12"
+  PYTHONUTF8: "1"
+  PYTHONIOENCODING: "utf-8"
 
 jobs:
   windows:
@@ -34,7 +36,7 @@ jobs:
         run: python make_seed.py
 
       - name: Build Windows package
-        run: flet build windows
+        run: flet build windows --yes
 
       - name: Package zip
         shell: pwsh
@@ -82,7 +84,7 @@ jobs:
         run: python make_seed.py
 
       - name: Build Linux package
-        run: flet build linux
+        run: flet build linux --yes
 
       - name: Package tar.gz
         shell: bash
