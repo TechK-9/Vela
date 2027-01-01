@@ -1,6 +1,6 @@
 [project]
 name = "english-study"
-version = "1.0.0"
+version = "1.1.0"
 description = "Vela 词帆 — 英语词汇记忆与间隔复习桌面应用"
 requires-python = ">=3.10"
 dependencies = ["flet==1.0.3"]
@@ -8,7 +8,7 @@ dependencies = ["flet==1.0.3"]
 [tool.flet]
 org = "com.englishstudy"
 product = "Vela"
-description = "Vela 词帆：词义选择 / 拼写 / 听音 / 语境辨义练习与间隔复习"
+description = "Vela 词帆：词义选择 / 看义选词 / 拼写 / 听音 / 语境辨义练习与间隔复习"
 copyright = "Copyright (c) 2026"
 icon_background = "#18AAF2"
 

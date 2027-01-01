@@ -77,8 +77,8 @@ English_study/
 
 在 [Releases](https://github.com/TechK-9/Vela/releases) 页面下载预编译版本，无需安装 Python 环境：
 
-- **Windows x64**：下载 `Vela-1.0.0-windows-x64.zip`，解压后双击 `Vela.exe`
-- **Linux x64**：下载 `Vela-1.0.0-linux-x64.tar.gz`，解压后执行 `./Vela`
+- **Windows x64**：下载 `Vela-1.1.0-windows-x64.zip`，解压后双击 `Vela.exe`
+- **Linux x64**：下载 `Vela-1.1.0-linux-x64.tar.gz`，解压后执行 `./Vela`
 
 打包版本的数据保存在用户数据目录（Windows 为 `%APPDATA%\EnglishStudy`，Linux 为 `~/.local/share/english-study`），重新安装不会覆盖学习记录。各版本的更新内容见 [RELEASE_NOTES.md](RELEASE_NOTES.md)。
 
@@ -729,7 +729,7 @@ python main.py
 
 Windows 与 Linux 安装包由 GitHub Actions 自动构建，本地无需 Flutter 工具链与 Visual Studio。
 
-- 触发方式：推送 `v*` 标签（如 `v1.0.0`），或在 Actions 页手动运行 `Build packages`
+- 触发方式：推送 `v*` 标签（如 `v1.1.0`），或在 Actions 页手动运行 `Build packages`
 - 构建配置：`.github/workflows/build.yml`
 - 打包方式：`flet pack`（PyInstaller 路线），Windows 产出 `Vela.exe`，Linux 产出可执行文件 `Vela`
 - 产物命名：`Vela-<版本>-windows-x64.zip`、`Vela-<版本>-linux-x64.tar.gz`；推送标签时自动创建对应 Release
