@@ -1043,9 +1043,35 @@ class EnglishStudyApp:
             horizontal_alignment=ft.CrossAxisAlignment.STRETCH,
         )
 
+    def _content_width(self) -> float:
+        """窗口较宽时内容区随之加宽，窄窗口保持原有宽度。"""
+        try:
+            page_width = float(self.page.width or 0)
+        except (TypeError, ValueError):
+            page_width = 0.0
+        if page_width <= 0:
+            return CONTENT_WIDTH
+        return max(CONTENT_WIDTH, min(page_width - 48, 1600))
+
+    def _recite_columns(self) -> int:
+        """按内容区宽度决定背单词列表的列数（1~3 列）。"""
+        available = self._content_width() - 2 * 18 - 12
+        return max(1, min(3, int(available // 420)))
+
+    def _on_page_resize(self, _event: Any = None) -> None:
+        """窗口尺寸变化导致列数变化时重排，避免只换宽度不换布局。"""
+        if self.view != "recite":
+            return
+        columns = self._recite_columns()
+        if columns == getattr(self, "_last_recite_columns", None):
+            return
+        self._last_recite_columns = columns
+        self.render()
+
     def mount(self) -> None:
         """把根容器挂到页面并渲染首屏。"""
         self.page.add(self.root)
+        self.page.on_resize = self._on_page_resize
         self.render()
 
     # -- 词库与范围 --------------------------------------------------------
@@ -2727,6 +2753,7 @@ class EnglishStudyApp:
     def render(self) -> None:
         """按当前视图重建整页内容。"""
         self.option_boxes = {}
+        self.root.width = self._content_width()
         controls: list[ft.Control] = [self._header()]
 
         if self.view == "quiz":
@@ -3570,51 +3597,81 @@ class EnglishStudyApp:
         )
         first_flex = 2 if meaning_hidden else 2
         second_flex = 5
-        header_bar = ft.Container(
-            bgcolor=NEUTRAL_BG,
-            border_radius=ft.BorderRadius.all(8),
-            padding=ft.Padding.symmetric(horizontal=10, vertical=8),
-            content=ft.Row(
-                controls=[
-                    ft.Container(
-                        expand=first_flex,
-                        content=_text(first_label, 11, MUTED, weight=ft.FontWeight.W_600),
-                    ),
-                    ft.Container(
-                        expand=second_flex,
-                        content=_text(
-                            second_label,
-                            11,
-                            MUTED,
-                            weight=ft.FontWeight.W_600,
+        def build_header() -> ft.Container:
+            """每列各建一份表头，避免同一控件被挂载多次。"""
+            return ft.Container(
+                bgcolor=NEUTRAL_BG,
+                border_radius=ft.BorderRadius.all(8),
+                padding=ft.Padding.symmetric(horizontal=10, vertical=8),
+                content=ft.Row(
+                    controls=[
+                        ft.Container(
+                            expand=first_flex,
+                            content=_text(first_label, 11, MUTED, weight=ft.FontWeight.W_600),
                         ),
-                    ),
-                ],
-                spacing=12,
-            ),
-        )
-        rows: list[ft.Control] = []
-        for index, word in enumerate(words):
-            if index > 0:
-                rows.append(ft.Container(height=1, bgcolor=BORDER))
-            rows.append(
-                self._recite_row(
-                    word,
-                    count_text,
-                    len(words),
-                    first_flex,
-                    second_flex,
+                        ft.Container(
+                            expand=second_flex,
+                            content=_text(
+                                second_label,
+                                11,
+                                MUTED,
+                                weight=ft.FontWeight.W_600,
+                            ),
+                        ),
+                    ],
+                    spacing=12,
+                ),
+            )
+
+        columns = self._recite_columns()
+        self._last_recite_columns = columns
+
+        def build_rows(subset: list[Word]) -> list[ft.Control]:
+            """生成一段词条行，行间用细分隔线衔接。"""
+            items: list[ft.Control] = []
+            for index, word in enumerate(subset):
+                if index > 0:
+                    items.append(ft.Container(height=1, bgcolor=BORDER))
+                items.append(
+                    self._recite_row(
+                        word,
+                        count_text,
+                        len(words),
+                        first_flex,
+                        second_flex,
+                        stacked=columns > 1,
+                    )
                 )
+            return items
+
+        if columns <= 1:
+            body: ft.Control = ft.Column(
+                controls=[build_header(), *build_rows(words)],
+                spacing=6,
+            )
+        else:
+            # 宽屏时按列排布，列内上下读、列间从左到右，词多时不必一直下滑
+            per_column = (len(words) + columns - 1) // columns
+            column_controls: list[ft.Control] = []
+            for index in range(columns):
+                chunk = words[index * per_column:(index + 1) * per_column]
+                if not chunk:
+                    continue
+                column_controls.append(
+                    ft.Column(
+                        controls=[build_header(), *build_rows(chunk)],
+                        spacing=6,
+                        expand=True,
+                    )
+                )
+            body = ft.Row(
+                controls=column_controls,
+                spacing=12,
+                vertical_alignment=ft.CrossAxisAlignment.START,
             )
         return [
             top_card,
-            _card(
-                ft.Column(
-                    controls=[header_bar, *rows],
-                    spacing=6,
-                ),
-                padding=18,
-            ),
+            _card(body, padding=18),
         ]
 
     def _toggle_recite_ext(self, _event: Any = None) -> None:
@@ -3646,12 +3703,18 @@ class EnglishStudyApp:
         total: int,
         word_flex: int,
         detail_flex: int,
+        stacked: bool = False,
     ) -> ft.Container:
-        """创建一行词条：一块可见内容与一块可点击切换遮盖的区域。"""
+        """创建一行词条：一块可见内容与一块可点击切换遮盖的区域。
+
+        stacked 为 True 时改为上下堆叠，用于宽屏多列布局，避免窄列把单词挤断。
+        """
         key = self._recite_key(word)
         meaning_hidden = self.recite_mask_mode == "meaning"
         box = ft.Container(ink=True,
-            expand=word_flex if not meaning_hidden else detail_flex,
+            expand=None if stacked else (
+                word_flex if not meaning_hidden else detail_flex
+            ),
             border_radius=ft.BorderRadius.all(10),
             padding=ft.Padding.symmetric(horizontal=14, vertical=10),
             on_click=None,
@@ -3730,7 +3793,7 @@ class EnglishStudyApp:
 
         if meaning_hidden:
             visible_word = ft.Container(
-                expand=word_flex,
+                expand=None if stacked else word_flex,
                 content=ft.Row(
                     controls=[
                         _text(
@@ -3746,24 +3809,33 @@ class EnglishStudyApp:
                     vertical_alignment=ft.CrossAxisAlignment.CENTER,
                 ),
             )
+            inner: ft.Control = (
+                ft.Column(
+                    controls=[visible_word, box],
+                    spacing=6,
+                    horizontal_alignment=ft.CrossAxisAlignment.STRETCH,
+                )
+                if stacked
+                else ft.Row(
+                    controls=[visible_word, box],
+                    spacing=12,
+                    vertical_alignment=ft.CrossAxisAlignment.CENTER,
+                )
+            )
             return self._wrap_recite_row_with_ext(
                 ft.Container(
                     padding=ft.Padding.symmetric(vertical=2),
-                    content=ft.Row(
-                        controls=[visible_word, box],
-                        spacing=12,
-                        vertical_alignment=ft.CrossAxisAlignment.CENTER,
-                    ),
+                    content=inner,
                 ),
                 word,
             )
 
         visible_meanings = ft.Container(
-            expand=detail_flex,
+            expand=None if stacked else detail_flex,
             content=ft.Column(
                 controls=[
                     _text(
-                        "、".join(word.meanings),
+                        _meaning_pos_text(word),
                         15,
                         INK,
                         weight=ft.FontWeight.BOLD,
@@ -3776,10 +3848,18 @@ class EnglishStudyApp:
         return self._wrap_recite_row_with_ext(
             ft.Container(
                 padding=ft.Padding.symmetric(vertical=2),
-                content=ft.Row(
-                    controls=[box, visible_meanings],
-                    spacing=12,
-                    vertical_alignment=ft.CrossAxisAlignment.CENTER,
+                content=(
+                    ft.Column(
+                        controls=[box, visible_meanings],
+                        spacing=6,
+                        horizontal_alignment=ft.CrossAxisAlignment.STRETCH,
+                    )
+                    if stacked
+                    else ft.Row(
+                        controls=[box, visible_meanings],
+                        spacing=12,
+                        vertical_alignment=ft.CrossAxisAlignment.CENTER,
+                    )
                 ),
             ),
             word,
