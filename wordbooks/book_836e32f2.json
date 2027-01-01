@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "buffet",
+      "pos": "n.",
+      "meanings": [
+        "连续猛击、打来打去",
+        "自助餐"
+      ]
+    },
+    {
+      "word": "cloth",
+      "pos": "n.",
+      "meanings": [
+        "（一块）布、织物、布料"
+      ]
+    },
+    {
+      "word": "edge",
+      "pos": "vt./vi.",
+      "meanings": [
+        "边、边缘、边线、刀刃",
+        "（使）徐徐移动、给……加边"
+      ]
+    },
+    {
+      "word": "valley",
+      "pos": "n.",
+      "meanings": [
+        "谷、山谷、溪谷"
+      ]
+    },
+    {
+      "word": "vast",
+      "pos": "adj.",
+      "meanings": [
+        "辽阔的、巨大的、庞大的"
+      ]
+    },
+    {
+      "word": "glacier",
+      "pos": "n.",
+      "meanings": [
+        "冰川"
+      ]
+    },
+    {
+      "word": "reindeer",
+      "pos": "n.",
+      "meanings": [
+        "驯鹿"
+      ]
+    },
+    {
+      "word": "territory",
+      "pos": "n.",
+      "meanings": [
+        "领土、版图、领域、地盘"
+      ]
+    },
+    {
+      "word": "ban",
+      "pos": "n.",
+      "meanings": [
+        "明令禁止、取缔",
+        "禁令"
+      ]
+    },
+    {
+      "word": "boundary",
+      "pos": "n.",
+      "meanings": [
+        "边界、界限、分界线"
+      ]
+    },
+    {
+      "word": "cottage",
+      "pos": "n.",
+      "meanings": [
+        "小屋、（尤指）村舍、小别墅"
+      ]
+    },
+    {
+      "word": "visible",
+      "pos": "adj.",
+      "meanings": [
+        "看得见的、可见的"
+      ]
+    },
+    {
+      "word": "on the move",
+      "pos": "phr.",
+      "meanings": [
+        "在行进中、在移动中"
+      ]
+    },
+    {
+      "word": "accompany",
+      "pos": "vt.",
+      "meanings": [
+        "陪同、陪伴、伴随",
+        "（尤指用钢琴）为……伴奏"
+      ]
+    },
+    {
+      "word": "adopt",
+      "pos": "vt./vi.",
+      "meanings": [
+        "采用、采取、采纳",
+        "领养"
+      ]
+    },
+    {
+      "word": "sour",
+      "pos": "adj.",
+      "meanings": [
+        "酸的、有酸味的"
+      ]
+    },
+    {
+      "word": "set out",
+      "pos": "phr.",
+      "meanings": [
+        "出发、启程",
+        "（怀着目标）开始工作"
+      ]
+    },
+    {
+      "word": "bless",
+      "pos": "vt.",
+      "meanings": [
+        "祝福"
+      ]
+    },
+    {
+      "word": "live off",
+      "pos": "phr.",
+      "meanings": [
+        "依靠……生活、以吃……为生"
+      ]
+    },
+    {
+      "word": "prohibition",
+      "pos": "n.",
+      "meanings": [
+        "禁止、阻止、禁令"
+      ]
+    },
+    {
+      "word": "prohibit",
+      "pos": "vt.",
+      "meanings": [
+        "（尤指以法令）禁止、阻止"
+      ]
+    },
+    {
+      "word": "journalist",
+      "pos": "n.",
+      "meanings": [
+        "新闻记者、新闻工作者"
+      ]
+    },
+    {
+      "word": "sneeze",
+      "pos": "n.",
+      "meanings": [
+        "打喷嚏",
+        "喷嚏、喷嚏声"
+      ]
+    },
+    {
+      "word": "teapot",
+      "pos": "n.",
+      "meanings": [
+        "茶壶"
+      ]
+    },
+    {
+      "word": "label",
+      "pos": "n.",
+      "meanings": [
+        "用标签标明、贴标签",
+        "标签、标记"
+      ]
+    },
+    {
+      "word": "cream",
+      "pos": "adj.",
+      "meanings": [
+        "奶油、乳脂、护肤霜",
+        "奶油色的、淡黄色的"
+      ]
+    },
+    {
+      "word": "leopard",
+      "pos": "n.",
+      "meanings": [
+        "豹"
+      ]
+    },
+    {
+      "word": "stretch",
+      "pos": "vi./vt.",
+      "meanings": [
+        "延伸、延续",
+        "伸展、舒展"
+      ]
+    },
+    {
+      "word": "rewarding",
+      "pos": "adj.",
+      "meanings": [
+        "值得做的、有益的"
+      ]
+    },
+    {
+      "word": "bush",
+      "pos": "n.",
+      "meanings": [
+        "灌木"
+      ]
+    },
+    {
+      "word": "lung",
+      "pos": "n.",
+      "meanings": [
+        "肺"
+      ]
+    },
+    {
+      "word": "cycle",
+      "pos": "vi.",
+      "meanings": [
+        "自行车、摩托车、循环",
+        "骑自行车"
+      ]
+    },
+    {
+      "word": "corridor",
+      "pos": "n.",
+      "meanings": [
+        "狭长地带、走廊、过道、通道"
+      ]
+    },
+    {
+      "word": "pedal",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（自行车等的）脚镫子、踏板",
+        "骑自行车、踩踏板"
+      ]
+    },
+    {
+      "word": "fountain",
+      "pos": "n.",
+      "meanings": [
+        "喷泉、人工喷泉、喷水池"
+      ]
+    },
+    {
+      "word": "route",
+      "pos": "n.",
+      "meanings": [
+        "路线、路途、途径"
+      ]
+    },
+    {
+      "word": "ahead",
+      "pos": "adv.",
+      "meanings": [
+        "向前、在前面、提前"
+      ]
+    },
+    {
+      "word": "theme",
+      "pos": "n.",
+      "meanings": [
+        "有特定主题的",
+        "主题、主题思想"
+      ]
+    },
+    {
+      "word": "theme park",
+      "pos": "phr.",
+      "meanings": [
+        "主题公园、主题乐园"
+      ]
+    },
+    {
+      "word": "roller coaster",
+      "pos": "n.",
+      "meanings": [
+        "过山车"
+      ]
+    },
+    {
+      "word": "incredible",
+      "pos": "adj.",
+      "meanings": [
+        "极好的、极大的、难以置信的"
+      ]
+    },
+    {
+      "word": "appeal",
+      "pos": "n.",
+      "meanings": [
+        "有吸引力、呼吁、恳求、上诉",
+        "吸引力、呼吁、上诉、请求"
+      ]
+    },
+    {
+      "word": "appeal to",
+      "pos": "phr.",
+      "meanings": [
+        "有吸引力、有感染力、呼吁、上诉、打动"
+      ]
+    },
+    {
+      "word": "pirate",
+      "pos": "vt.",
+      "meanings": [
+        "海盗、盗版者",
+        "盗印、窃用"
+      ]
+    },
+    {
+      "word": "adorable",
+      "pos": "adj.",
+      "meanings": [
+        "可爱的、讨人喜爱的"
+      ]
+    },
+    {
+      "word": "wander",
+      "pos": "vt./vi.",
+      "meanings": [
+        "游荡、闲逛、流浪",
+        "闲逛、漫游",
+        "走失、离散、走神"
+      ]
+    },
+    {
+      "word": "amusement",
+      "pos": "n.",
+      "meanings": [
+        "娱乐（活动）、愉悦"
+      ]
+    },
+    {
+      "word": "amuse",
+      "pos": "vt.",
+      "meanings": [
+        "（提供）消遣、（使）娱乐"
+      ]
+    },
+    {
+      "word": "enormous",
+      "pos": "adj.",
+      "meanings": [
+        "巨大的、极大的"
+      ]
+    },
+    {
+      "word": "swing",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）摆动、摇摆",
+        "转弯、（使）突然转向"
+      ]
+    },
+    {
+      "word": "iron",
+      "pos": "vt./vi.",
+      "meanings": [
+        "铁、铁器、铸铁、熨斗",
+        "（用熨斗）熨、烫平"
+      ]
+    },
+    {
+      "word": "fashion",
+      "pos": "n.",
+      "meanings": [
+        "时尚、时兴、流行款式"
+      ]
+    },
+    {
+      "word": "rare",
+      "pos": "adj.",
+      "meanings": [
+        "稀少的、珍贵的",
+        "（肉）半熟的"
+      ]
+    },
+    {
+      "word": "steam",
+      "pos": "vi.",
+      "meanings": [
+        "蒸汽、水蒸气、蒸汽动力",
+        "蒸发、散发蒸汽、冒水汽"
+      ]
+    },
+    {
+      "word": "superb",
+      "pos": "adj.",
+      "meanings": [
+        "极佳的、卓越的"
+      ]
+    },
+    {
+      "word": "aquarium",
+      "pos": "n.",
+      "meanings": [
+        "水族馆、水族玻璃槽、养鱼缸"
+      ]
+    },
+    {
+      "word": "up to",
+      "pos": "phr.",
+      "meanings": [
+        "达到（某数量、程度等）、直到、不多于",
+        "（体力或智力上）能胜任"
+      ]
+    },
+    {
+      "word": "polar",
+      "pos": "adj.",
+      "meanings": [
+        "（近）极地的、南极（或北极）的、磁极的"
+      ]
+    },
+    {
+      "word": "upside down",
+      "pos": "phr.",
+      "meanings": [
+        "颠倒、倒转、翻转"
+      ]
+    },
+    {
+      "word": "splendid",
+      "pos": "adj.",
+      "meanings": [
+        "壮丽的、雄伟的",
+        "极佳的、非常好的"
+      ]
+    },
+    {
+      "word": "display",
+      "pos": "vt.",
+      "meanings": [
+        "展览、陈列、展览品",
+        "显示、陈列"
+      ]
+    },
+    {
+      "word": "appetite",
+      "pos": "n.",
+      "meanings": [
+        "食欲、胃口、强烈欲望"
+      ]
+    },
+    {
+      "word": "entertainment",
+      "pos": "n.",
+      "meanings": [
+        "娱乐、招待、娱乐活动、文娱节目"
+      ]
+    },
+    {
+      "word": "column",
+      "pos": "n.",
+      "meanings": [
+        "（书、报纸印刷页上的）栏、专栏、柱（形物）"
+      ]
+    }
+  ]
+}

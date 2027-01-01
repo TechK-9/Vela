@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "bitterness",
+      "pos": "n.",
+      "meanings": [
+        "苦味",
+        "苦难",
+        "怨恨"
+      ]
+    },
+    {
+      "word": "bitters",
+      "pos": "n.",
+      "meanings": [
+        "苦味剂，苦精（用苦味植物原料浸制、通常含酒精的浓烈苦味液，调鸡尾酒等饮料时少量使用）",
+        "苦味药，苦味补药（利用苦味刺激消化、用作健胃剂的药液）",
+        "人生的苦与乐，酸甜苦辣（多用于 the sweets and bitters of life 等搭配）"
+      ]
+    },
+    {
+      "word": "expedite",
+      "pos": "adj.",
+      "meanings": [
+        "加速，促进（行为，过程）"
+      ]
+    },
+    {
+      "word": "expeditious",
+      "pos": "adj.",
+      "meanings": [
+        "迅速的，敏捷的，高效快捷的"
+      ]
+    },
+    {
+      "word": "expeditiously",
+      "pos": "adv.",
+      "meanings": [
+        "迅速地，敏捷地，尽快地"
+      ]
+    },
+    {
+      "word": "endurable",
+      "pos": "adj.",
+      "meanings": [
+        "可忍受的，能忍耐的，能承受的"
+      ]
+    },
+    {
+      "word": "endure",
+      "pos": "vi.",
+      "meanings": [
+        "持续存在，持久",
+        "忍受，忍耐"
+      ]
+    },
+    {
+      "word": "enduring",
+      "pos": "adj.",
+      "meanings": [
+        "持久的，持续的",
+        "持续存在，持久",
+        "忍受，忍耐（endure 的现在分词）"
+      ]
+    },
+    {
+      "word": "enthusiasm",
+      "pos": "n.",
+      "meanings": [
+        "热情，热忱",
+        "热衷的活动，热爱的事物"
+      ]
+    },
+    {
+      "word": "enthusiast",
+      "pos": "n.",
+      "meanings": [
+        "热衷者，爱好者",
+        "热烈支持者，热情赞成者",
+        "基督教狂热分子"
+      ]
+    },
+    {
+      "word": "enthusiastically",
+      "pos": "adv.",
+      "meanings": [
+        "热心地，满腔热情地"
+      ]
+    },
+    {
+      "word": "assignment",
+      "pos": "n.",
+      "meanings": [
+        "作业，任务",
+        "（工作等的）分配，指派",
+        "（财产、权利的）转让"
+      ]
+    },
+    {
+      "word": "stewardess",
+      "pos": "n.",
+      "meanings": [
+        "（船舶、飞机或火车上的）女服务员，女乘务员"
+      ]
+    },
+    {
+      "word": "enviable",
+      "pos": "adj.",
+      "meanings": [
+        "值得羡慕的，引起忌妒的"
+      ]
+    },
+    {
+      "word": "envious",
+      "pos": "adj.",
+      "meanings": [
+        "羡慕的，嫉妒的"
+      ]
+    },
+    {
+      "word": "crusher",
+      "pos": "n.",
+      "meanings": [
+        "压碎机，破碎机，压榨机",
+        "压碎者，尤指破碎机操作工",
+        "毁灭性的打击"
+      ]
+    },
+    {
+      "word": "crushing",
+      "pos": "adj.",
+      "meanings": [
+        "（强调糟糕或严重的程度）惨重的，毁坏性的，压倒性的",
+        "（评论、回答等）强烈批评的",
+        "（crush 的现在分词）压坏，压伤"
+      ]
+    },
+    {
+      "word": "sinking",
+      "pos": "adj.",
+      "meanings": [
+        "（情绪突然）颓丧的，抑郁的",
+        "下沉的",
+        "沉没"
+      ]
+    },
+    {
+      "word": "abandoned",
+      "pos": "adj.",
+      "meanings": [
+        "被抛弃的",
+        "废弃的，被丢弃的",
+        "放纵的，不羁的"
+      ]
+    },
+    {
+      "word": "abandonment",
+      "pos": "n.",
+      "meanings": [
+        "抛弃，遗弃，废弃",
+        "放弃，中止",
+        "（法律）放弃权利、财产或诉讼"
+      ]
+    },
+    {
+      "word": "miserably",
+      "pos": "adv.",
+      "meanings": [
+        "痛苦地，悲惨地，可悲地",
+        "糟糕地，极差地，惨败地",
+        "贫困地"
+      ]
+    },
+    {
+      "word": "decency",
+      "pos": "n.",
+      "meanings": [
+        "正派，正直，体面",
+        "庄重得体，礼貌，合乎礼仪",
+        "（复数 decencies）礼仪，规矩，体统"
+      ]
+    },
+    {
+      "word": "decently",
+      "pos": "adv.",
+      "meanings": [
+        "得体地，正派地，体面地（也指待人亲切、合适）",
+        "相当好地，还算不错地（常作程度副词）"
+      ]
+    },
+    {
+      "word": "self",
+      "pos": "n.",
+      "meanings": [
+        "自己，自我",
+        "（指一个人）自己，本人",
+        "私心，私利"
+      ]
+    },
+    {
+      "word": "selfishly",
+      "pos": "adv.",
+      "meanings": [
+        "自私地"
+      ]
+    },
+    {
+      "word": "selfless",
+      "pos": "adj.",
+      "meanings": [
+        "无私的，忘我的"
+      ]
+    },
+    {
+      "word": "persist",
+      "pos": "vi.",
+      "meanings": [
+        "继续存在，持续",
+        "坚持，执意",
+        "坚持说，反复说"
+      ]
+    },
+    {
+      "word": "persevering",
+      "pos": "adj.",
+      "meanings": [
+        "坚忍的，不屈不挠的",
+        "坚持，锲而不舍（persevere 的现在分词和动名词）"
+      ]
+    },
+    {
+      "word": "persistence",
+      "pos": "n.",
+      "meanings": [
+        "继续存在，维持",
+        "坚持不懈，执意"
+      ]
+    },
+    {
+      "word": "persistent",
+      "pos": "adj.",
+      "meanings": [
+        "执意的，坚持不懈的",
+        "持续的，反复出现的",
+        "（化学品，放射性）作用持久的，挥发慢的"
+      ]
+    },
+    {
+      "word": "resolved",
+      "pos": "adj.",
+      "meanings": [
+        "下定决心的，坚决的",
+        "已解决的，已了结的",
+        "解决"
+      ]
+    },
+    {
+      "word": "resolving",
+      "pos": "n.",
+      "meanings": [
+        "resolve 的现在分词/动名词：解决（问题、争端、矛盾等）",
+        "决定（做某事）",
+        "分解"
+      ]
+    },
+    {
+      "word": "resolute",
+      "pos": "adj.",
+      "meanings": [
+        "坚决的，果断的"
+      ]
+    },
+    {
+      "word": "cruelty",
+      "pos": "n.",
+      "meanings": [
+        "残酷，残忍",
+        "不公，虐待"
+      ]
+    },
+    {
+      "word": "thoroughly",
+      "pos": "adv.",
+      "meanings": [
+        "完全地，极度地",
+        "仔细地，认真地，彻底地"
+      ]
+    },
+    {
+      "word": "fortunate",
+      "pos": "adj.",
+      "meanings": [
+        "幸运的",
+        "带来幸运的，吉利的",
+        "富足的"
+      ]
+    },
+    {
+      "word": "batter",
+      "pos": "n.",
+      "meanings": [
+        "接连猛打",
+        "殴打，毒打",
+        "肆虐，严重破坏"
+      ]
+    },
+    {
+      "word": "battered",
+      "pos": "adj.",
+      "meanings": [
+        "破旧的，磨损的",
+        "受到虐待的",
+        "(经济、市场等)遭受重创的，弄垮的"
+      ]
+    },
+    {
+      "word": "batting",
+      "pos": "n.",
+      "meanings": [
+        "打击",
+        "打球",
+        "棉絮"
+      ]
+    },
+    {
+      "word": "dampen",
+      "pos": "vi.",
+      "meanings": [
+        "使潮湿，弄湿",
+        "减弱，抑制"
+      ]
+    },
+    {
+      "word": "damper",
+      "pos": "n.",
+      "meanings": [
+        "（控制火势的）风门，节气阀",
+        "（使钢琴弦声音减弱的）制音器",
+        "抑制物，压制者"
+      ]
+    },
+    {
+      "word": "recreate",
+      "pos": "vt.",
+      "meanings": [
+        "重新创造，使再现或重建",
+        "使得到娱乐或消遣（recreate oneself 指以……自娱或消遣）",
+        "娱乐，消遣"
+      ]
+    },
+    {
+      "word": "recreational",
+      "pos": "adj.",
+      "meanings": [
+        "娱乐的，消遣的"
+      ]
+    },
+    {
+      "word": "guide",
+      "pos": "n.",
+      "meanings": [
+        "带领，引导（某人至某地）",
+        "任向导",
+        "指导，影响"
+      ]
+    },
+    {
+      "word": "advert",
+      "pos": "n.",
+      "meanings": [
+        "广告",
+        "提及"
+      ]
+    },
+    {
+      "word": "advertised",
+      "pos": "adj.",
+      "meanings": [
+        "广告的，被广告宣传的",
+        "做广告，登广告，宣传（advertise 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "advertiser",
+      "pos": "n.",
+      "meanings": [
+        "广告客户（即广告主），广告商，登广告者",
+        "（用于报刊名）……广告报"
+      ]
+    },
+    {
+      "word": "corporation",
+      "pos": "n.",
+      "meanings": [
+        "社团，公司，法人（团体）",
+        "市政当局"
+      ]
+    },
+    {
+      "word": "roughen",
+      "pos": "vi.",
+      "meanings": [
+        "变粗糙",
+        "使粗糙"
+      ]
+    },
+    {
+      "word": "roughly",
+      "pos": "adv.",
+      "meanings": [
+        "粗略地，大约",
+        "粗暴地，粗鲁地",
+        "粗糙地，不精细地"
+      ]
+    },
+    {
+      "word": "navigable",
+      "pos": "adj.",
+      "meanings": [
+        "可航行的，可通航的，适于航行的",
+        "（引申，用于网站、软件界面、文档等）结构清晰、便于浏览或导航的"
+      ]
+    },
+    {
+      "word": "navigate",
+      "pos": "vi.",
+      "meanings": [
+        "导航，引路",
+        "航行于，横渡",
+        "穿过，穿越"
+      ]
+    },
+    {
+      "word": "navigation",
+      "pos": "n.",
+      "meanings": [
+        "导航",
+        "航行，航海",
+        "航运，水上运输"
+      ]
+    },
+    {
+      "word": "loyalist",
+      "pos": "n.",
+      "meanings": [
+        "忠诚的人，对统治者、政府、政党或事业忠诚的支持者，效忠者",
+        "（美国历史）美国独立战争时期效忠英国王室并反对北美殖民地独立的亲英派",
+        "（北爱尔兰政治）主张北爱尔兰继续留在英国（联合王国）的联合派支持者，也指其中的强硬派或准军事组织成员"
+      ]
+    },
+    {
+      "word": "loyalty",
+      "pos": "n.",
+      "meanings": [
+        "忠诚，忠贞",
+        "忠于……的强烈情感"
+      ]
+    },
+    {
+      "word": "motored",
+      "pos": "adj.",
+      "meanings": [
+        "装有发动机的",
+        "驾驶汽车",
+        "乘汽车经过（motor 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "motoring",
+      "pos": "n.",
+      "meanings": [
+        "驾驶汽车",
+        "乘汽车出行",
+        "（英国英语，多用于名词前）汽车的，汽车驾驶的"
+      ]
+    },
+    {
+      "word": "motorist",
+      "pos": "n.",
+      "meanings": [
+        "汽车驾驶员，驾车者"
+      ]
+    },
+    {
+      "word": "candidacy",
+      "pos": "n.",
+      "meanings": [
+        "候选人资格（或身份）"
+      ]
+    },
+    {
+      "word": "episodic",
+      "pos": "adj.",
+      "meanings": [
+        "由一系列独立部分（或事件）组成的",
+        "（电视、小说等）连载的",
+        "偶发的，间歇的，暂时的"
+      ]
+    },
+    {
+      "word": "motiveless",
+      "pos": "adj.",
+      "meanings": [
+        "无动机的"
+      ]
+    }
+  ]
+}

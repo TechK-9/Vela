@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "astronaut",
+      "pos": "n.",
+      "meanings": [
+        "宇航员、太空人"
+      ]
+    },
+    {
+      "word": "procedure",
+      "pos": "n.",
+      "meanings": [
+        "程序、步骤、手续"
+      ]
+    },
+    {
+      "word": "mental",
+      "pos": "adj.",
+      "meanings": [
+        "精神的、思想的"
+      ]
+    },
+    {
+      "word": "intelligent",
+      "pos": "adj.",
+      "meanings": [
+        "有智慧的、聪明的、有智力的"
+      ]
+    },
+    {
+      "word": "rocket",
+      "pos": "n.",
+      "meanings": [
+        "火箭、火箭弹"
+      ]
+    },
+    {
+      "word": "gravity",
+      "pos": "n.",
+      "meanings": [
+        "重力、引力"
+      ]
+    },
+    {
+      "word": "frontier",
+      "pos": "n.",
+      "meanings": [
+        "边境、国界",
+        "边远地区"
+      ]
+    },
+    {
+      "word": "vehicle",
+      "pos": "n.",
+      "meanings": [
+        "交通工具、车辆"
+      ]
+    },
+    {
+      "word": "universe",
+      "pos": "n.",
+      "meanings": [
+        "宇宙、天地万物"
+      ]
+    },
+    {
+      "word": "determined",
+      "pos": "adj.",
+      "meanings": [
+        "有决心的、意志坚定的"
+      ]
+    },
+    {
+      "word": "determine",
+      "pos": "vt.",
+      "meanings": [
+        "查明、确定",
+        "决定"
+      ]
+    },
+    {
+      "word": "satellite",
+      "pos": "n.",
+      "meanings": [
+        "人造卫星、卫星"
+      ]
+    },
+    {
+      "word": "launch",
+      "pos": "vt./n.",
+      "meanings": [
+        "发射",
+        "发起",
+        "上市"
+      ]
+    },
+    {
+      "word": "orbit",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "（环绕地球、太阳等运行的）轨道",
+        "势力范围",
+        "沿轨道运行、环绕……运行"
+      ]
+    },
+    {
+      "word": "giant",
+      "pos": "adj./n.",
+      "meanings": [
+        "巨大的、伟大的",
+        "巨人、巨兽、伟人"
+      ]
+    },
+    {
+      "word": "leap",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "跳跃、跳过、跃过",
+        "剧增、剧变"
+      ]
+    },
+    {
+      "word": "mankind",
+      "pos": "n.",
+      "meanings": [
+        "人类"
+      ]
+    },
+    {
+      "word": "agency",
+      "pos": "n.",
+      "meanings": [
+        "（政府的）专门机构、服务机构",
+        "代理处"
+      ]
+    },
+    {
+      "word": "transmit",
+      "pos": "vt./vi.",
+      "meanings": [
+        "传输、发送"
+      ]
+    },
+    {
+      "word": "data",
+      "pos": "n.",
+      "meanings": [
+        "资料、数据"
+      ]
+    },
+    {
+      "word": "disappointed",
+      "pos": "adj.",
+      "meanings": [
+        "失望的、沮丧的"
+      ]
+    },
+    {
+      "word": "desire",
+      "pos": "n./vt.",
+      "meanings": [
+        "渴望、欲望",
+        "期望"
+      ]
+    },
+    {
+      "word": "carry on",
+      "pos": "phr.",
+      "meanings": [
+        "继续做、坚持干"
+      ]
+    },
+    {
+      "word": "ongoing",
+      "pos": "adj.",
+      "meanings": [
+        "持续存在的、仍在进行的、不断发展的"
+      ]
+    },
+    {
+      "word": "on board",
+      "pos": "phr.",
+      "meanings": [
+        "在宇宙飞船上、在船上、在飞机上"
+      ]
+    },
+    {
+      "word": "independently",
+      "pos": "adv.",
+      "meanings": [
+        "独立地、自立地"
+      ]
+    },
+    {
+      "word": "independent",
+      "pos": "adj.",
+      "meanings": [
+        "独立的、自立的"
+      ]
+    },
+    {
+      "word": "spacecraft",
+      "pos": "n.",
+      "meanings": [
+        "航天器、宇宙飞船"
+      ]
+    },
+    {
+      "word": "spacewalk",
+      "pos": "n.",
+      "meanings": [
+        "太空行走",
+        "太空行走的时间"
+      ]
+    },
+    {
+      "word": "jade",
+      "pos": "n.",
+      "meanings": [
+        "玉、翡翠、玉器"
+      ]
+    },
+    {
+      "word": "dock",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "（两架航天器）对接",
+        "（使）……进港",
+        "码头、船坞"
+      ]
+    },
+    {
+      "word": "signal",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "标志着、标明、发信号",
+        "信号、标志"
+      ]
+    },
+    {
+      "word": "in the hope of doing sth",
+      "pos": "phr.",
+      "meanings": [
+        "抱着……的希望"
+      ]
+    },
+    {
+      "word": "so as to",
+      "pos": "phr.",
+      "meanings": [
+        "为了、以便"
+      ]
+    },
+    {
+      "word": "recycle",
+      "pos": "vt.",
+      "meanings": [
+        "回收利用、再利用"
+      ]
+    },
+    {
+      "word": "muscle",
+      "pos": "n.",
+      "meanings": [
+        "肌肉",
+        "实力、影响力"
+      ]
+    },
+    {
+      "word": "lack",
+      "pos": "n./vt.",
+      "meanings": [
+        "缺乏、短缺",
+        "没有"
+      ]
+    },
+    {
+      "word": "float",
+      "pos": "vi./vt.",
+      "meanings": [
+        "浮动、漂流、漂浮",
+        "使浮动、使漂流"
+      ]
+    },
+    {
+      "word": "otherwise",
+      "pos": "adv.",
+      "meanings": [
+        "否则、要不然"
+      ]
+    },
+    {
+      "word": "beyond",
+      "pos": "prep.",
+      "meanings": [
+        "在更远处、超出"
+      ]
+    },
+    {
+      "word": "solar",
+      "pos": "adj.",
+      "meanings": [
+        "太阳的、太阳能的"
+      ]
+    },
+    {
+      "word": "solar system",
+      "pos": "phr.",
+      "meanings": [
+        "太阳系、类太阳系"
+      ]
+    },
+    {
+      "word": "current",
+      "pos": "adj./n.",
+      "meanings": [
+        "当前的、现在的",
+        "水流、电流、思潮"
+      ]
+    },
+    {
+      "word": "figure out",
+      "pos": "phr.",
+      "meanings": [
+        "弄懂、弄清楚、弄明白"
+      ]
+    },
+    {
+      "word": "sufficient",
+      "pos": "adj.",
+      "meanings": [
+        "足够的、充足的"
+      ]
+    },
+    {
+      "word": "soap",
+      "pos": "n.",
+      "meanings": [
+        "肥皂"
+      ]
+    },
+    {
+      "word": "towel",
+      "pos": "n.",
+      "meanings": [
+        "毛巾、抹布"
+      ]
+    },
+    {
+      "word": "microwave",
+      "pos": "n.",
+      "meanings": [
+        "微波炉"
+      ]
+    },
+    {
+      "word": "tissue",
+      "pos": "n.",
+      "meanings": [
+        "纸巾",
+        "（人、动植物细胞的组织）"
+      ]
+    },
+    {
+      "word": "facility",
+      "pos": "n.",
+      "meanings": [
+        "设施、设备"
+      ]
+    },
+    {
+      "word": "keen",
+      "pos": "adj.",
+      "meanings": [
+        "热衷的、渴望的"
+      ]
+    },
+    {
+      "word": "globe",
+      "pos": "n.",
+      "meanings": [
+        "地球、世界",
+        "地球仪"
+      ]
+    },
+    {
+      "word": "argue",
+      "pos": "vt./vi.",
+      "meanings": [
+        "论证、争辩、争论"
+      ]
+    },
+    {
+      "word": "argument",
+      "pos": "n.",
+      "meanings": [
+        "争论、争吵",
+        "论点"
+      ]
+    },
+    {
+      "word": "fatal",
+      "pos": "adj.",
+      "meanings": [
+        "致命的、灾难性的"
+      ]
+    },
+    {
+      "word": "shallow",
+      "pos": "adj.",
+      "meanings": [
+        "肤浅的",
+        "浅的"
+      ]
+    },
+    {
+      "word": "result in",
+      "pos": "phr.",
+      "meanings": [
+        "导致、造成"
+      ]
+    },
+    {
+      "word": "pattern",
+      "pos": "n.",
+      "meanings": [
+        "模式、模范",
+        "图案"
+      ]
+    },
+    {
+      "word": "analysis",
+      "pos": "n.",
+      "meanings": [
+        "（对事物的）分析",
+        "分析结果"
+      ]
+    },
+    {
+      "word": "as a result",
+      "pos": "phr.",
+      "meanings": [
+        "所以、结果（是）"
+      ]
+    },
+    {
+      "word": "high-end",
+      "pos": "adj.",
+      "meanings": [
+        "高端的"
+      ]
+    },
+    {
+      "word": "monitor",
+      "pos": "n./vt.",
+      "meanings": [
+        "监视器、监测仪",
+        "监视、监测、监控"
+      ]
+    },
+    {
+      "word": "regularly",
+      "pos": "adv.",
+      "meanings": [
+        "经常、定期地"
+      ]
+    },
+    {
+      "word": "regular",
+      "pos": "adj.",
+      "meanings": [
+        "定期的、经常的",
+        "正常的"
+      ]
+    },
+    {
+      "word": "foam",
+      "pos": "n.",
+      "meanings": [
+        "泡沫橡胶、泡沫"
+      ]
+    },
+    {
+      "word": "pillow",
+      "pos": "n.",
+      "meanings": [
+        "枕头"
+      ]
+    },
+    {
+      "word": "smartphone",
+      "pos": "n.",
+      "meanings": [
+        "智能手机"
+      ]
+    },
+    {
+      "word": "resource",
+      "pos": "n.",
+      "meanings": [
+        "资源",
+        "财力、物力"
+      ]
+    },
+    {
+      "word": "imited",
+      "pos": "adj.",
+      "meanings": [
+        "有限的"
+      ]
+    },
+    {
+      "word": "provide for sb",
+      "pos": "phr.",
+      "meanings": [
+        "提供生活所需"
+      ]
+    },
+    {
+      "word": "closing",
+      "pos": "adj./n.",
+      "meanings": [
+        "结尾的、结束的",
+        "停业、关闭、倒闭"
+      ]
+    },
+    {
+      "word": "in closing",
+      "pos": "phr.",
+      "meanings": [
+        "最后"
+      ]
+    },
+    {
+      "word": "mystery",
+      "pos": "n.",
+      "meanings": [
+        "神秘事物、谜"
+      ]
+    },
+    {
+      "word": "run out",
+      "pos": "phr.",
+      "meanings": [
+        "用完、耗尽"
+      ]
+    },
+    {
+      "word": "attach",
+      "pos": "vt.",
+      "meanings": [
+        "系、绑、贴"
+      ]
+    },
+    {
+      "word": "oxygen",
+      "pos": "n.",
+      "meanings": [
+        "氧、氧气"
+      ]
+    }
+  ]
+}

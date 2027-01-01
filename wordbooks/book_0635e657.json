@@ -1,0 +1,487 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "disaster",
+      "pos": "n.",
+      "meanings": [
+        "灾难、灾害"
+      ]
+    },
+    {
+      "word": "tornado",
+      "pos": "n.",
+      "meanings": [
+        "龙卷风、旋风"
+      ]
+    },
+    {
+      "word": "drought",
+      "pos": "n.",
+      "meanings": [
+        "旱灾、久旱"
+      ]
+    },
+    {
+      "word": "landslide",
+      "pos": "n.",
+      "meanings": [
+        "（山地或悬崖的）崩塌、滑坡"
+      ]
+    },
+    {
+      "word": "slide",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（使）滑行、滑动"
+      ]
+    },
+    {
+      "word": "tsunami",
+      "pos": "n.",
+      "meanings": [
+        "海啸"
+      ]
+    },
+    {
+      "word": "flood",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "洪水",
+        "大量",
+        "淹没、大量涌入",
+        "使灌满水"
+      ]
+    },
+    {
+      "word": "volcanic eruption",
+      "pos": "phr.",
+      "meanings": [
+        "火山喷发"
+      ]
+    },
+    {
+      "word": "magnitude",
+      "pos": "n.",
+      "meanings": [
+        "（地）震级",
+        "重大"
+      ]
+    },
+    {
+      "word": "rescue",
+      "pos": "n./vt.",
+      "meanings": [
+        "营救、救援"
+      ]
+    },
+    {
+      "word": "damage",
+      "pos": "vt./n.",
+      "meanings": [
+        "损害、破坏",
+        "损坏、损失"
+      ]
+    },
+    {
+      "word": "destroy",
+      "pos": "vt.",
+      "meanings": [
+        "摧毁、毁灭"
+      ]
+    },
+    {
+      "word": "evacuate",
+      "pos": "vt./vi.",
+      "meanings": [
+        "疏散、撤出",
+        "撤离"
+      ]
+    },
+    {
+      "word": "helicopter",
+      "pos": "n.",
+      "meanings": [
+        "直升机"
+      ]
+    },
+    {
+      "word": "death",
+      "pos": "n.",
+      "meanings": [
+        "死、死亡"
+      ]
+    },
+    {
+      "word": "affect",
+      "pos": "vt.",
+      "meanings": [
+        "影响",
+        "（疾病）侵袭",
+        "深深打动"
+      ]
+    },
+    {
+      "word": "shelter",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "避难处、居所",
+        "庇护",
+        "保护、掩蔽",
+        "躲避（风、雨或危险）"
+      ]
+    },
+    {
+      "word": "crack",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "裂纹、裂缝",
+        "（使）破裂"
+      ]
+    },
+    {
+      "word": "as if",
+      "pos": "phr.",
+      "meanings": [
+        "似乎、好像、仿佛"
+      ]
+    },
+    {
+      "word": "ruin",
+      "pos": "n./vt.",
+      "meanings": [
+        "破坏、毁坏"
+      ]
+    },
+    {
+      "word": "in ruins",
+      "pos": "phr.",
+      "meanings": [
+        "严重受损、破败不堪"
+      ]
+    },
+    {
+      "word": "percent",
+      "pos": "n./adj./adv.",
+      "meanings": [
+        "百分之……",
+        "每一百种"
+      ]
+    },
+    {
+      "word": "brick",
+      "pos": "n.",
+      "meanings": [
+        "砖、砖块"
+      ]
+    },
+    {
+      "word": "metal",
+      "pos": "n.",
+      "meanings": [
+        "金属"
+      ]
+    },
+    {
+      "word": "shock",
+      "pos": "n./vt.",
+      "meanings": [
+        "震惊",
+        "令人震惊的事",
+        "休克",
+        "（使）震惊"
+      ]
+    },
+    {
+      "word": "in shock",
+      "pos": "phr.",
+      "meanings": [
+        "震惊、吃惊"
+      ]
+    },
+    {
+      "word": "electricity",
+      "pos": "n.",
+      "meanings": [
+        "电、电能"
+      ]
+    },
+    {
+      "word": "trap",
+      "pos": "vt./n.",
+      "meanings": [
+        "使落入险境、使陷入圈套",
+        "险境、陷阱"
+      ]
+    },
+    {
+      "word": "bury",
+      "pos": "vt.",
+      "meanings": [
+        "埋葬、安葬"
+      ]
+    },
+    {
+      "word": "breathe",
+      "pos": "vi./vt.",
+      "meanings": [
+        "呼吸"
+      ]
+    },
+    {
+      "word": "revive",
+      "pos": "vt./vi.",
+      "meanings": [
+        "复活",
+        "（使）苏醒"
+      ]
+    },
+    {
+      "word": "revival",
+      "pos": "n.",
+      "meanings": [
+        "振兴、复苏"
+      ]
+    },
+    {
+      "word": "effort",
+      "pos": "n.",
+      "meanings": [
+        "努力、尽力",
+        "艰难的尝试"
+      ]
+    },
+    {
+      "word": "unify",
+      "pos": "vi./vt.",
+      "meanings": [
+        "统一",
+        "（使）成一体"
+      ]
+    },
+    {
+      "word": "wisdom",
+      "pos": "n.",
+      "meanings": [
+        "智慧、才智"
+      ]
+    },
+    {
+      "word": "context",
+      "pos": "n.",
+      "meanings": [
+        "上下文、语境",
+        "背景"
+      ]
+    },
+    {
+      "word": "suffer",
+      "pos": "vt./vi.",
+      "meanings": [
+        "遭受、蒙受",
+        "（因疾病、痛苦、悲伤等）受苦"
+      ]
+    },
+    {
+      "word": "volcano",
+      "pos": "n.",
+      "meanings": [
+        "火山"
+      ]
+    },
+    {
+      "word": "erupt",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（火山）爆发",
+        "（岩浆、烟等）喷出"
+      ]
+    },
+    {
+      "word": "supply",
+      "pos": "n./vt.",
+      "meanings": [
+        "供应（量）",
+        "补给、补给品",
+        "供应、供给"
+      ]
+    },
+    {
+      "word": "typhoon",
+      "pos": "n.",
+      "meanings": [
+        "台风"
+      ]
+    },
+    {
+      "word": "in the open air",
+      "pos": "phr.",
+      "meanings": [
+        "露天、在户外"
+      ]
+    },
+    {
+      "word": "hurricane",
+      "pos": "phr.",
+      "meanings": [
+        "（尤指大西洋的）飓风"
+      ]
+    },
+    {
+      "word": "survive",
+      "pos": "vi./vt.",
+      "meanings": [
+        "生存、存活",
+        "幸存、艰难度过"
+      ]
+    },
+    {
+      "word": "power",
+      "pos": "n.",
+      "meanings": [
+        "电力供应",
+        "力量",
+        "控制力"
+      ]
+    },
+    {
+      "word": "tap",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "轻叩、轻敲、轻拍",
+        "水龙头"
+      ]
+    },
+    {
+      "word": "pipe",
+      "pos": "n.",
+      "meanings": [
+        "管子、管道"
+      ]
+    },
+    {
+      "word": "whistle",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "吹口哨",
+        "发出笛声",
+        "哨子（声）",
+        "呼啸声"
+      ]
+    },
+    {
+      "word": "emergency",
+      "pos": "n.",
+      "meanings": [
+        "突发事件、紧急情况"
+      ]
+    },
+    {
+      "word": "calm",
+      "pos": "adj./vt.",
+      "meanings": [
+        "镇静的、沉着的",
+        "使平静、使镇静"
+      ]
+    },
+    {
+      "word": "aid",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "援助、帮助",
+        "救援物资"
+      ]
+    },
+    {
+      "word": "kit",
+      "pos": "n.",
+      "meanings": [
+        "成套工具、成套设备"
+      ]
+    },
+    {
+      "word": "first aid kit",
+      "pos": "phr.",
+      "meanings": [
+        "急救箱"
+      ]
+    },
+    {
+      "word": "on hand",
+      "pos": "phr.",
+      "meanings": [
+        "现有（尤指帮助）"
+      ]
+    },
+    {
+      "word": "crash",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "碰撞、撞击",
+        "撞车"
+      ]
+    },
+    {
+      "word": "sweep",
+      "pos": "vt./vi.",
+      "meanings": [
+        "打扫、清扫"
+      ]
+    },
+    {
+      "word": "sweep away",
+      "pos": "phr.",
+      "meanings": [
+        "消灭、彻底消除"
+      ]
+    },
+    {
+      "word": "wave",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "海浪、波浪",
+        "挥手、招手"
+      ]
+    },
+    {
+      "word": "strike",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "侵袭、突击",
+        "击打",
+        "罢工、罢课",
+        "袭击"
+      ]
+    },
+    {
+      "word": "deliver",
+      "pos": "vt./vi.",
+      "meanings": [
+        "递送、传达",
+        "发表"
+      ]
+    },
+    {
+      "word": "summary",
+      "pos": "n.",
+      "meanings": [
+        "总结、概括、概要"
+      ]
+    },
+    {
+      "word": "effect",
+      "pos": "n.",
+      "meanings": [
+        "影响、效果",
+        "结果"
+      ]
+    },
+    {
+      "word": "length",
+      "pos": "n.",
+      "meanings": [
+        "长、长度"
+      ]
+    }
+  ]
+}

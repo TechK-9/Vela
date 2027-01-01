@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "parcel",
+      "pos": "n./vt.",
+      "meanings": [
+        "包裹",
+        "裹好、打包"
+      ]
+    },
+    {
+      "word": "jam",
+      "pos": "n.",
+      "meanings": [
+        "果酱",
+        "堵塞"
+      ]
+    },
+    {
+      "word": "mail",
+      "pos": "n./vt.",
+      "meanings": [
+        "邮件、信件",
+        "邮政",
+        "邮寄",
+        "发电邮给"
+      ]
+    },
+    {
+      "word": "secondary",
+      "pos": "adj.",
+      "meanings": [
+        "中学的",
+        "次要的"
+      ]
+    },
+    {
+      "word": "clay",
+      "pos": "n.",
+      "meanings": [
+        "黏土、陶土"
+      ]
+    },
+    {
+      "word": "dust",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "沙土、灰尘",
+        "擦灰"
+      ]
+    },
+    {
+      "word": "dusty",
+      "pos": "adj.",
+      "meanings": [
+        "布满灰尘的"
+      ]
+    },
+    {
+      "word": "weed",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "杂草、野草",
+        "除杂草"
+      ]
+    },
+    {
+      "word": "chorus",
+      "pos": "n./vt.",
+      "meanings": [
+        "合唱曲",
+        "合唱团",
+        "合唱、齐声说"
+      ]
+    },
+    {
+      "word": "a chorus of",
+      "pos": "phr.",
+      "meanings": [
+        "齐声、异口同声"
+      ]
+    },
+    {
+      "word": "cotton",
+      "pos": "n.",
+      "meanings": [
+        "棉布、棉花"
+      ]
+    },
+    {
+      "word": "uniform",
+      "pos": "n./adj.",
+      "meanings": [
+        "校服、制服",
+        "一致的、统一的"
+      ]
+    },
+    {
+      "word": "not to mention",
+      "pos": "phr.",
+      "meanings": [
+        "更不用说、且不说"
+      ]
+    },
+    {
+      "word": "tablet",
+      "pos": "n.",
+      "meanings": [
+        "平板电脑",
+        "便笺本",
+        "药片"
+      ]
+    },
+    {
+      "word": "rubber",
+      "pos": "n.",
+      "meanings": [
+        "橡皮",
+        "黑板擦",
+        "橡胶"
+      ]
+    },
+    {
+      "word": "washroom",
+      "pos": "n.",
+      "meanings": [
+        "洗手间、厕所"
+      ]
+    },
+    {
+      "word": "rigid",
+      "pos": "adj.",
+      "meanings": [
+        "死板的",
+        "固执的"
+      ]
+    },
+    {
+      "word": "bubble",
+      "pos": "vi.",
+      "meanings": [
+        "起泡",
+        "沸腾"
+      ]
+    },
+    {
+      "word": "tube",
+      "pos": "n.",
+      "meanings": [
+        "管子、管状物"
+      ]
+    },
+    {
+      "word": "circus",
+      "pos": "n.",
+      "meanings": [
+        "马戏团"
+      ]
+    },
+    {
+      "word": "chemist",
+      "pos": "n.",
+      "meanings": [
+        "化学家",
+        "药剂师",
+        "药房"
+      ]
+    },
+    {
+      "word": "shade",
+      "pos": "vt./n.",
+      "meanings": [
+        "给……遮挡（光线）",
+        "加灯罩",
+        "把……涂暗",
+        "阴凉处",
+        "灯罩",
+        "阴影部分"
+      ]
+    },
+    {
+      "word": "jaw",
+      "pos": "n.",
+      "meanings": [
+        "颌、下巴"
+      ]
+    },
+    {
+      "word": "wrinkle",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "（使脸上）起皱纹、皱起",
+        "皱纹"
+      ]
+    },
+    {
+      "word": "forehead",
+      "pos": "n.",
+      "meanings": [
+        "额、前额"
+      ]
+    },
+    {
+      "word": "hut",
+      "pos": "n.",
+      "meanings": [
+        "简陋的小房子（或棚、舍）"
+      ]
+    },
+    {
+      "word": "housing",
+      "pos": "n.",
+      "meanings": [
+        "住房、住宅"
+      ]
+    },
+    {
+      "word": "platform",
+      "pos": "n.",
+      "meanings": [
+        "平台",
+        "站台",
+        "舞台"
+      ]
+    },
+    {
+      "word": "fireplace",
+      "pos": "n.",
+      "meanings": [
+        "壁炉"
+      ]
+    },
+    {
+      "word": "saucer",
+      "pos": "n.",
+      "meanings": [
+        "茶碟、杯托"
+      ]
+    },
+    {
+      "word": "kettle",
+      "pos": "n.",
+      "meanings": [
+        "（烧水用的）壶、水壶"
+      ]
+    },
+    {
+      "word": "pan",
+      "pos": "n.",
+      "meanings": [
+        "平底锅",
+        "烤盘"
+      ]
+    },
+    {
+      "word": "jar",
+      "pos": "n.",
+      "meanings": [
+        "罐子、坛子"
+      ]
+    },
+    {
+      "word": "ripe",
+      "pos": "adj.",
+      "meanings": [
+        "成熟的",
+        "时机成熟的"
+      ]
+    },
+    {
+      "word": "grill",
+      "pos": "n.",
+      "meanings": [
+        "烤架",
+        "烤肉餐馆"
+      ]
+    },
+    {
+      "word": "doorway",
+      "pos": "n.",
+      "meanings": [
+        "门口、出入口",
+        "门道"
+      ]
+    },
+    {
+      "word": "leftover",
+      "pos": "adj./n.",
+      "meanings": [
+        "吃剩的、残留的",
+        "吃剩的食物",
+        "遗留物"
+      ]
+    },
+    {
+      "word": "handshake",
+      "pos": "n.",
+      "meanings": [
+        "握手"
+      ]
+    },
+    {
+      "word": "drag",
+      "pos": "vt./vi.",
+      "meanings": [
+        "拖、拽",
+        "缓慢而费力地移动"
+      ]
+    },
+    {
+      "word": "privilege",
+      "pos": "n.",
+      "meanings": [
+        "优惠待遇",
+        "特权"
+      ]
+    },
+    {
+      "word": "plug",
+      "pos": "vt./n.",
+      "meanings": [
+        "封堵、补足",
+        "堵塞物",
+        "插头",
+        "插座"
+      ]
+    },
+    {
+      "word": "disabled",
+      "pos": "adj.",
+      "meanings": [
+        "有残疾的",
+        "丧失能力的"
+      ]
+    },
+    {
+      "word": "resign",
+      "pos": "vi./vt.",
+      "meanings": [
+        "辞职、辞去"
+      ]
+    },
+    {
+      "word": "deserve",
+      "pos": "vt.",
+      "meanings": [
+        "值得、应得、应受"
+      ]
+    },
+    {
+      "word": "lately",
+      "pos": "adv.",
+      "meanings": [
+        "最近、不久前、近来"
+      ]
+    },
+    {
+      "word": "input",
+      "pos": "n./vt.",
+      "meanings": [
+        "情况",
+        "信息",
+        "投入、输入"
+      ]
+    },
+    {
+      "word": "tune",
+      "pos": "n./vt.",
+      "meanings": [
+        "曲调、曲子",
+        "调音",
+        "调节",
+        "调频道"
+      ]
+    },
+    {
+      "word": "contract",
+      "pos": "vt./n.",
+      "meanings": [
+        "感染（疾病）",
+        "与……订立合同（或契约）",
+        "合同、契约"
+      ]
+    },
+    {
+      "word": "grant",
+      "pos": "vt./n.",
+      "meanings": [
+        "同意、准许",
+        "拨款"
+      ]
+    },
+    {
+      "word": "take for granted",
+      "pos": "phr.",
+      "meanings": [
+        "认为……是理所当然",
+        "对……不予重视"
+      ]
+    },
+    {
+      "word": "cardiac",
+      "pos": "adj.",
+      "meanings": [
+        "心脏病的",
+        "心脏的"
+      ]
+    },
+    {
+      "word": "circuit",
+      "pos": "n.",
+      "meanings": [
+        "巡回",
+        "环形线路"
+      ]
+    },
+    {
+      "word": "disability",
+      "pos": "n.",
+      "meanings": [
+        "缺陷",
+        "障碍"
+      ]
+    },
+    {
+      "word": "consultation",
+      "pos": "n.",
+      "meanings": [
+        "咨询",
+        "咨询会"
+      ]
+    },
+    {
+      "word": "capsule",
+      "pos": "n.",
+      "meanings": [
+        "胶囊",
+        "太空舱"
+      ]
+    },
+    {
+      "word": "relay",
+      "pos": "vt./n.",
+      "meanings": [
+        "转发、转播",
+        "接力赛",
+        "接班的人"
+      ]
+    },
+    {
+      "word": "relay to",
+      "pos": "phr.",
+      "meanings": [
+        "转达给……、转发给……"
+      ]
+    },
+    {
+      "word": "criterion",
+      "pos": "n.",
+      "meanings": [
+        "标准、准则、原则"
+      ]
+    },
+    {
+      "word": "stability",
+      "pos": "n.",
+      "meanings": [
+        "稳定（性）、稳固（性）"
+      ]
+    },
+    {
+      "word": "pray",
+      "pos": "vi./vt.",
+      "meanings": [
+        "企盼",
+        "祈祷"
+      ]
+    },
+    {
+      "word": "pray that",
+      "pos": "phr.",
+      "meanings": [
+        "但愿"
+      ]
+    },
+    {
+      "word": "hypothetical",
+      "pos": "adj.",
+      "meanings": [
+        "假设的、假定的"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "bounce",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "（使）弹起、上下晃动",
+        "弹性",
+        "弹跳",
+        "活力"
+      ]
+    },
+    {
+      "word": "bounce around",
+      "pos": "phr.",
+      "meanings": [
+        "蹦来蹦去、弹来弹去"
+      ]
+    },
+    {
+      "word": "aptitude",
+      "pos": "n.",
+      "meanings": [
+        "天资、天赋"
+      ]
+    },
+    {
+      "word": "head start",
+      "pos": "phr.",
+      "meanings": [
+        "起步前的优势"
+      ]
+    },
+    {
+      "word": "scenario",
+      "pos": "n.",
+      "meanings": [
+        "设想",
+        "方案",
+        "预测"
+      ]
+    },
+    {
+      "word": "lawyer",
+      "pos": "n.",
+      "meanings": [
+        "律师"
+      ]
+    },
+    {
+      "word": "assemble",
+      "pos": "vt./vi.",
+      "meanings": [
+        "组装、装配",
+        "收集、聚集、集合"
+      ]
+    },
+    {
+      "word": "drawer",
+      "pos": "n.",
+      "meanings": [
+        "抽屉"
+      ]
+    },
+    {
+      "word": "a chest of drawers",
+      "pos": "phr.",
+      "meanings": [
+        "抽屉柜"
+      ]
+    },
+    {
+      "word": "breast",
+      "pos": "n.",
+      "meanings": [
+        "乳房",
+        "胸部"
+      ]
+    },
+    {
+      "word": "hydrogen",
+      "pos": "n.",
+      "meanings": [
+        "氢、氢气"
+      ]
+    },
+    {
+      "word": "radium",
+      "pos": "n.",
+      "meanings": [
+        "镭"
+      ]
+    },
+    {
+      "word": "wrist",
+      "pos": "n.",
+      "meanings": [
+        "手腕、腕关节"
+      ]
+    },
+    {
+      "word": "bridegroom",
+      "pos": "n.",
+      "meanings": [
+        "新郎"
+      ]
+    },
+    {
+      "word": "geometry",
+      "pos": "n.",
+      "meanings": [
+        "几何学",
+        "几何图形"
+      ]
+    },
+    {
+      "word": "debt",
+      "pos": "n.",
+      "meanings": [
+        "债务、欠款"
+      ]
+    },
+    {
+      "word": "categorise",
+      "pos": "vt.",
+      "meanings": [
+        "把……分类（加以归类）"
+      ]
+    },
+    {
+      "word": "profile",
+      "pos": "n./vt.",
+      "meanings": [
+        "简介、概述",
+        "侧面轮廓",
+        "扼要介绍、写简介"
+      ]
+    },
+    {
+      "word": "participant",
+      "pos": "n.",
+      "meanings": [
+        "参与者、参加者"
+      ]
+    },
+    {
+      "word": "code",
+      "pos": "n./vt.",
+      "meanings": [
+        "代码、密码",
+        "编码、把……译成密码"
+      ]
+    },
+    {
+      "word": "orient",
+      "pos": "vt.",
+      "meanings": [
+        "使适应",
+        "使面对",
+        "确定方向"
+      ]
+    },
+    {
+      "word": "detective",
+      "pos": "n.",
+      "meanings": [
+        "侦探、警探"
+      ]
+    },
+    {
+      "word": "graphic",
+      "pos": "n./adj.",
+      "meanings": [
+        "图表、图形",
+        "图画",
+        "绘画的、图案的"
+      ]
+    },
+    {
+      "word": "estate",
+      "pos": "n.",
+      "meanings": [
+        "庄园",
+        "住宅区",
+        "工业区"
+      ]
+    },
+    {
+      "word": "(real) estate agent",
+      "pos": "phr.",
+      "meanings": [
+        "房地产经纪人"
+      ]
+    },
+    {
+      "word": "accountant",
+      "pos": "n.",
+      "meanings": [
+        "会计、会计师"
+      ]
+    },
+    {
+      "word": "spy",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "密探、间谍",
+        "从事间谍活动",
+        "突然看见",
+        "发现"
+      ]
+    },
+    {
+      "word": "justice",
+      "pos": "n.",
+      "meanings": [
+        "公平、公正",
+        "合理"
+      ]
+    },
+    {
+      "word": "accuse",
+      "pos": "vt.",
+      "meanings": [
+        "控告、控诉",
+        "谴责"
+      ]
+    },
+    {
+      "word": "come to a conclusion",
+      "pos": "phr.",
+      "meanings": [
+        "得出结论"
+      ]
+    },
+    {
+      "word": "greedy",
+      "pos": "adj.",
+      "meanings": [
+        "贪婪的、贪心的"
+      ]
+    },
+    {
+      "word": "entrepreneur",
+      "pos": "n.",
+      "meanings": [
+        "创业者、企业家"
+      ]
+    },
+    {
+      "word": "receptionist",
+      "pos": "n.",
+      "meanings": [
+        "接待员"
+      ]
+    },
+    {
+      "word": "socialist",
+      "pos": "adj./n.",
+      "meanings": [
+        "社会主义的",
+        "社会主义者"
+      ]
+    },
+    {
+      "word": "communist",
+      "pos": "adj./n.",
+      "meanings": [
+        "共产主义的",
+        "共产主义者"
+      ]
+    },
+    {
+      "word": "dedicate",
+      "pos": "vt.",
+      "meanings": [
+        "把……奉献给"
+      ]
+    },
+    {
+      "word": "fox",
+      "pos": "n.",
+      "meanings": [
+        "狐狸",
+        "狡猾的人"
+      ]
+    },
+    {
+      "word": "council",
+      "pos": "n.",
+      "meanings": [
+        "委员会",
+        "市政服务机构"
+      ]
+    },
+    {
+      "word": "canal",
+      "pos": "n.",
+      "meanings": [
+        "运河",
+        "灌溉渠"
+      ]
+    },
+    {
+      "word": "attend to",
+      "pos": "phr.",
+      "meanings": [
+        "关怀、照料",
+        "处理"
+      ]
+    },
+    {
+      "word": "supervise",
+      "pos": "vt./vi.",
+      "meanings": [
+        "主管、指导、监督"
+      ]
+    },
+    {
+      "word": "handwriting",
+      "pos": "n.",
+      "meanings": [
+        "书法",
+        "书写",
+        "笔迹"
+      ]
+    },
+    {
+      "word": "disk",
+      "pos": "n.",
+      "meanings": [
+        "磁盘、盘"
+      ]
+    },
+    {
+      "word": "parking",
+      "pos": "n.",
+      "meanings": [
+        "停车位",
+        "停车"
+      ]
+    },
+    {
+      "word": "camel",
+      "pos": "n.",
+      "meanings": [
+        "骆驼"
+      ]
+    },
+    {
+      "word": "fry",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "油煎的食物",
+        "油炸、油炒、油煎"
+      ]
+    },
+    {
+      "word": "purse",
+      "pos": "n.",
+      "meanings": [
+        "钱包、皮夹子（尤指女用）"
+      ]
+    },
+    {
+      "word": "sew",
+      "pos": "vi./vt.",
+      "meanings": [
+        "缝制、缝",
+        "做针线活"
+      ]
+    },
+    {
+      "word": "knit",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "编织、针织",
+        "（使）紧密结合",
+        "编织的衣服、针织衫"
+      ]
+    },
+    {
+      "word": "wool",
+      "pos": "n.",
+      "meanings": [
+        "毛",
+        "毛线",
+        "毛料"
+      ]
+    },
+    {
+      "word": "intermediate",
+      "pos": "adj.",
+      "meanings": [
+        "中级的、中等的",
+        "中间的"
+      ]
+    },
+    {
+      "word": "priority",
+      "pos": "n.",
+      "meanings": [
+        "优先事项、首要的事",
+        "优先"
+      ]
+    },
+    {
+      "word": "proficiency",
+      "pos": "n.",
+      "meanings": [
+        "熟练、娴熟",
+        "精通"
+      ]
+    },
+    {
+      "word": "cage",
+      "pos": "n./vt.",
+      "meanings": [
+        "笼子",
+        "关在笼子里"
+      ]
+    },
+    {
+      "word": "collar",
+      "pos": "n.",
+      "meanings": [
+        "（动物）颈圈",
+        "衣领"
+      ]
+    },
+    {
+      "word": "flea collar",
+      "pos": "phr.",
+      "meanings": [
+        "灭蚤颈圈"
+      ]
+    },
+    {
+      "word": "finance",
+      "pos": "n./vt.",
+      "meanings": [
+        "资金",
+        "财政",
+        "金融",
+        "提供资金"
+      ]
+    },
+    {
+      "word": "receipt",
+      "pos": "n.",
+      "meanings": [
+        "收据",
+        "接收"
+      ]
+    },
+    {
+      "word": "certificate",
+      "pos": "n.",
+      "meanings": [
+        "合格证书",
+        "证明"
+      ]
+    },
+    {
+      "word": "employer",
+      "pos": "n.",
+      "meanings": [
+        "雇主、老板"
+      ]
+    },
+    {
+      "word": "desert",
+      "pos": "n.",
+      "meanings": [
+        "沙漠、荒漠"
+      ]
+    },
+    {
+      "word": "acquire",
+      "pos": "vt.",
+      "meanings": [
+        "获得、购得"
+      ]
+    }
+  ]
+}

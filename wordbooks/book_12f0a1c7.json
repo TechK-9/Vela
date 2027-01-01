@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "procedural",
+      "pos": "adj.",
+      "meanings": [
+        "程序上的，程序性的",
+        "（法学）程序法的，诉讼程序上的",
+        "（计算机）过程式的，程序化的"
+      ]
+    },
+    {
+      "word": "mentality",
+      "pos": "n.",
+      "meanings": [
+        "心态，思维方式",
+        "智力，智能"
+      ]
+    },
+    {
+      "word": "mentally",
+      "pos": "adv.",
+      "meanings": [
+        "精神上，智力上，思想上"
+      ]
+    },
+    {
+      "word": "intellect",
+      "pos": "n.",
+      "meanings": [
+        "智力，思维能力",
+        "才智出众者"
+      ]
+    },
+    {
+      "word": "intellectual",
+      "pos": "adj.",
+      "meanings": [
+        "智力的，理智的",
+        "才智超群的",
+        "需智力的"
+      ]
+    },
+    {
+      "word": "intelligence",
+      "pos": "n.",
+      "meanings": [
+        "智力，才智",
+        "智能",
+        "情报，谍报"
+      ]
+    },
+    {
+      "word": "intelligently",
+      "pos": "adv.",
+      "meanings": [
+        "聪明地，明智地，智能地"
+      ]
+    },
+    {
+      "word": "intelligible",
+      "pos": "adj.",
+      "meanings": [
+        "可理解的，明白易懂的",
+        "只能凭智力理解的"
+      ]
+    },
+    {
+      "word": "grave",
+      "pos": "n.",
+      "meanings": [
+        "坟墓，墓穴",
+        "死亡，终结",
+        "（废旧机器等的）堆积处"
+      ]
+    },
+    {
+      "word": "gravitate",
+      "pos": "vi.",
+      "meanings": [
+        "向……移动，被吸引到",
+        "（物理）受重力（或其他引力）作用而运动（或倾向于运动）"
+      ]
+    },
+    {
+      "word": "gravitation",
+      "pos": "n.",
+      "meanings": [
+        "万有引力，重力",
+        "移动，吸引"
+      ]
+    },
+    {
+      "word": "gravitational",
+      "pos": "adj.",
+      "meanings": [
+        "（物理）重力的，引力的，由引力（重力）引起的"
+      ]
+    },
+    {
+      "word": "universal",
+      "pos": "adj.",
+      "meanings": [
+        "普遍的，全体的，全世界的",
+        "通用的，万能的",
+        "（逻）全称的，总称的"
+      ]
+    },
+    {
+      "word": "determinant",
+      "pos": "n.",
+      "meanings": [
+        "决定性因素，决定条件",
+        "决定子，因子",
+        "行列式，方阵"
+      ]
+    },
+    {
+      "word": "determinate",
+      "pos": "adj.",
+      "meanings": [
+        "确定的，限定的，明确的",
+        "（植物学）有限生长的，有限花序的",
+        "（结构力学）静定的"
+      ]
+    },
+    {
+      "word": "determinism",
+      "pos": "n.",
+      "meanings": [
+        "决定论（认为一切事件和行动皆由先前原因或条件必然导致，通常被认为否定自由意志）",
+        "（科学技术）确定性（系统行为完全由其初始状态和输入决定的性质）"
+      ]
+    },
+    {
+      "word": "deterministic",
+      "pos": "adj.",
+      "meanings": [
+        "确定性的",
+        "决定论的，命运注定论的，宿命的"
+      ]
+    },
+    {
+      "word": "launching",
+      "pos": "n.",
+      "meanings": [
+        "发射",
+        "下水",
+        "发起，创设，推出"
+      ]
+    },
+    {
+      "word": "orbital",
+      "pos": "adj.",
+      "meanings": [
+        "轨道的",
+        "（公路）环城的",
+        "眼眶的"
+      ]
+    },
+    {
+      "word": "leaping",
+      "pos": "adj.",
+      "meanings": [
+        "跳跃，跃起（leap 的现在分词",
+        "也可表示急速移动或猛增）",
+        "跳跃的，跳跃而行的"
+      ]
+    },
+    {
+      "word": "agent",
+      "pos": "n.",
+      "meanings": [
+        "（人工智能领域）智能体",
+        "代理人，代理商",
+        "（艺术界的）经纪人"
+      ]
+    },
+    {
+      "word": "disappoint",
+      "pos": "vt.",
+      "meanings": [
+        "使失望",
+        "使破灭，使落空"
+      ]
+    },
+    {
+      "word": "disappointing",
+      "pos": "adj.",
+      "meanings": [
+        "令人失望的，令人扫兴的",
+        "（使）失望（disappoint 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "disappointingly",
+      "pos": "adv.",
+      "meanings": [
+        "令人失望地",
+        "令人失望的是"
+      ]
+    },
+    {
+      "word": "disappointment",
+      "pos": "n.",
+      "meanings": [
+        "失望，沮丧",
+        "令人失望的人，让人扫兴的事"
+      ]
+    },
+    {
+      "word": "desirability",
+      "pos": "n.",
+      "meanings": [
+        "欲求，希求",
+        "性感"
+      ]
+    },
+    {
+      "word": "desirable",
+      "pos": "adj.",
+      "meanings": [
+        "令人向往的，值得拥有的",
+        "可取的",
+        "性感的"
+      ]
+    },
+    {
+      "word": "desired",
+      "pos": "adj.",
+      "meanings": [
+        "期望得到的，希望实现的",
+        "渴望，想望",
+        "要求，请求"
+      ]
+    },
+    {
+      "word": "desirous",
+      "pos": "adj.",
+      "meanings": [
+        "想要的，渴望的"
+      ]
+    },
+    {
+      "word": "independence",
+      "pos": "n.",
+      "meanings": [
+        "独立，自主",
+        "（国家的）独立",
+        "（国家或地区的）政治独立日期"
+      ]
+    },
+    {
+      "word": "spaceship",
+      "pos": "n.",
+      "meanings": [
+        "宇宙飞船"
+      ]
+    },
+    {
+      "word": "jaded",
+      "pos": "adj.",
+      "meanings": [
+        "厌倦的，腻烦的",
+        "疲倦不堪的，精疲力竭的",
+        "使疲倦，使厌倦"
+      ]
+    },
+    {
+      "word": "docking",
+      "pos": "n.",
+      "meanings": [
+        "（船舶）入坞，靠码头，系泊",
+        "（航天器的）对接",
+        "（电子设备的）停靠，接入扩展坞"
+      ]
+    },
+    {
+      "word": "sign",
+      "pos": "n.",
+      "meanings": [
+        "指示牌，标志",
+        "迹象，征兆",
+        "示意动作，手势"
+      ]
+    },
+    {
+      "word": "signaling",
+      "pos": "n.",
+      "meanings": [
+        "发信号，打信号",
+        "（生物学）信号传导，信号转导",
+        "（电信）信令"
+      ]
+    },
+    {
+      "word": "signed",
+      "pos": "adj.",
+      "meanings": [
+        "已签字的，已签署的",
+        "（数学、计算机）有符号的，有正负之分的",
+        "用手语表达的，配有手语翻译的"
+      ]
+    },
+    {
+      "word": "recyclable",
+      "pos": "adj.",
+      "meanings": [
+        "可回收利用的，可再循环的",
+        "可回收物品"
+      ]
+    },
+    {
+      "word": "recycling",
+      "pos": "n.",
+      "meanings": [
+        "回收利用",
+        "回收利用物",
+        "回收利用，再利用"
+      ]
+    },
+    {
+      "word": "muscular",
+      "pos": "adj.",
+      "meanings": [
+        "肌肉的，影响肌肉的",
+        "肌肉发达的，强壮的",
+        "强劲有力的"
+      ]
+    },
+    {
+      "word": "musculature",
+      "pos": "n.",
+      "meanings": [
+        "肌肉组织",
+        "（解剖）肌肉系统"
+      ]
+    },
+    {
+      "word": "lacking",
+      "pos": "adj.",
+      "meanings": [
+        "缺乏的，不足的（常与 in 连用）",
+        "缺失的，不存在的",
+        "有缺陷的，不充分的"
+      ]
+    },
+    {
+      "word": "floating",
+      "pos": "adj.",
+      "meanings": [
+        "不固定的，流动的",
+        "（水或空气中）漂浮的，悬浮的",
+        "（身体部位）浮游的，不在正常位置的"
+      ]
+    },
+    {
+      "word": "other",
+      "pos": "adj.",
+      "meanings": [
+        "（表示与已知的人或事物不同）别的，另外的",
+        "（表示在与已知的人或事物同一类中）别的，另外的",
+        "（两个中）另一的"
+      ]
+    },
+    {
+      "word": "currently",
+      "pos": "adv.",
+      "meanings": [
+        "现时，当前"
+      ]
+    },
+    {
+      "word": "suffice",
+      "pos": "vi.",
+      "meanings": [
+        "足够，足以",
+        "满足……的需求",
+        "有能力"
+      ]
+    },
+    {
+      "word": "sufficiently",
+      "pos": "adv.",
+      "meanings": [
+        "充分地，足够地"
+      ]
+    },
+    {
+      "word": "toweling",
+      "pos": "n.",
+      "meanings": [
+        "毛巾料，毛巾布（同 towelling）",
+        "用毛巾擦干",
+        "鞭打（towel 的现在分词）"
+      ]
+    },
+    {
+      "word": "facile",
+      "pos": "adj.",
+      "meanings": [
+        "（言语或理论）肤浅的，轻率的，未经深思熟虑的",
+        "容易做到的，轻松完成的",
+        "灵巧的，敏捷的，流畅的"
+      ]
+    },
+    {
+      "word": "keenly",
+      "pos": "adv.",
+      "meanings": [
+        "敏锐地",
+        "强烈地，深切地，热切地",
+        "锐利地"
+      ]
+    },
+    {
+      "word": "keenness",
+      "pos": "n.",
+      "meanings": [
+        "热切，渴望，热情",
+        "敏锐，敏捷",
+        "锐利，锋利"
+      ]
+    },
+    {
+      "word": "arguable",
+      "pos": "adj.",
+      "meanings": [
+        "无把握的，有疑问的",
+        "可论证的，有论据的"
+      ]
+    },
+    {
+      "word": "arguably",
+      "pos": "adv.",
+      "meanings": [
+        "可论证地，按理"
+      ]
+    },
+    {
+      "word": "arguing",
+      "pos": "n.",
+      "meanings": [
+        "争吵，争辩，辩论（argue 的现在分词）",
+        "争吵，争论（通常不可数）"
+      ]
+    },
+    {
+      "word": "argumentation",
+      "pos": "n.",
+      "meanings": [
+        "论证，推论",
+        "争论，辩论"
+      ]
+    },
+    {
+      "word": "argumentative",
+      "pos": "adj.",
+      "meanings": [
+        "好争辩的，好争吵的",
+        "系统化推理的，按部就班地论证的",
+        "争辩的，辩论的"
+      ]
+    },
+    {
+      "word": "fatalism",
+      "pos": "n.",
+      "meanings": [
+        "宿命论",
+        "听天由命的心态"
+      ]
+    },
+    {
+      "word": "fatality",
+      "pos": "n.",
+      "meanings": [
+        "（灾难、事故中的）死亡",
+        "致命性",
+        "宿命"
+      ]
+    },
+    {
+      "word": "fatally",
+      "pos": "adv.",
+      "meanings": [
+        "致命地",
+        "严重地，无可挽回地",
+        "命中注定地，不可避免地"
+      ]
+    },
+    {
+      "word": "fate",
+      "pos": "n.",
+      "meanings": [
+        "命运",
+        "注定",
+        "【名】 （Fate）（英）费特（人名）"
+      ]
+    },
+    {
+      "word": "fated",
+      "pos": "adj.",
+      "meanings": [
+        "命中注定的，宿命的",
+        "受命运支配的"
+      ]
+    },
+    {
+      "word": "fateful",
+      "pos": "adj.",
+      "meanings": [
+        "重大的，决定性的",
+        "命中注定的，宿命的"
+      ]
+    },
+    {
+      "word": "shallowness",
+      "pos": "n.",
+      "meanings": [
+        "浅",
+        "肤浅"
+      ]
+    },
+    {
+      "word": "patterned",
+      "pos": "adj.",
+      "meanings": [
+        "有图案的，组成图案的",
+        "（科技）图案化的，图形化的",
+        "pattern 的过去式和过去分词：形成图案"
+      ]
+    },
+    {
+      "word": "analyst",
+      "pos": "n.",
+      "meanings": [
+        "分析者，化验员",
+        "心理分析师"
+      ]
+    },
+    {
+      "word": "analyze",
+      "pos": "vt.",
+      "meanings": [
+        "对……进行分析，剖析，研究（等于 analyse）",
+        "对……进行分解，解析（常用于科学、数学、语法、化学等领域）",
+        "（心理学）对……进行精神分析"
+      ]
+    },
+    {
+      "word": "regularity",
+      "pos": "n.",
+      "meanings": [
+        "规律性，经常性",
+        "匀称，端正",
+        "有规则的东西，有规律的事物"
+      ]
+    },
+    {
+      "word": "foaming",
+      "pos": "adj.",
+      "meanings": [
+        "起泡的，满是泡沫的，泡沫飞溅的",
+        "吐白沫的",
+        "起泡沫，发泡（foam 的现在分词）"
+      ]
+    },
+    {
+      "word": "resourceful",
+      "pos": "adj.",
+      "meanings": [
+        "足智多谋的，机敏的"
+      ]
+    },
+    {
+      "word": "close",
+      "pos": "adj.",
+      "meanings": [
+        "（使）关闭",
+        "合上，合拢",
+        "（使）暂时性关闭"
+      ]
+    },
+    {
+      "word": "closed",
+      "pos": "adj.",
+      "meanings": [
+        "关着的，闭合的",
+        "闭关自守的，不愿接受新思想的",
+        "（部件、成员或答案的数量）有限定的，固定的"
+      ]
+    },
+    {
+      "word": "mysterious",
+      "pos": "adj.",
+      "meanings": [
+        "不可思议的，难以理解的",
+        "（人）神秘的，陌生的",
+        "保密的，故弄玄虚的"
+      ]
+    },
+    {
+      "word": "mysteriously",
+      "pos": "adv.",
+      "meanings": [
+        "神秘地",
+        "难以理解地",
+        "故弄玄虚地"
+      ]
+    },
+    {
+      "word": "mystic",
+      "pos": "adj.",
+      "meanings": [
+        "神秘的",
+        "神秘主义的",
+        "神秘主义者"
+      ]
+    },
+    {
+      "word": "mystical",
+      "pos": "adj.",
+      "meanings": [
+        "神秘的，难以理解的",
+        "神秘主义的，与神秘主义相关的"
+      ]
+    },
+    {
+      "word": "mysticism",
+      "pos": "n.",
+      "meanings": [
+        "神秘主义（通过冥想、祷告等寻求与神或终极实在相通的宗教实践）",
+        "晦涩难懂、非理性的思想或学说（常含贬义）"
+      ]
+    },
+    {
+      "word": "mystification",
+      "pos": "n.",
+      "meanings": [
+        "神秘化",
+        "困惑不解",
+        "骗人的把戏"
+      ]
+    },
+    {
+      "word": "mystify",
+      "pos": "vt.",
+      "meanings": [
+        "使迷惑，使困惑",
+        "使神秘化"
+      ]
+    },
+    {
+      "word": "mystique",
+      "pos": "n.",
+      "meanings": [
+        "奥秘，神秘性",
+        "神秘气氛"
+      ]
+    },
+    {
+      "word": "attached",
+      "pos": "adj.",
+      "meanings": [
+        "非常喜欢……的，热爱……的",
+        "为……工作的",
+        "隶属于……，附属的"
+      ]
+    },
+    {
+      "word": "attachment",
+      "pos": "n.",
+      "meanings": [
+        "附加设备，附属物",
+        "（邮件）附件",
+        "文件附件"
+      ]
+    }
+  ]
+}

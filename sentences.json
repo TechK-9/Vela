@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "sentences": [
+    {
+      "word": "abandon",
+      "sentence": "They had to ___ the plan because of the storm.",
+      "meaning": "放弃",
+      "translation": "由于暴风雨，他们不得不放弃这个计划。"
+    },
+    {
+      "word": "absorb",
+      "sentence": "Plants ___ water through their roots.",
+      "meaning": "吸收",
+      "translation": "植物通过根部吸收水分。"
+    },
+    {
+      "word": "accurate",
+      "sentence": "The weather forecast was surprisingly ___.",
+      "meaning": "准确的",
+      "translation": "天气预报出奇地准确。"
+    },
+    {
+      "word": "approach",
+      "sentence": "We need a new ___ to solve this problem.",
+      "meaning": "方法",
+      "translation": "我们需要一种新方法来解决这个问题。"
+    },
+    {
+      "word": "benefit",
+      "sentence": "Regular exercise can ___ your health.",
+      "meaning": "使受益",
+      "translation": "经常锻炼有益于你的健康。"
+    },
+    {
+      "word": "conflict",
+      "sentence": "The two sides are in ___ over the new policy.",
+      "meaning": "冲突",
+      "translation": "双方在新政策上存在冲突。"
+    },
+    {
+      "word": "concentrate",
+      "sentence": "It is hard to ___ when the room is noisy.",
+      "meaning": "专心",
+      "translation": "房间很吵时很难专心。"
+    },
+    {
+      "word": "consume",
+      "sentence": "This machine can ___ a lot of electricity.",
+      "meaning": "消耗",
+      "translation": "这台机器会消耗大量电力。"
+    },
+    {
+      "word": "contribute",
+      "sentence": "Everyone should ___ to the project.",
+      "meaning": "贡献",
+      "translation": "每个人都应该为这个项目做出贡献。"
+    },
+    {
+      "word": "decline",
+      "sentence": "The number of visitors began to ___ last year.",
+      "meaning": "下降",
+      "translation": "去年游客数量开始下降。"
+    },
+    {
+      "word": "demonstrate",
+      "sentence": "The teacher will ___ how the experiment works.",
+      "meaning": "演示",
+      "translation": "老师将演示这个实验是如何进行的。"
+    },
+    {
+      "word": "establish",
+      "sentence": "They hope to ___ a new company next year.",
+      "meaning": "建立",
+      "translation": "他们希望明年建立一家新公司。"
+    },
+    {
+      "word": "factor",
+      "sentence": "Cost is an important ___ in our decision.",
+      "meaning": "因素",
+      "translation": "成本是我们决策中的一个重要因素。"
+    },
+    {
+      "word": "maintain",
+      "sentence": "It is important to ___ a healthy diet.",
+      "meaning": "维持",
+      "translation": "保持健康的饮食很重要。"
+    },
+    {
+      "word": "observe",
+      "sentence": "Scientists ___ the stars every night.",
+      "meaning": "观察",
+      "translation": "科学家们每晚观察星星。"
+    },
+    {
+      "word": "possess",
+      "sentence": "They ___ a rare talent for music.",
+      "meaning": "拥有",
+      "translation": "他们拥有罕见的音乐天赋。"
+    },
+    {
+      "word": "provide",
+      "sentence": "The school will ___ free lunch for students.",
+      "meaning": "提供",
+      "translation": "学校将为学生们提供免费午餐。"
+    },
+    {
+      "word": "complex",
+      "sentence": "The human brain is a highly ___ organ.",
+      "meaning": "复杂的",
+      "translation": "人脑是一个高度复杂的器官。"
+    },
+    {
+      "word": "efficient",
+      "sentence": "A good plan makes the work more ___.",
+      "meaning": "效率高的",
+      "translation": "好的计划能让工作更高效。"
+    },
+    {
+      "word": "contrast",
+      "sentence": "There is a clear ___ between the two pictures.",
+      "meaning": "差异",
+      "translation": "这两幅图之间有明显的差异。"
+    },
+    {
+      "word": "account for",
+      "sentence": "Farmers ___ nearly half of the local population.",
+      "meaning": "占……比例",
+      "translation": "农民占当地人口的近一半。"
+    },
+    {
+      "word": "acquire",
+      "sentence": "Children ___ their first language by listening to others.",
+      "meaning": "习得",
+      "translation": "孩子们通过听别人说话习得母语。"
+    },
+    {
+      "word": "adapt",
+      "sentence": "It took him a while to ___ to the new school.",
+      "meaning": "适应",
+      "translation": "他花了一段时间才适应新学校。"
+    },
+    {
+      "word": "admire",
+      "sentence": "I really ___ her courage to speak in public.",
+      "meaning": "钦佩",
+      "translation": "我真的很钦佩她当众发言的勇气。"
+    },
+    {
+      "word": "affect",
+      "sentence": "Lack of sleep can ___ your memory.",
+      "meaning": "影响",
+      "translation": "睡眠不足会影响你的记忆力。"
+    },
+    {
+      "word": "announce",
+      "sentence": "The school will ___ the results on Friday.",
+      "meaning": "宣布",
+      "translation": "学校将在周五宣布结果。"
+    },
+    {
+      "word": "appreciate",
+      "sentence": "I ___ your help with the project.",
+      "meaning": "感激",
+      "translation": "我很感激你在这个项目上的帮助。"
+    },
+    {
+      "word": "assume",
+      "sentence": "We should not ___ that everyone agrees with us.",
+      "meaning": "假设",
+      "translation": "我们不应该假设每个人都同意我们。"
+    },
+    {
+      "word": "available",
+      "sentence": "The library is ___ to all students.",
+      "meaning": "可用的",
+      "translation": "图书馆对所有学生开放使用。"
+    },
+    {
+      "word": "aware",
+      "sentence": "She was not ___ of the danger ahead.",
+      "meaning": "意识到的",
+      "translation": "她没有意识到前方的危险。"
+    },
+    {
+      "word": "balance",
+      "sentence": "It is hard to ___ study and part-time work.",
+      "meaning": "平衡",
+      "translation": "很难平衡学习和兼职工作。"
+    },
+    {
+      "word": "claim",
+      "sentence": "They ___ that they had never seen the letter.",
+      "meaning": "声称",
+      "translation": "他们声称自己从未见过那封信。"
+    },
+    {
+      "word": "compete",
+      "sentence": "Hundreds of students will ___ for the scholarship.",
+      "meaning": "竞争",
+      "translation": "数百名学生将竞争这项奖学金。"
+    },
+    {
+      "word": "confirm",
+      "sentence": "Please ___ your booking by email.",
+      "meaning": "确认",
+      "translation": "请通过电子邮件确认你的预订。"
+    },
+    {
+      "word": "consequence",
+      "sentence": "One serious ___ of the flood was the loss of crops.",
+      "meaning": "后果",
+      "translation": "这场洪水的一个严重后果是庄稼损失。"
+    },
+    {
+      "word": "convince",
+      "sentence": "The facts ___ me that he is honest.",
+      "meaning": "使信服",
+      "translation": "这些事实使我确信他是诚实的。"
+    },
+    {
+      "word": "crucial",
+      "sentence": "Sleep plays a ___ role in learning.",
+      "meaning": "关键的",
+      "translation": "睡眠在学习中起着关键作用。"
+    },
+    {
+      "word": "demand",
+      "sentence": "There is a growing ___ for clean energy.",
+      "meaning": "需求",
+      "translation": "对清洁能源的需求日益增长。"
+    },
+    {
+      "word": "determine",
+      "sentence": "The weather will ___ whether the match goes ahead.",
+      "meaning": "决定",
+      "translation": "天气将决定比赛是否继续进行。"
+    },
+    {
+      "word": "distinguish",
+      "sentence": "It is hard to ___ the twins from each other.",
+      "meaning": "区分",
+      "translation": "很难把这对双胞胎区分开。"
+    },
+    {
+      "word": "emerge",
+      "sentence": "New problems ___ when the project started.",
+      "meaning": "出现",
+      "translation": "项目开始时出现了新的问题。"
+    },
+    {
+      "word": "emphasize",
+      "sentence": "Teachers ___ the importance of reading every day.",
+      "meaning": "强调",
+      "translation": "老师们强调每天阅读的重要性。"
+    },
+    {
+      "word": "encourage",
+      "sentence": "Parents should ___ their children to try new things.",
+      "meaning": "鼓励",
+      "translation": "父母应该鼓励孩子尝试新事物。"
+    },
+    {
+      "word": "ensure",
+      "sentence": "Please check the list to ___ that nothing is missing.",
+      "meaning": "确保",
+      "translation": "请检查清单以确保没有遗漏。"
+    },
+    {
+      "word": "essential",
+      "sentence": "Water is ___ for all living things.",
+      "meaning": "必不可少的",
+      "translation": "水对所有生物都是必不可少的。"
+    },
+    {
+      "word": "evidence",
+      "sentence": "There is no ___ that he stole the money.",
+      "meaning": "证据",
+      "translation": "没有证据表明他偷了钱。"
+    },
+    {
+      "word": "expand",
+      "sentence": "The company plans to ___ into overseas markets.",
+      "meaning": "扩展",
+      "translation": "公司计划向海外市场扩展。"
+    },
+    {
+      "word": "explore",
+      "sentence": "Scientists continue to ___ the deep sea.",
+      "meaning": "探索",
+      "translation": "科学家们继续探索深海。"
+    },
+    {
+      "word": "frequent",
+      "sentence": "He is a ___ visitor to the city library.",
+      "meaning": "频繁的",
+      "translation": "他是市图书馆的常客。"
+    },
+    {
+      "word": "generate",
+      "sentence": "Solar panels ___ electricity from sunlight.",
+      "meaning": "产生",
+      "translation": "太阳能电池板利用阳光发电。"
+    },
+    {
+      "word": "identify",
+      "sentence": "Can you ___ the problem in this sentence?",
+      "meaning": "识别",
+      "translation": "你能识别出这个句子中的问题吗？"
+    },
+    {
+      "word": "ignore",
+      "sentence": "You should not ___ the doctor's advice.",
+      "meaning": "忽视",
+      "translation": "你不应该忽视医生的建议。"
+    },
+    {
+      "word": "impact",
+      "sentence": "The ___ of the news was felt across the country.",
+      "meaning": "冲击",
+      "translation": "全国都感受到了这条新闻的冲击。"
+    },
+    {
+      "word": "inspire",
+      "sentence": "Good books can ___ us to see the world differently.",
+      "meaning": "启发",
+      "translation": "好书能启发我们用不同的方式看世界。"
+    },
+    {
+      "word": "involve",
+      "sentence": "The job will ___ a lot of travelling.",
+      "meaning": "涉及",
+      "translation": "这份工作会涉及大量出差。"
+    },
+    {
+      "word": "opportunity",
+      "sentence": "This trip is a good ___ to learn about history.",
+      "meaning": "机会",
+      "translation": "这次旅行是了解历史的好机会。"
+    },
+    {
+      "word": "participate",
+      "sentence": "All students are welcome to ___ in the debate.",
+      "meaning": "参加",
+      "translation": "欢迎所有学生参加这场辩论。"
+    },
+    {
+      "word": "persuade",
+      "sentence": "She tried to ___ him to change his mind.",
+      "meaning": "劝说",
+      "translation": "她试图劝说他改变主意。"
+    },
+    {
+      "word": "potential",
+      "sentence": "The young player has great ___.",
+      "meaning": "潜力",
+      "translation": "这位年轻球员很有潜力。"
+    },
+    {
+      "word": "predict",
+      "sentence": "Experts cannot ___ the exact date of the storm.",
+      "meaning": "预测",
+      "translation": "专家无法预测风暴的确切日期。"
+    },
+    {
+      "word": "prevent",
+      "sentence": "Regular exercise can help ___ heart disease.",
+      "meaning": "预防",
+      "translation": "经常锻炼有助于预防心脏病。"
+    },
+    {
+      "word": "promote",
+      "sentence": "The campaign aims to ___ healthy eating.",
+      "meaning": "促进",
+      "translation": "这项活动旨在促进健康饮食。"
+    },
+    {
+      "word": "recognize",
+      "sentence": "I did not ___ him after so many years.",
+      "meaning": "认出",
+      "translation": "这么多年后我没认出他。"
+    },
+    {
+      "word": "reduce",
+      "sentence": "We should ___ the amount of plastic we use.",
+      "meaning": "减少",
+      "translation": "我们应该减少塑料的使用量。"
+    },
+    {
+      "word": "reflect",
+      "sentence": "His words ___ his true feelings.",
+      "meaning": "反映",
+      "translation": "他的话反映了他的真实感受。"
+    },
+    {
+      "word": "remain",
+      "sentence": "Only a few old houses ___ in the village.",
+      "meaning": "剩下",
+      "translation": "村里只剩下几座老房子。"
+    },
+    {
+      "word": "replace",
+      "sentence": "We need to ___ the broken window.",
+      "meaning": "更换",
+      "translation": "我们需要更换这扇破窗户。"
+    },
+    {
+      "word": "require",
+      "sentence": "These tasks ___ patience and care.",
+      "meaning": "需要",
+      "translation": "这些任务需要耐心和细心。"
+    },
+    {
+      "word": "respond",
+      "sentence": "Please ___ to my email as soon as possible.",
+      "meaning": "回应",
+      "translation": "请尽快回复我的邮件。"
+    },
+    {
+      "word": "reveal",
+      "sentence": "The results ___ a surprising fact about sleep.",
+      "meaning": "揭示",
+      "translation": "这些结果揭示了关于睡眠的一个惊人事实。"
+    },
+    {
+      "word": "significant",
+      "sentence": "There has been a ___ change in the weather.",
+      "meaning": "显著的",
+      "translation": "天气发生了显著变化。"
+    }
+  ]
+}

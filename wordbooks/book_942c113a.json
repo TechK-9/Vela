@@ -1,0 +1,477 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "hybrid",
+      "pos": "n.",
+      "meanings": [
+        "杂交植（动）物、合成物、混合动力车"
+      ]
+    },
+    {
+      "word": "devote",
+      "pos": "vt.",
+      "meanings": [
+        "把……献（给）、把……专用于",
+        "专心于"
+      ]
+    },
+    {
+      "word": "devote...to",
+      "pos": "phr.",
+      "meanings": [
+        "把……用于、献身、致力、专心"
+      ]
+    },
+    {
+      "word": "shortage",
+      "pos": "n.",
+      "meanings": [
+        "不足、缺少、短缺"
+      ]
+    },
+    {
+      "word": "tackle",
+      "pos": "vt.",
+      "meanings": [
+        "解决（难题）、应付（局面）、处理"
+      ]
+    },
+    {
+      "word": "crisis",
+      "pos": "n.",
+      "meanings": [
+        "危机、危急关头"
+      ]
+    },
+    {
+      "word": "boost",
+      "pos": "n.",
+      "meanings": [
+        "使增长、使兴旺",
+        "增长、提高、激励"
+      ]
+    },
+    {
+      "word": "yield",
+      "pos": "vi.",
+      "meanings": [
+        "产量、产出",
+        "出产（作物）、产生（收益、效益等）",
+        "屈服、让步"
+      ]
+    },
+    {
+      "word": "convince",
+      "pos": "vt.",
+      "meanings": [
+        "使相信、使确信、说服"
+      ]
+    },
+    {
+      "word": "characteristic",
+      "pos": "adj.",
+      "meanings": [
+        "特征、特点、品质",
+        "典型的、独特的"
+      ]
+    },
+    {
+      "word": "attain",
+      "pos": "vt.",
+      "meanings": [
+        "（通常经过努力）获得、得到"
+      ]
+    },
+    {
+      "word": "conventional",
+      "pos": "adj.",
+      "meanings": [
+        "传统的、习惯的"
+      ]
+    },
+    {
+      "word": "pollinate",
+      "pos": "vt.",
+      "meanings": [
+        "授粉、传粉"
+      ]
+    },
+    {
+      "word": "assumption",
+      "pos": "n.",
+      "meanings": [
+        "假定、设定",
+        "（责任的）承担、（权利的）获得"
+      ]
+    },
+    {
+      "word": "intense",
+      "pos": "adj.",
+      "meanings": [
+        "热切的、十分强烈的、激烈的"
+      ]
+    },
+    {
+      "word": "overcome",
+      "pos": "vt.",
+      "meanings": [
+        "克服、解决、战胜"
+      ]
+    },
+    {
+      "word": "expand",
+      "pos": "vt.",
+      "meanings": [
+        "扩大、增加",
+        "扩展、发展（业务）"
+      ]
+    },
+    {
+      "word": "output",
+      "pos": "vt.",
+      "meanings": [
+        "产量、输出、输出量",
+        "输出"
+      ]
+    },
+    {
+      "word": "estimate",
+      "pos": "n.",
+      "meanings": [
+        "估计、估价、估算",
+        "估计、估算"
+      ]
+    },
+    {
+      "word": "domestic",
+      "pos": "adj.",
+      "meanings": [
+        "本国的、国内的、家用的、家庭的"
+      ]
+    },
+    {
+      "word": "consumption",
+      "pos": "n.",
+      "meanings": [
+        "消耗、消耗量、消费"
+      ]
+    },
+    {
+      "word": "comprise",
+      "pos": "phr.",
+      "meanings": [
+        "包括、包含、由……组成"
+      ]
+    },
+    {
+      "word": "be comprised of",
+      "pos": "phr.",
+      "meanings": [
+        "包括、包含、由……组成（或构成）"
+      ]
+    },
+    {
+      "word": "generate",
+      "pos": "vt.",
+      "meanings": [
+        "产生、引起"
+      ]
+    },
+    {
+      "word": "strain",
+      "pos": "n.",
+      "meanings": [
+        "（动、植物的）系、品种",
+        "拉伤、压力"
+      ]
+    },
+    {
+      "word": "deep down",
+      "pos": "phr.",
+      "meanings": [
+        "在内心深处、本质上、实际上"
+      ]
+    },
+    {
+      "word": "soil",
+      "pos": "n.",
+      "meanings": [
+        "泥土、土壤",
+        "国土、领土"
+      ]
+    },
+    {
+      "word": "celebrity",
+      "pos": "n.",
+      "meanings": [
+        "名望、名誉",
+        "名人、名流"
+      ]
+    },
+    {
+      "word": "envision",
+      "pos": "vt.",
+      "meanings": [
+        "展望、想象"
+      ]
+    },
+    {
+      "word": "sorghum",
+      "pos": "n.",
+      "meanings": [
+        "高粱、高粱米"
+      ]
+    },
+    {
+      "word": "broom",
+      "pos": "n.",
+      "meanings": [
+        "扫把、扫帚、金雀花"
+      ]
+    },
+    {
+      "word": "grain",
+      "pos": "n.",
+      "meanings": [
+        "谷物、谷粒、颗粒"
+      ]
+    },
+    {
+      "word": "vision",
+      "pos": "n.",
+      "meanings": [
+        "想象",
+        "视力、视野、影像"
+      ]
+    },
+    {
+      "word": "reality",
+      "pos": "n.",
+      "meanings": [
+        "现实、实际情况、事实"
+      ]
+    },
+    {
+      "word": "salty",
+      "pos": "adj.",
+      "meanings": [
+        "含盐的、咸的"
+      ]
+    },
+    {
+      "word": "urban",
+      "pos": "adj.",
+      "meanings": [
+        "城市的、都市的、城镇的"
+      ]
+    },
+    {
+      "word": "bomb",
+      "pos": "phr.",
+      "meanings": [
+        "炸弹",
+        "轰炸、对……投炸弹"
+      ]
+    },
+    {
+      "word": "tunnel",
+      "pos": "n.",
+      "meanings": [
+        "地下通道、地道、隧道"
+      ]
+    },
+    {
+      "word": "extension",
+      "pos": "n.",
+      "meanings": [
+        "扩建部分、扩大",
+        "电话分机"
+      ]
+    },
+    {
+      "word": "chemical",
+      "pos": "n.",
+      "meanings": [
+        "与化学有关的、化学的",
+        "化学制品、化学品"
+      ]
+    },
+    {
+      "word": "wheat",
+      "pos": "n.",
+      "meanings": [
+        "小麦、小麦籽"
+      ]
+    },
+    {
+      "word": "flavor",
+      "pos": "n.",
+      "meanings": [
+        "味道",
+        "特点、特色"
+      ]
+    },
+    {
+      "word": "fertilizer",
+      "pos": "n.",
+      "meanings": [
+        "肥料"
+      ]
+    },
+    {
+      "word": "nutritional",
+      "pos": "adj.",
+      "meanings": [
+        "营养（物）的"
+      ]
+    },
+    {
+      "word": "nutritious",
+      "pos": "adj.",
+      "meanings": [
+        "有营养的、营养丰富的"
+      ]
+    },
+    {
+      "word": "nutrition",
+      "pos": "n.",
+      "meanings": [
+        "营养、滋养"
+      ]
+    },
+    {
+      "word": "alleviate",
+      "pos": "vt.",
+      "meanings": [
+        "减轻、缓解"
+      ]
+    },
+    {
+      "word": "poverty",
+      "pos": "n.",
+      "meanings": [
+        "贫穷、贫困"
+      ]
+    },
+    {
+      "word": "organic",
+      "pos": "adj.",
+      "meanings": [
+        "有机的、有机物的",
+        "不使用化肥的"
+      ]
+    },
+    {
+      "word": "pesticide",
+      "pos": "n.",
+      "meanings": [
+        "杀虫剂、除害药物"
+      ]
+    },
+    {
+      "word": "widespread",
+      "pos": "phr.",
+      "meanings": [
+        "分布广的、普遍的、广泛的"
+      ]
+    },
+    {
+      "word": "bacterium",
+      "pos": "n.",
+      "meanings": [
+        "细菌"
+      ]
+    },
+    {
+      "word": "in turn",
+      "pos": "phr.",
+      "meanings": [
+        "相应地、转而、依次、轮流"
+      ]
+    },
+    {
+      "word": "digest",
+      "pos": "vt./n.",
+      "meanings": [
+        "消化",
+        "领会、领悟",
+        "摘要、文摘"
+      ]
+    },
+    {
+      "word": "essential",
+      "pos": "adj.",
+      "meanings": [
+        "完全必要的、极其重要的"
+      ]
+    },
+    {
+      "word": "mineral",
+      "pos": "n.",
+      "meanings": [
+        "矿物、矿物质"
+      ]
+    },
+    {
+      "word": "alternative",
+      "pos": "adj.",
+      "meanings": [
+        "可供选择的事物",
+        "可供替代的、非传统的"
+      ]
+    },
+    {
+      "word": "grocery",
+      "pos": "n.",
+      "meanings": [
+        "食品杂货店",
+        "食品杂货"
+      ]
+    },
+    {
+      "word": "instance",
+      "pos": "n.",
+      "meanings": [
+        "例子、实例、事例"
+      ]
+    },
+    {
+      "word": "for instance",
+      "pos": "phr.",
+      "meanings": [
+        "例如、比如"
+      ]
+    },
+    {
+      "word": "depth",
+      "pos": "n.",
+      "meanings": [
+        "向下（或向里）的距离",
+        "深（度）"
+      ]
+    },
+    {
+      "word": "root",
+      "pos": "n.",
+      "meanings": [
+        "根、根茎、根部",
+        "根源"
+      ]
+    },
+    {
+      "word": "entirely",
+      "pos": "adv.",
+      "meanings": [
+        "全部地、完整地、完全地"
+      ]
+    },
+    {
+      "word": "aspect",
+      "pos": "n.",
+      "meanings": [
+        "方面、层面"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "teenage",
+      "pos": "adj.",
+      "meanings": [
+        "十几岁的（指13至19岁）、青少年的"
+      ]
+    },
+    {
+      "word": "teenager",
+      "pos": "n.",
+      "meanings": [
+        "（13至19岁之间的）青少年"
+      ]
+    },
+    {
+      "word": "ballet",
+      "pos": "n.",
+      "meanings": [
+        "芭蕾舞",
+        "芭蕾舞剧"
+      ]
+    },
+    {
+      "word": "volunteer",
+      "pos": "n.",
+      "meanings": [
+        "志愿者"
+      ]
+    },
+    {
+      "word": "debate",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "辩论、争论"
+      ]
+    },
+    {
+      "word": "prefer",
+      "pos": "vt.",
+      "meanings": [
+        "较喜欢"
+      ]
+    },
+    {
+      "word": "prefer...to ...",
+      "pos": "phr.",
+      "meanings": [
+        "喜欢……多于……"
+      ]
+    },
+    {
+      "word": "content",
+      "pos": "n.",
+      "meanings": [
+        "内容",
+        "目录",
+        "（书、讲话、节目等的）主题"
+      ]
+    },
+    {
+      "word": "movement",
+      "pos": "n.",
+      "meanings": [
+        "动作",
+        "运动、活动"
+      ]
+    },
+    {
+      "word": "greenhouse",
+      "pos": "n.",
+      "meanings": [
+        "温室、暖房"
+      ]
+    },
+    {
+      "word": "clean up",
+      "pos": "phr.",
+      "meanings": [
+        "打扫（或清除）干净"
+      ]
+    },
+    {
+      "word": "suitable",
+      "pos": "adj.",
+      "meanings": [
+        "适合的、适用的"
+      ]
+    },
+    {
+      "word": "suitable for",
+      "pos": "phr.",
+      "meanings": [
+        "对……适合的"
+      ]
+    },
+    {
+      "word": "actually",
+      "pos": "adv.",
+      "meanings": [
+        "事实上、的确"
+      ]
+    },
+    {
+      "word": "challenge",
+      "pos": "n./vt.",
+      "meanings": [
+        "挑战、艰巨任务",
+        "怀疑",
+        "向……挑战"
+      ]
+    },
+    {
+      "word": "title",
+      "pos": "n.",
+      "meanings": [
+        "（书、诗歌等的）名称、标题",
+        "职称、头衔"
+      ]
+    },
+    {
+      "word": "topic",
+      "pos": "n.",
+      "meanings": [
+        "话题、标题"
+      ]
+    },
+    {
+      "word": "freshman",
+      "pos": "n.",
+      "meanings": [
+        "（中学）九年级学生",
+        "（大学）一年级新生"
+      ]
+    },
+    {
+      "word": "confusing",
+      "pos": "adj.",
+      "meanings": [
+        "难以理解的、不清楚的"
+      ]
+    },
+    {
+      "word": "confuse",
+      "pos": "vt.",
+      "meanings": [
+        "使糊涂、使迷惑"
+      ]
+    },
+    {
+      "word": "confused",
+      "pos": "adj.",
+      "meanings": [
+        "糊涂的、迷惑的"
+      ]
+    },
+    {
+      "word": "fluent",
+      "pos": "adj.",
+      "meanings": [
+        "（尤指外语）流利的、熟练的"
+      ]
+    },
+    {
+      "word": "graduate",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "毕业、获得学位",
+        "毕业生"
+      ]
+    },
+    {
+      "word": "recommend",
+      "pos": "vt.",
+      "meanings": [
+        "建议",
+        "推荐、介绍"
+      ]
+    },
+    {
+      "word": "sign up ( for sth)",
+      "pos": "phr.",
+      "meanings": [
+        "报名（参加课程）"
+      ]
+    },
+    {
+      "word": "advanced",
+      "pos": "adj.",
+      "meanings": [
+        "高级的、高等的、先进的"
+      ]
+    },
+    {
+      "word": "advance",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "前进、发展",
+        "促进"
+      ]
+    },
+    {
+      "word": "literature",
+      "pos": "n.",
+      "meanings": [
+        "文学",
+        "文学作品"
+      ]
+    },
+    {
+      "word": "extra-curricular",
+      "pos": "adj.",
+      "meanings": [
+        "课外的、课程以外的"
+      ]
+    },
+    {
+      "word": "extra",
+      "pos": "adj.",
+      "meanings": [
+        "额外的、附加的"
+      ]
+    },
+    {
+      "word": "obviously",
+      "pos": "adv.",
+      "meanings": [
+        "显然地、明显地"
+      ]
+    },
+    {
+      "word": "quit",
+      "pos": "vi./vt.",
+      "meanings": [
+        "停止",
+        "戒掉",
+        "离开（工作职位、学校等）"
+      ]
+    },
+    {
+      "word": "responsible",
+      "pos": "adj.",
+      "meanings": [
+        "负责的、有责任的"
+      ]
+    },
+    {
+      "word": "responsibility",
+      "pos": "n.",
+      "meanings": [
+        "责任、义务"
+      ]
+    },
+    {
+      "word": "be responsible for",
+      "pos": "phr.",
+      "meanings": [
+        "对……负责"
+      ]
+    },
+    {
+      "word": "solution",
+      "pos": "n.",
+      "meanings": [
+        "解决办法",
+        "答案"
+      ]
+    },
+    {
+      "word": "schedule",
+      "pos": "n./vt.",
+      "meanings": [
+        "工作计划、日程安排",
+        "安排、预定"
+      ]
+    },
+    {
+      "word": "editor",
+      "pos": "n.",
+      "meanings": [
+        "主编、编辑、编者"
+      ]
+    },
+    {
+      "word": "plate",
+      "pos": "n.",
+      "meanings": [
+        "盘子、碟子"
+      ]
+    },
+    {
+      "word": "adventure",
+      "pos": "n.",
+      "meanings": [
+        "冒险",
+        "奇遇"
+      ]
+    },
+    {
+      "word": "youth",
+      "pos": "n.",
+      "meanings": [
+        "青年时期、青春"
+      ]
+    },
+    {
+      "word": "survival",
+      "pos": "n.",
+      "meanings": [
+        "生存、幸存",
+        "幸存事物"
+      ]
+    },
+    {
+      "word": "expert",
+      "pos": "n./adj.",
+      "meanings": [
+        "专家、行家",
+        "熟练的、内行的、专家的"
+      ]
+    },
+    {
+      "word": "behaviour",
+      "pos": "n.",
+      "meanings": [
+        "行为、举止"
+      ]
+    },
+    {
+      "word": "generation",
+      "pos": "n.",
+      "meanings": [
+        "一代（人）"
+      ]
+    },
+    {
+      "word": "attract",
+      "pos": "vt.",
+      "meanings": [
+        "吸引",
+        "引起……的注意（或兴趣）"
+      ]
+    },
+    {
+      "word": "be attracted to",
+      "pos": "phr.",
+      "meanings": [
+        "喜爱"
+      ]
+    },
+    {
+      "word": "focus",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "集中（精力、注意力等）",
+        "（使）调节焦距",
+        "中心、重点、焦点"
+      ]
+    },
+    {
+      "word": "focus on",
+      "pos": "phr.",
+      "meanings": [
+        "集中",
+        "特别关注"
+      ]
+    },
+    {
+      "word": "addicted",
+      "pos": "adj.",
+      "meanings": [
+        "有瘾的、上瘾的、入迷的"
+      ]
+    },
+    {
+      "word": "addict",
+      "pos": "n.",
+      "meanings": [
+        "对……入迷的人",
+        "吸毒成瘾的人"
+      ]
+    },
+    {
+      "word": "addicted to",
+      "pos": "phr.",
+      "meanings": [
+        "对……很入迷"
+      ]
+    },
+    {
+      "word": "adult",
+      "pos": "n./adj.",
+      "meanings": [
+        "成年人",
+        "成年的、成熟的"
+      ]
+    }
+  ]
+}

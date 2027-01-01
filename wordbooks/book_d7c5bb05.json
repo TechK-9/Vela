@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "billion",
+      "pos": "n.",
+      "meanings": [
+        "十亿"
+      ]
+    },
+    {
+      "word": "native",
+      "pos": "adj./n.",
+      "meanings": [
+        "出生地的、本地的、土著的",
+        "本地人"
+      ]
+    },
+    {
+      "word": "attitude",
+      "pos": "n.",
+      "meanings": [
+        "态度、看法"
+      ]
+    },
+    {
+      "word": "reference",
+      "pos": "n.",
+      "meanings": [
+        "指称关系",
+        "参考"
+      ]
+    },
+    {
+      "word": "refer",
+      "pos": "vi./vt.",
+      "meanings": [
+        "提到、参考、查阅",
+        "查询",
+        "叫…求助于"
+      ]
+    },
+    {
+      "word": "refer to",
+      "pos": "phr.",
+      "meanings": [
+        "指的是、描述",
+        "提到、查阅"
+      ]
+    },
+    {
+      "word": "system",
+      "pos": "n.",
+      "meanings": [
+        "体系、制度、系统"
+      ]
+    },
+    {
+      "word": "despite",
+      "pos": "prep.",
+      "meanings": [
+        "即使、尽管"
+      ]
+    },
+    {
+      "word": "ups and downs",
+      "pos": "phr.",
+      "meanings": [
+        "浮沉、兴衰、荣辱"
+      ]
+    },
+    {
+      "word": "factor",
+      "pos": "n.",
+      "meanings": [
+        "因素、要素"
+      ]
+    },
+    {
+      "word": "based",
+      "pos": "adj.",
+      "meanings": [
+        "以（某事）为基础的",
+        "以……为重要部分（或特征）的"
+      ]
+    },
+    {
+      "word": "base",
+      "pos": "vt./n.",
+      "meanings": [
+        "以…为据点",
+        "以……为基础",
+        "底部、根据"
+      ]
+    },
+    {
+      "word": "date back (to ...)",
+      "pos": "phr.",
+      "meanings": [
+        "追溯到"
+      ]
+    },
+    {
+      "word": "bone",
+      "pos": "n.",
+      "meanings": [
+        "骨头",
+        "骨（质）"
+      ]
+    },
+    {
+      "word": "shell",
+      "pos": "n.",
+      "meanings": [
+        "壳、壳状物"
+      ]
+    },
+    {
+      "word": "symbol",
+      "pos": "n.",
+      "meanings": [
+        "符号",
+        "象征"
+      ]
+    },
+    {
+      "word": "carve",
+      "pos": "vt.",
+      "meanings": [
+        "雕刻"
+      ]
+    },
+    {
+      "word": "dynasty",
+      "pos": "n.",
+      "meanings": [
+        "王朝、朝代"
+      ]
+    },
+    {
+      "word": "variety",
+      "pos": "n.",
+      "meanings": [
+        "（植物、语言等的）变体、异体",
+        "多样化"
+      ]
+    },
+    {
+      "word": "major",
+      "pos": "adj./n./vi.",
+      "meanings": [
+        "主要的、重要的",
+        "大的",
+        "主修课程、主修学生",
+        "主修",
+        "专门研究"
+      ]
+    },
+    {
+      "word": "no matter where, who, what, etc.",
+      "pos": "phr.",
+      "meanings": [
+        "不论……、不管……"
+      ]
+    },
+    {
+      "word": "dialect",
+      "pos": "n.",
+      "meanings": [
+        "地方话、方言"
+      ]
+    },
+    {
+      "word": "means",
+      "pos": "n.",
+      "meanings": [
+        "方式、方法、途径"
+      ]
+    },
+    {
+      "word": "classic",
+      "pos": "adj./n.",
+      "meanings": [
+        "传统的",
+        "最优秀的",
+        "典型的",
+        "经典作品、名著"
+      ]
+    },
+    {
+      "word": "regard",
+      "pos": "n./vt.",
+      "meanings": [
+        "尊重、关注",
+        "把……视为、看待"
+      ]
+    },
+    {
+      "word": "character",
+      "pos": "n.",
+      "meanings": [
+        "文字、符号",
+        "角色",
+        "品质",
+        "特点"
+      ]
+    },
+    {
+      "word": "calligraphy",
+      "pos": "n.",
+      "meanings": [
+        "书法、书法艺术"
+      ]
+    },
+    {
+      "word": "global",
+      "pos": "adj.",
+      "meanings": [
+        "全球的、全世界的"
+      ]
+    },
+    {
+      "word": "affair",
+      "pos": "n.",
+      "meanings": [
+        "公共事务",
+        "事件",
+        "关系"
+      ]
+    },
+    {
+      "word": "appreciate",
+      "pos": "vt./vi.",
+      "meanings": [
+        "欣赏、重视",
+        "感激",
+        "领会",
+        "增值"
+      ]
+    },
+    {
+      "word": "specific",
+      "pos": "adj.",
+      "meanings": [
+        "特定的",
+        "明确的、具体的"
+      ]
+    },
+    {
+      "word": "struggle",
+      "pos": "n./vi.",
+      "meanings": [
+        "斗争、奋斗、搏斗"
+      ]
+    },
+    {
+      "word": "tongue",
+      "pos": "n.",
+      "meanings": [
+        "舌头",
+        "语言"
+      ]
+    },
+    {
+      "word": "point of view",
+      "pos": "phr.",
+      "meanings": [
+        "观点、看法"
+      ]
+    },
+    {
+      "word": "semester",
+      "pos": "n.",
+      "meanings": [
+        "学期"
+      ]
+    },
+    {
+      "word": "gas",
+      "pos": "n.",
+      "meanings": [
+        "汽油",
+        "气体",
+        "燃气"
+      ]
+    },
+    {
+      "word": "petrol",
+      "pos": "n.",
+      "meanings": [
+        "汽油"
+      ]
+    },
+    {
+      "word": "subway",
+      "pos": "n.",
+      "meanings": [
+        "地铁"
+      ]
+    },
+    {
+      "word": "apartment",
+      "pos": "n.",
+      "meanings": [
+        "公寓套房"
+      ]
+    },
+    {
+      "word": "pants",
+      "pos": "n.",
+      "meanings": [
+        "内裤、短裤",
+        "裤子"
+      ]
+    },
+    {
+      "word": "beg",
+      "pos": "vt.",
+      "meanings": [
+        "恳求、祈求、哀求"
+      ]
+    },
+    {
+      "word": "equal",
+      "pos": "n./adj.",
+      "meanings": [
+        "同等的人、相等物",
+        "相同的、同样的"
+      ]
+    },
+    {
+      "word": "gap",
+      "pos": "n.",
+      "meanings": [
+        "间隔",
+        "开口",
+        "差距"
+      ]
+    },
+    {
+      "word": "demand",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "要求、需求",
+        "强烈要求",
+        "需要",
+        "查问"
+      ]
+    },
+    {
+      "word": "vocabulary",
+      "pos": "n.",
+      "meanings": [
+        "词汇"
+      ]
+    },
+    {
+      "word": "description",
+      "pos": "n.",
+      "meanings": [
+        "描写（文字）",
+        "形容"
+      ]
+    },
+    {
+      "word": "relate",
+      "pos": "vt.",
+      "meanings": [
+        "联系",
+        "讲述"
+      ]
+    },
+    {
+      "word": "relate to",
+      "pos": "phr.",
+      "meanings": [
+        "与……相关",
+        "涉及",
+        "谈到"
+      ]
+    }
+  ]
+}

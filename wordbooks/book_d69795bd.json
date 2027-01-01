@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "mansion",
+      "pos": "n.",
+      "meanings": [
+        "公馆、宅第"
+      ]
+    },
+    {
+      "word": "cemetery",
+      "pos": "n.",
+      "meanings": [
+        "墓地、公墓"
+      ]
+    },
+    {
+      "word": "philosophy",
+      "pos": "n.",
+      "meanings": [
+        "哲学"
+      ]
+    },
+    {
+      "word": "descendant",
+      "pos": "n.",
+      "meanings": [
+        "后裔、后代、子孙"
+      ]
+    },
+    {
+      "word": "individual",
+      "pos": "adj./n.",
+      "meanings": [
+        "单独的、个别的",
+        "个人"
+      ]
+    },
+    {
+      "word": "heel",
+      "pos": "n.",
+      "meanings": [
+        "足跟",
+        "（脚、袜子、鞋等的）后跟"
+      ]
+    },
+    {
+      "word": "kingdom",
+      "pos": "n.",
+      "meanings": [
+        "王国",
+        "领域"
+      ]
+    },
+    {
+      "word": "chief",
+      "pos": "adj./n.",
+      "meanings": [
+        "最重要的、最高级别的",
+        "（公司或机构的）首领",
+        "酋长"
+      ]
+    },
+    {
+      "word": "puzzle",
+      "pos": "n./vt.",
+      "meanings": [
+        "谜",
+        "智力游戏",
+        "疑问",
+        "迷惑、使困惑"
+      ]
+    },
+    {
+      "word": "nearby",
+      "pos": "adj./adv.",
+      "meanings": [
+        "附近的、邻近的",
+        "在附近"
+      ]
+    },
+    {
+      "word": "loin...to....",
+      "pos": "phr.",
+      "meanings": [
+        "把…和…连接或联结起来"
+      ]
+    },
+    {
+      "word": "break away (from sb/sth)",
+      "pos": "phr.",
+      "meanings": [
+        "脱离",
+        "背叛",
+        "逃脱"
+      ]
+    },
+    {
+      "word": "belong",
+      "pos": "vi.",
+      "meanings": [
+        "应在（某处）",
+        "适应"
+      ]
+    },
+    {
+      "word": "belong to",
+      "pos": "phr.",
+      "meanings": [
+        "属于"
+      ]
+    },
+    {
+      "word": "as well as",
+      "pos": "phr.",
+      "meanings": [
+        "同（一样也）",
+        "和、还"
+      ]
+    },
+    {
+      "word": "currency",
+      "pos": "n.",
+      "meanings": [
+        "通货、货币"
+      ]
+    },
+    {
+      "word": "military",
+      "pos": "adj.",
+      "meanings": [
+        "军事的、军用的"
+      ]
+    },
+    {
+      "word": "defence",
+      "pos": "n.",
+      "meanings": [
+        "防御、保卫"
+      ]
+    },
+    {
+      "word": "legal",
+      "pos": "adj.",
+      "meanings": [
+        "法律的",
+        "合法的"
+      ]
+    },
+    {
+      "word": "surround",
+      "pos": "vt.",
+      "meanings": [
+        "围绕、包围"
+      ]
+    },
+    {
+      "word": "evidence",
+      "pos": "n.",
+      "meanings": [
+        "证据、证明"
+      ]
+    },
+    {
+      "word": "achievement",
+      "pos": "n.",
+      "meanings": [
+        "成就、成绩",
+        "达到"
+      ]
+    },
+    {
+      "word": "location",
+      "pos": "n.",
+      "meanings": [
+        "地方、地点",
+        "位置"
+      ]
+    },
+    {
+      "word": "conquer",
+      "pos": "vt.",
+      "meanings": [
+        "占领、征服",
+        "控制"
+      ]
+    },
+    {
+      "word": "battle",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "战役",
+        "搏斗、奋斗"
+      ]
+    },
+    {
+      "word": "port",
+      "pos": "n.",
+      "meanings": [
+        "港口（城市）"
+      ]
+    },
+    {
+      "word": "fascinating",
+      "pos": "adj.",
+      "meanings": [
+        "极有吸引力的、迷人的"
+      ]
+    },
+    {
+      "word": "keep your eyes open",
+      "pos": "phr.",
+      "meanings": [
+        "留心、留意（for）"
+      ]
+    },
+    {
+      "word": "charge",
+      "pos": "n./vt.",
+      "meanings": [
+        "收费",
+        "指控、控告",
+        "主管",
+        "充电"
+      ]
+    },
+    {
+      "word": "announce",
+      "pos": "vt.",
+      "meanings": [
+        "宣布、通知",
+        "声称"
+      ]
+    },
+    {
+      "word": "amount",
+      "pos": "n.",
+      "meanings": [
+        "金额、数量"
+      ]
+    },
+    {
+      "word": "gallery",
+      "pos": "n.",
+      "meanings": [
+        "（艺术作品的）展览馆、画廊"
+      ]
+    },
+    {
+      "word": "approach",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "方法、途径",
+        "接近、靠近",
+        "接洽",
+        "着手处理"
+      ]
+    },
+    {
+      "word": "ensure",
+      "pos": "vt.",
+      "meanings": [
+        "保证、确保、担保"
+      ]
+    },
+    {
+      "word": "landscape",
+      "pos": "n.",
+      "meanings": [
+        "（陆上，尤指乡村的）风景"
+      ]
+    },
+    {
+      "word": "generous",
+      "pos": "adj.",
+      "meanings": [
+        "慷慨的、大方的",
+        "丰富的"
+      ]
+    },
+    {
+      "word": "butter",
+      "pos": "n./vt.",
+      "meanings": [
+        "黄油、奶油",
+        "涂黄油于"
+      ]
+    },
+    {
+      "word": "honey",
+      "pos": "n.",
+      "meanings": [
+        "蜂蜜"
+      ]
+    },
+    {
+      "word": "ancestor",
+      "pos": "n.",
+      "meanings": [
+        "祖宗、祖先"
+      ]
+    },
+    {
+      "word": "position",
+      "pos": "n.",
+      "meanings": [
+        "位置",
+        "姿态",
+        "职位"
+      ]
+    },
+    {
+      "word": "courtyard",
+      "pos": "n.",
+      "meanings": [
+        "庭院、院子"
+      ]
+    },
+    {
+      "word": "snack",
+      "pos": "n.",
+      "meanings": [
+        "点心、小吃"
+      ]
+    },
+    {
+      "word": "eager",
+      "pos": "adj.",
+      "meanings": [
+        "热切的、渴望的"
+      ]
+    },
+    {
+      "word": "poet",
+      "pos": "n.",
+      "meanings": [
+        "诗人"
+      ]
+    },
+    {
+      "word": "county",
+      "pos": "n.",
+      "meanings": [
+        "（英国、爱尔兰的）郡",
+        "（美国的）具"
+      ]
+    },
+    {
+      "word": "feast",
+      "pos": "n.",
+      "meanings": [
+        "盛宴、宴会",
+        "节日"
+      ]
+    },
+    {
+      "word": "roll",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "（使）翻滚、（使）滚动",
+        "卷（轴）",
+        "翻滚"
+      ]
+    },
+    {
+      "word": "dot",
+      "pos": "n./vt.",
+      "meanings": [
+        "点、小（圆）点",
+        "加点、遍布"
+      ]
+    },
+    {
+      "word": "cattle",
+      "pos": "n.",
+      "meanings": [
+        "牛"
+      ]
+    },
+    {
+      "word": "roar",
+      "pos": "vi./n.",
+      "meanings": [
+        "吼叫、咆哮"
+      ]
+    },
+    {
+      "word": "ocean",
+      "pos": "n.",
+      "meanings": [
+        "大海、海洋"
+      ]
+    },
+    {
+      "word": "scent",
+      "pos": "n.",
+      "meanings": [
+        "气味、气息"
+      ]
+    },
+    {
+      "word": "greet",
+      "pos": "vt.",
+      "meanings": [
+        "问候、迎接"
+      ]
+    },
+    {
+      "word": "pub",
+      "pos": "n.",
+      "meanings": [
+        "酒吧、酒馆"
+      ]
+    },
+    {
+      "word": "wine",
+      "pos": "n.",
+      "meanings": [
+        "葡萄酒、果酒"
+      ]
+    },
+    {
+      "word": "beer",
+      "pos": "n.",
+      "meanings": [
+        "（一杯）啤酒"
+      ]
+    },
+    {
+      "word": "stew",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "炖菜（有肉和蔬菜）",
+        "炖、煨"
+      ]
+    },
+    {
+      "word": "custom",
+      "pos": "n.",
+      "meanings": [
+        "风俗、习俗",
+        "习惯"
+      ]
+    },
+    {
+      "word": "sensory",
+      "pos": "adj.",
+      "meanings": [
+        "感觉的、感官的"
+      ]
+    },
+    {
+      "word": "striking",
+      "pos": "adj.",
+      "meanings": [
+        "引人注目的、显著的"
+      ]
+    },
+    {
+      "word": "transition",
+      "pos": "n.",
+      "meanings": [
+        "过渡",
+        "转变、变迁"
+      ]
+    },
+    {
+      "word": "crowd",
+      "pos": "n./vt.",
+      "meanings": [
+        "人群、一群人",
+        "民众",
+        "挤满、使……拥挤"
+      ]
+    }
+  ]
+}

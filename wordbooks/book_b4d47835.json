@@ -1,0 +1,611 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "poster",
+      "pos": "n.",
+      "meanings": [
+        "海报"
+      ]
+    },
+    {
+      "word": "illegal",
+      "pos": "adj.",
+      "meanings": [
+        "不合法的、非法的"
+      ]
+    },
+    {
+      "word": "illegally",
+      "pos": "adv.",
+      "meanings": [
+        "不合法地、非法地"
+      ]
+    },
+    {
+      "word": "hunt",
+      "pos": "vt./vi.",
+      "meanings": [
+        "打猎",
+        "搜寻、追捕"
+      ]
+    },
+    {
+      "word": "hunter",
+      "pos": "n.",
+      "meanings": [
+        "猎人"
+      ]
+    },
+    {
+      "word": "immediately",
+      "pos": "adv.",
+      "meanings": [
+        "立刻"
+      ]
+    },
+    {
+      "word": "species",
+      "pos": "n.",
+      "meanings": [
+        "物种"
+      ]
+    },
+    {
+      "word": "shark",
+      "pos": "n.",
+      "meanings": [
+        "鲨鱼"
+      ]
+    },
+    {
+      "word": "fin",
+      "pos": "n.",
+      "meanings": [
+        "（鱼的）鳍"
+      ]
+    },
+    {
+      "word": "on earth",
+      "pos": "phr.",
+      "meanings": [
+        "（放在疑问词之后表示强调）究竟、到底"
+      ]
+    },
+    {
+      "word": "die out",
+      "pos": "phr.",
+      "meanings": [
+        "灭亡、逐渐消失"
+      ]
+    },
+    {
+      "word": "alarming",
+      "pos": "adj.",
+      "meanings": [
+        "惊人的、使人惊恐的"
+      ]
+    },
+    {
+      "word": "alarm",
+      "pos": "vt./n.",
+      "meanings": [
+        "使惊恐、使害怕、使担心",
+        "恐慌",
+        "警报、警报器"
+      ]
+    },
+    {
+      "word": "rate",
+      "pos": "n./vt.",
+      "meanings": [
+        "速度、（比）率",
+        "划分等级"
+      ]
+    },
+    {
+      "word": "rating",
+      "pos": "n.",
+      "meanings": [
+        "等级、级别"
+      ]
+    },
+    {
+      "word": "extinct",
+      "pos": "adj.",
+      "meanings": [
+        "已灭绝的"
+      ]
+    },
+    {
+      "word": "extinction",
+      "pos": "n.",
+      "meanings": [
+        "灭绝"
+      ]
+    },
+    {
+      "word": "mass",
+      "pos": "adj./n.",
+      "meanings": [
+        "大量的、广泛的",
+        "大量",
+        "堆、群"
+      ]
+    },
+    {
+      "word": "habitat",
+      "pos": "n.",
+      "meanings": [
+        "（动植物的）生活环境、栖息地"
+      ]
+    },
+    {
+      "word": "aware",
+      "pos": "adj.",
+      "meanings": [
+        "知道、发觉",
+        "有…意识的"
+      ]
+    },
+    {
+      "word": "aware of",
+      "pos": "phr.",
+      "meanings": [
+        "意识到、知道"
+      ]
+    },
+    {
+      "word": "endanger",
+      "pos": "phr.",
+      "meanings": [
+        "使遭受危险、危害"
+      ]
+    },
+    {
+      "word": "average",
+      "pos": "n./adj.",
+      "meanings": [
+        "平均数、平均水平",
+        "平均的",
+        "正常的、普通的"
+      ]
+    },
+    {
+      "word": "on average",
+      "pos": "phr.",
+      "meanings": [
+        "平均"
+      ]
+    },
+    {
+      "word": "prince",
+      "pos": "n.",
+      "meanings": [
+        "王子、王孙",
+        "亲王"
+      ]
+    },
+    {
+      "word": "make progress",
+      "pos": "phr.",
+      "meanings": [
+        "取得进步"
+      ]
+    },
+    {
+      "word": "concern",
+      "pos": "vt.",
+      "meanings": [
+        "涉及",
+        "让……担忧"
+      ]
+    },
+    {
+      "word": "concerned",
+      "pos": "adj.",
+      "meanings": [
+        "担心的、关切的"
+      ]
+    },
+    {
+      "word": "concerned about",
+      "pos": "phr.",
+      "meanings": [
+        "对……关切的、为……担忧的"
+      ]
+    },
+    {
+      "word": "living",
+      "pos": "adj./n.",
+      "meanings": [
+        "居住的",
+        "活的",
+        "在用的",
+        "生活、生计"
+      ]
+    },
+    {
+      "word": "adapt",
+      "pos": "vi./vt.",
+      "meanings": [
+        "适应",
+        "使适应、使适合"
+      ]
+    },
+    {
+      "word": "adapt to",
+      "pos": "phr.",
+      "meanings": [
+        "适应"
+      ]
+    },
+    {
+      "word": "measure",
+      "pos": "n./vt.",
+      "meanings": [
+        "措施、方法",
+        "测量、度量、估量"
+      ]
+    },
+    {
+      "word": "authority",
+      "pos": "n.",
+      "meanings": [
+        "官方、当权",
+        "权威"
+      ]
+    },
+    {
+      "word": "pressure",
+      "pos": "n.",
+      "meanings": [
+        "压力",
+        "要求"
+      ]
+    },
+    {
+      "word": "under pressure",
+      "pos": "phr.",
+      "meanings": [
+        "在压力下、承受压力"
+      ]
+    },
+    {
+      "word": "whale",
+      "pos": "n.",
+      "meanings": [
+        "鲸"
+      ]
+    },
+    {
+      "word": "antelope",
+      "pos": "n.",
+      "meanings": [
+        "羚、羚类动物"
+      ]
+    },
+    {
+      "word": "reserve",
+      "pos": "n./vt.",
+      "meanings": [
+        "（动植物）保护区",
+        "储藏（量）",
+        "预订",
+        "预留、保留"
+      ]
+    },
+    {
+      "word": "plain",
+      "pos": "n./adj.",
+      "meanings": [
+        "平原",
+        "简单明了的",
+        "直率的",
+        "平凡的"
+      ]
+    },
+    {
+      "word": "make out",
+      "pos": "phr.",
+      "meanings": [
+        "看清、听清、分清"
+      ]
+    },
+    {
+      "word": "herd",
+      "pos": "n.",
+      "meanings": [
+        "牧群、兽群"
+      ]
+    },
+    {
+      "word": "observe",
+      "pos": "vt.",
+      "meanings": [
+        "观察（到）",
+        "注视",
+        "遵守"
+      ]
+    },
+    {
+      "word": "beauty",
+      "pos": "n.",
+      "meanings": [
+        "美",
+        "美人",
+        "美好的东西"
+      ]
+    },
+    {
+      "word": "remind",
+      "pos": "vt.",
+      "meanings": [
+        "提醒、使想起"
+      ]
+    },
+    {
+      "word": "remind sb of sb/sth",
+      "pos": "phr.",
+      "meanings": [
+        "使某人想起（类似的人或物）"
+      ]
+    },
+    {
+      "word": "fur",
+      "pos": "n.",
+      "meanings": [
+        "毛（皮）",
+        "毛皮衣服"
+      ]
+    },
+    {
+      "word": "sacred",
+      "pos": "adj.",
+      "meanings": [
+        "神圣的",
+        "受尊敬的"
+      ]
+    },
+    {
+      "word": "shoot",
+      "pos": "vt./vi.",
+      "meanings": [
+        "射杀、射伤",
+        "发射"
+      ]
+    },
+    {
+      "word": "profit",
+      "pos": "n.",
+      "meanings": [
+        "利润、利益"
+      ]
+    },
+    {
+      "word": "watch over",
+      "pos": "phr.",
+      "meanings": [
+        "保护、照管、监督"
+      ]
+    },
+    {
+      "word": "day and night",
+      "pos": "phr.",
+      "meanings": [
+        "日日夜夜、夜以继日"
+      ]
+    },
+    {
+      "word": "attack",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "攻击",
+        "抨击"
+      ]
+    },
+    {
+      "word": "effective",
+      "pos": "adj.",
+      "meanings": [
+        "有效的、生效的"
+      ]
+    },
+    {
+      "word": "recover",
+      "pos": "vi./vt.",
+      "meanings": [
+        "恢复、康复",
+        "找回、寻回"
+      ]
+    },
+    {
+      "word": "remove",
+      "pos": "vt.",
+      "meanings": [
+        "去除、移开",
+        "脱去"
+      ]
+    },
+    {
+      "word": "intend",
+      "pos": "vi./vt.",
+      "meanings": [
+        "打算、计划、想要"
+      ]
+    },
+    {
+      "word": "threat",
+      "pos": "n.",
+      "meanings": [
+        "威胁"
+      ]
+    },
+    {
+      "word": "threaten",
+      "pos": "vt.",
+      "meanings": [
+        "威胁",
+        "危及"
+      ]
+    },
+    {
+      "word": "exist",
+      "pos": "vi.",
+      "meanings": [
+        "存在",
+        "生存"
+      ]
+    },
+    {
+      "word": "harmony",
+      "pos": "n.",
+      "meanings": [
+        "和谐、融洽"
+      ]
+    },
+    {
+      "word": "goods",
+      "pos": "n.",
+      "meanings": [
+        "商品、货物"
+      ]
+    },
+    {
+      "word": "creature",
+      "pos": "n.",
+      "meanings": [
+        "生物、动物"
+      ]
+    },
+    {
+      "word": "deer",
+      "pos": "n.",
+      "meanings": [
+        "鹿"
+      ]
+    },
+    {
+      "word": "kangaroo",
+      "pos": "n.",
+      "meanings": [
+        "袋鼠"
+      ]
+    },
+    {
+      "word": "reduce",
+      "pos": "vt.",
+      "meanings": [
+        "减少"
+      ]
+    },
+    {
+      "word": "due",
+      "pos": "adj.",
+      "meanings": [
+        "由于、因为"
+      ]
+    },
+    {
+      "word": "due to",
+      "pos": "phr.",
+      "meanings": [
+        "由于、因为"
+      ]
+    },
+    {
+      "word": "insect",
+      "pos": "n.",
+      "meanings": [
+        "昆虫"
+      ]
+    },
+    {
+      "word": "net",
+      "pos": "n./adj.",
+      "meanings": [
+        "网",
+        "净得的、纯的"
+      ]
+    },
+    {
+      "word": "neighbourhood",
+      "pos": "n.",
+      "meanings": [
+        "临近的地方",
+        "街区"
+      ]
+    },
+    {
+      "word": "binoculars",
+      "pos": "n.",
+      "meanings": [
+        "双筒望远镜"
+      ]
+    },
+    {
+      "word": "bird field guide",
+      "pos": "phr.",
+      "meanings": [
+        "鸟类图鉴"
+      ]
+    },
+    {
+      "word": "search for",
+      "pos": "phr.",
+      "meanings": [
+        "搜索、查找"
+      ]
+    },
+    {
+      "word": "dolphin",
+      "pos": "n.",
+      "meanings": [
+        "海豚"
+      ]
+    },
+    {
+      "word": "koala",
+      "pos": "n.",
+      "meanings": [
+        "树袋熊、考拉"
+      ]
+    },
+    {
+      "word": "stir",
+      "pos": "vt.",
+      "meanings": [
+        "激发",
+        "搅动"
+      ]
+    },
+    {
+      "word": "stir up",
+      "pos": "phr.",
+      "meanings": [
+        "激起"
+      ]
+    },
+    {
+      "word": "emotion",
+      "pos": "n.",
+      "meanings": [
+        "感情、情感、情绪"
+      ]
+    },
+    {
+      "word": "skin",
+      "pos": "n.",
+      "meanings": [
+        "皮、皮肤"
+      ]
+    },
+    {
+      "word": "unusual",
+      "pos": "adj.",
+      "meanings": [
+        "特别的、不寻常的"
+      ]
+    }
+  ]
+}

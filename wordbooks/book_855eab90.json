@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "complexity",
+      "pos": "n.",
+      "meanings": [
+        "复杂性，错综复杂",
+        "复杂之处，费解之处"
+      ]
+    },
+    {
+      "word": "qualifying",
+      "pos": "adj.",
+      "meanings": [
+        "预赛的，资格赛的，选拔的",
+        "附加限定或说明的，使语气缓和的",
+        "预选赛，资格赛"
+      ]
+    },
+    {
+      "word": "comfortable",
+      "pos": "adj.",
+      "meanings": [
+        "令人舒适的",
+        "感到舒服的，安逸的",
+        "自信的，自在的"
+      ]
+    },
+    {
+      "word": "comforting",
+      "pos": "adj.",
+      "meanings": [
+        "安慰的，令人欣慰的",
+        "安慰（comfort 的 ing 形式）"
+      ]
+    },
+    {
+      "word": "tutelage",
+      "pos": "n.",
+      "meanings": [
+        "（正式，常不可数）监护，保护",
+        "指导，教导"
+      ]
+    },
+    {
+      "word": "tutorial",
+      "pos": "adj.",
+      "meanings": [
+        "导师的，辅导的",
+        "导师辅导课",
+        "学习指南，教程"
+      ]
+    },
+    {
+      "word": "tutorship",
+      "pos": "n.",
+      "meanings": [
+        "辅导",
+        "教师职位"
+      ]
+    },
+    {
+      "word": "citation",
+      "pos": "n.",
+      "meanings": [
+        "引文，引语",
+        "传唤，传票",
+        "表彰，嘉奖状"
+      ]
+    },
+    {
+      "word": "participating",
+      "pos": "adj.",
+      "meanings": [
+        "参加的，参与的",
+        "（金融）（股票等）持有人有权分享利益的，参与分红的",
+        "参加，参与（participate 的现在分词/动名词）"
+      ]
+    },
+    {
+      "word": "present",
+      "pos": "adj.",
+      "meanings": [
+        "（人）在场的，出席的",
+        "（事物）存在的",
+        "现在的，目前的"
+      ]
+    },
+    {
+      "word": "engaged",
+      "pos": "adj.",
+      "meanings": [
+        "已订婚的",
+        "从事……的，忙于……的",
+        "电话占线的"
+      ]
+    },
+    {
+      "word": "engagement",
+      "pos": "n.",
+      "meanings": [
+        "婚约，订婚",
+        "约会，约定",
+        "交战，战斗"
+      ]
+    },
+    {
+      "word": "engaging",
+      "pos": "adj.",
+      "meanings": [
+        "迷人的，吸引人的",
+        "雇用，聘请",
+        "参加，从事"
+      ]
+    },
+    {
+      "word": "involved",
+      "pos": "adj.",
+      "meanings": [
+        "复杂的",
+        "与……关系密切的",
+        "专心于……的，忙于……的"
+      ]
+    },
+    {
+      "word": "involvement",
+      "pos": "n.",
+      "meanings": [
+        "参与，介入",
+        "投入，沉迷",
+        "暧昧关系，恋爱关系"
+      ]
+    },
+    {
+      "word": "message",
+      "pos": "n.",
+      "meanings": [
+        "口信，消息",
+        "（书籍、演讲等的）要旨，主题思想",
+        "（从大脑发给身体某部位或身体某部位向大脑发送的）信息"
+      ]
+    },
+    {
+      "word": "messaging",
+      "pos": "n.",
+      "meanings": [
+        "（计算机或电子设备的）信息收发，包括电子邮件的发送和处理",
+        "发送",
+        "报信（message 的现在分词和动名词）"
+      ]
+    },
+    {
+      "word": "overwhelm",
+      "pos": "vt.",
+      "meanings": [
+        "（感情上）使受不了，使不知所措",
+        "使大吃一惊",
+        "压垮，使应接不暇"
+      ]
+    },
+    {
+      "word": "overwhelmingly",
+      "pos": "adv.",
+      "meanings": [
+        "压倒性地，不可抵抗地"
+      ]
+    },
+    {
+      "word": "homesick",
+      "pos": "adj.",
+      "meanings": [
+        "想家的，思乡病的"
+      ]
+    },
+    {
+      "word": "motivational",
+      "pos": "adj.",
+      "meanings": [
+        "动机的，有关动机的",
+        "激发性的，励志的"
+      ]
+    },
+    {
+      "word": "advise",
+      "pos": "vi.",
+      "meanings": [
+        "通知，告知",
+        "劝告，建议"
+      ]
+    },
+    {
+      "word": "advised",
+      "pos": "adj.",
+      "meanings": [
+        "深思熟虑的，考虑周到的",
+        "知情的，得到通知的",
+        "劝告，建议（advise 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "adviser",
+      "pos": "n.",
+      "meanings": [
+        "顾问，指导者"
+      ]
+    },
+    {
+      "word": "advisory",
+      "pos": "adj.",
+      "meanings": [
+        "顾问的，咨询的",
+        "官方警告",
+        "警报"
+      ]
+    },
+    {
+      "word": "reason",
+      "pos": "n.",
+      "meanings": [
+        "原因，理由",
+        "充分理由，正当理由",
+        "道理，情理"
+      ]
+    },
+    {
+      "word": "reasonably",
+      "pos": "adv.",
+      "meanings": [
+        "尚可，过得去",
+        "理性地，通情达理地",
+        "不贵地，公道地"
+      ]
+    },
+    {
+      "word": "reasoned",
+      "pos": "adj.",
+      "meanings": [
+        "详尽论述的，理由充分的，合乎逻辑的",
+        "推断，推理",
+        "用道理说服（reason 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "reasoning",
+      "pos": "n.",
+      "meanings": [
+        "推理，推论",
+        "推断力，逻辑推理能力",
+        "推理，逻辑思考"
+      ]
+    },
+    {
+      "word": "expect",
+      "pos": "vi.",
+      "meanings": [
+        "期待",
+        "预计",
+        "要求，指望"
+      ]
+    },
+    {
+      "word": "expectancy",
+      "pos": "n.",
+      "meanings": [
+        "期待，期望"
+      ]
+    },
+    {
+      "word": "exposed",
+      "pos": "adj.",
+      "meanings": [
+        "暴露的，无遮蔽的",
+        "无保护的，易受攻击的",
+        "风险高的，很可能遭受经济损失的"
+      ]
+    },
+    {
+      "word": "insightful",
+      "pos": "adj.",
+      "meanings": [
+        "富有洞察力的，有深刻见解的"
+      ]
+    },
+    {
+      "word": "depart",
+      "pos": "adj.",
+      "meanings": [
+        "启程，出发",
+        "背离，违背",
+        "离职"
+      ]
+    },
+    {
+      "word": "departed",
+      "pos": "adj.",
+      "meanings": [
+        "启程，出发",
+        "背离，违背（depart 的过去式和过去分词）",
+        "已故的，去世的"
+      ]
+    },
+    {
+      "word": "grasping",
+      "pos": "adj.",
+      "meanings": [
+        "贪婪的，贪得无厌的",
+        "紧紧抓住的",
+        "抓紧，抓牢"
+      ]
+    },
+    {
+      "word": "dramatically",
+      "pos": "adv.",
+      "meanings": [
+        "剧烈地，明显地",
+        "戏剧性地，夸张地"
+      ]
+    },
+    {
+      "word": "dramatics",
+      "pos": "n.",
+      "meanings": [
+        "演剧活动",
+        "业余演戏",
+        "演剧技术"
+      ]
+    },
+    {
+      "word": "expendable",
+      "pos": "adj.",
+      "meanings": [
+        "可消耗的，可花费的，用后即弃的",
+        "可牺牲的，可舍弃的，可有可无的",
+        "消耗品，用后即弃的物品"
+      ]
+    },
+    {
+      "word": "expenditure",
+      "pos": "n.",
+      "meanings": [
+        "经费，支出额",
+        "（时间、金钱、精力等的）消耗，花费"
+      ]
+    },
+    {
+      "word": "expensive",
+      "pos": "adj.",
+      "meanings": [
+        "花钱多的，昂贵的",
+        "（错误或决定）代价高的"
+      ]
+    },
+    {
+      "word": "behavior",
+      "pos": "n.",
+      "meanings": [
+        "行为，举止，态度",
+        "（机器、物质等在特定条件下的）性能，性状，反应",
+        "（心理学）有机体对刺激的可观察反应或活动"
+      ]
+    },
+    {
+      "word": "maturation",
+      "pos": "n.",
+      "meanings": [
+        "成熟，成熟过程",
+        "（生物学）发育成熟",
+        "（医学）化脓"
+      ]
+    },
+    {
+      "word": "matured",
+      "pos": "adj.",
+      "meanings": [
+        "成熟的，成年的，充分发育的",
+        "（金融）到期的",
+        "成熟，长成"
+      ]
+    },
+    {
+      "word": "maturity",
+      "pos": "n.",
+      "meanings": [
+        "（思想行为、作品等）成熟",
+        "发育成熟，长大成人",
+        "到期"
+      ]
+    },
+    {
+      "word": "depressing",
+      "pos": "adj.",
+      "meanings": [
+        "令人沮丧的，令人忧愁的",
+        "造成萧条的",
+        "（使）沮丧"
+      ]
+    },
+    {
+      "word": "depression",
+      "pos": "n.",
+      "meanings": [
+        "抑郁，沮丧",
+        "萧条（期），不景气",
+        "低气压"
+      ]
+    },
+    {
+      "word": "booming",
+      "pos": "adj.",
+      "meanings": [
+        "飞速发展的，繁荣的",
+        "（声音）低沉洪亮的",
+        "发出巨响，轰鸣"
+      ]
+    },
+    {
+      "word": "denial",
+      "pos": "n.",
+      "meanings": [
+        "否认",
+        "拒绝接受，拒不承认",
+        "剥夺，拒绝给予"
+      ]
+    },
+    {
+      "word": "optimism",
+      "pos": "n.",
+      "meanings": [
+        "乐观",
+        "乐观主义"
+      ]
+    },
+    {
+      "word": "optimist",
+      "pos": "n.",
+      "meanings": [
+        "乐观主义者，乐天派"
+      ]
+    },
+    {
+      "word": "optimize",
+      "pos": "vi.",
+      "meanings": [
+        "优化，充分利用（形势，机会，资源）",
+        "使（数据、软件等）优化",
+        "持乐观态度（=optimise）"
+      ]
+    },
+    {
+      "word": "cooperation",
+      "pos": "n.",
+      "meanings": [
+        "合作，协作",
+        "协助，配合"
+      ]
+    },
+    {
+      "word": "cooperative",
+      "pos": "adj.",
+      "meanings": [
+        "合作的，协作的",
+        "乐于配合的",
+        "（企业或其他组织）合作性的"
+      ]
+    },
+    {
+      "word": "angled",
+      "pos": "adj.",
+      "meanings": [
+        "成角的，有角的",
+        "倾斜的",
+        "使成角度（angle 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "angling",
+      "pos": "n.",
+      "meanings": [
+        "钓鱼，垂钓，钓鱼术",
+        "调整……的角度",
+        "斜向地移动、行进或放置（angle 的现在分词）"
+      ]
+    },
+    {
+      "word": "belted",
+      "pos": "adj.",
+      "meanings": [
+        "束带的，有腰带的",
+        "佩礼带的",
+        "装甲的"
+      ]
+    },
+    {
+      "word": "belting",
+      "pos": "n.",
+      "meanings": [
+        "皮带，带类",
+        "制带的材料",
+        "（非正式）抽打，痛打"
+      ]
+    },
+    {
+      "word": "initiation",
+      "pos": "n.",
+      "meanings": [
+        "入会，入会仪式",
+        "开始，创始",
+        "（某项活动或技能的）入门，初学"
+      ]
+    },
+    {
+      "word": "sincere",
+      "pos": "adj.",
+      "meanings": [
+        "衷心的，诚挚的",
+        "（人）真诚的，诚恳的"
+      ]
+    },
+    {
+      "word": "sincerity",
+      "pos": "n.",
+      "meanings": [
+        "真诚，真挚"
+      ]
+    },
+    {
+      "word": "budgetary",
+      "pos": "adj.",
+      "meanings": [
+        "预算的"
+      ]
+    },
+    {
+      "word": "logic",
+      "pos": "n.",
+      "meanings": [
+        "逻辑，（做某事的）道理",
+        "推理方法，逻辑学",
+        "（事实或事件的）规律，相互联系"
+      ]
+    },
+    {
+      "word": "logistic",
+      "pos": "adj.",
+      "meanings": [
+        "后勤上的，安排协调方面的",
+        "数理逻辑，符号逻辑"
+      ]
+    }
+  ]
+}

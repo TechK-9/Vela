@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "drama",
+      "pos": "n.",
+      "meanings": [
+        "戏、剧",
+        "戏剧艺术"
+      ]
+    },
+    {
+      "word": "sorrow",
+      "pos": "n./vi.",
+      "meanings": [
+        "悲伤、悲痛",
+        "伤心事",
+        "感到悲伤"
+      ]
+    },
+    {
+      "word": "imagery",
+      "pos": "n.",
+      "meanings": [
+        "形象的描述",
+        "意象、像"
+      ]
+    },
+    {
+      "word": "literary",
+      "pos": "adj.",
+      "meanings": [
+        "文学的",
+        "爱好文学的",
+        "有文学作品特征的"
+      ]
+    },
+    {
+      "word": "rhyme",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "押韵词",
+        "押韵的短诗",
+        "（使）押韵"
+      ]
+    },
+    {
+      "word": "rhythm",
+      "pos": "n.",
+      "meanings": [
+        "节奏、韵律",
+        "规律"
+      ]
+    },
+    {
+      "word": "nursery",
+      "pos": "adj./n.",
+      "meanings": [
+        "幼儿教育的",
+        "托儿所、保育室"
+      ]
+    },
+    {
+      "word": "nursery rhyme",
+      "pos": "phr.",
+      "meanings": [
+        "童谣",
+        "儿歌"
+      ]
+    },
+    {
+      "word": "folk",
+      "pos": "adj.",
+      "meanings": [
+        "民间的、民俗的",
+        "普通百姓的"
+      ]
+    },
+    {
+      "word": "mockingbird",
+      "pos": "n.",
+      "meanings": [
+        "嘲鸫（美洲鸣禽、能模仿别种鸟的鸣叫）"
+      ]
+    },
+    {
+      "word": "diamond",
+      "pos": "n.",
+      "meanings": [
+        "钻石、金刚石",
+        "菱形"
+      ]
+    },
+    {
+      "word": "brass",
+      "pos": "n.",
+      "meanings": [
+        "黄铜、黄铜制品",
+        "铜管乐器"
+      ]
+    },
+    {
+      "word": "billy goat",
+      "pos": "n.",
+      "meanings": [
+        "公山羊"
+      ]
+    },
+    {
+      "word": "bull",
+      "pos": "n.",
+      "meanings": [
+        "公牛"
+      ]
+    },
+    {
+      "word": "recite",
+      "pos": "vt.",
+      "meanings": [
+        "背诵、吟诵",
+        "列举"
+      ]
+    },
+    {
+      "word": "bee",
+      "pos": "n.",
+      "meanings": [
+        "蜜蜂"
+      ]
+    },
+    {
+      "word": "dewdrop",
+      "pos": "n.",
+      "meanings": [
+        "露珠、水珠"
+      ]
+    },
+    {
+      "word": "dawn",
+      "pos": "n.",
+      "meanings": [
+        "黎明",
+        "开端、萌芽"
+      ]
+    },
+    {
+      "word": "clover",
+      "pos": "phr.",
+      "meanings": [
+        "三叶草"
+      ]
+    },
+    {
+      "word": "butterfly",
+      "pos": "n.",
+      "meanings": [
+        "蝴蝶"
+      ]
+    },
+    {
+      "word": "lawn",
+      "pos": "n.",
+      "meanings": [
+        "草坪、草地"
+      ]
+    },
+    {
+      "word": "amateur",
+      "pos": "n./adj.",
+      "meanings": [
+        "业余爱好者",
+        "业余的、业余爱好的"
+      ]
+    },
+    {
+      "word": "cinquain",
+      "pos": "n.",
+      "meanings": [
+        "五行诗"
+      ]
+    },
+    {
+      "word": "be made up of",
+      "pos": "phr.",
+      "meanings": [
+        "由……组成（构成）"
+      ]
+    },
+    {
+      "word": "mood",
+      "pos": "n.",
+      "meanings": [
+        "情绪、心情",
+        "语气"
+      ]
+    },
+    {
+      "word": "tease",
+      "pos": "vi./vt.",
+      "meanings": [
+        "取笑（某人）、揶揄、逗弄"
+      ]
+    },
+    {
+      "word": "haiku",
+      "pos": "n.",
+      "meanings": [
+        "俳句"
+      ]
+    },
+    {
+      "word": "syllable",
+      "pos": "n.",
+      "meanings": [
+        "音节"
+      ]
+    },
+    {
+      "word": "format",
+      "pos": "n./vt.",
+      "meanings": [
+        "格式",
+        "总体安排",
+        "（出版物的）版式",
+        "格式化"
+      ]
+    },
+    {
+      "word": "respectively",
+      "pos": "adv.",
+      "meanings": [
+        "分别、各自",
+        "依次为"
+      ]
+    },
+    {
+      "word": "respective",
+      "pos": "adj.",
+      "meanings": [
+        "分别的、各自的"
+      ]
+    },
+    {
+      "word": "blossom",
+      "pos": "n.",
+      "meanings": [
+        "花朵、花簇"
+      ]
+    },
+    {
+      "word": "delicate",
+      "pos": "adj.",
+      "meanings": [
+        "精美的、精致的",
+        "脆弱的"
+      ]
+    },
+    {
+      "word": "await",
+      "pos": "vt.",
+      "meanings": [
+        "等候、期待",
+        "将发生在"
+      ]
+    },
+    {
+      "word": "revolve",
+      "pos": "vi.",
+      "meanings": [
+        "旋转、环绕、转动"
+      ]
+    },
+    {
+      "word": "utter",
+      "pos": "vt./adj.",
+      "meanings": [
+        "出声",
+        "说、讲",
+        "完全的、十足的、彻底的"
+      ]
+    },
+    {
+      "word": "comprehension",
+      "pos": "n.",
+      "meanings": [
+        "理解力、领悟力",
+        "理解练习"
+      ]
+    },
+    {
+      "word": "shelf",
+      "pos": "n.",
+      "meanings": [
+        "架子、搁板"
+      ]
+    },
+    {
+      "word": "core",
+      "pos": "n.",
+      "meanings": [
+        "核心、精髓",
+        "（水果的）核儿"
+      ]
+    },
+    {
+      "word": "cherry",
+      "pos": "n./adj.",
+      "meanings": [
+        "櫻桃",
+        "櫻桃树",
+        "櫻桃色",
+        "櫻桃色的、鲜红色的"
+      ]
+    },
+    {
+      "word": "cherry blossom",
+      "pos": "phr.",
+      "meanings": [
+        "櫻花"
+      ]
+    },
+    {
+      "word": "blank",
+      "pos": "adj./n.",
+      "meanings": [
+        "空白的",
+        "无图画（或韵律、装饰）的",
+        "没表情的",
+        "空白",
+        "空格"
+      ]
+    },
+    {
+      "word": "verse",
+      "pos": "n.",
+      "meanings": [
+        "诗、韵文",
+        "诗节"
+      ]
+    },
+    {
+      "word": "civilian",
+      "pos": "n.",
+      "meanings": [
+        "平民、老百姓"
+      ]
+    },
+    {
+      "word": "prose",
+      "pos": "n.",
+      "meanings": [
+        "散文"
+      ]
+    },
+    {
+      "word": "sympathetic",
+      "pos": "adj.",
+      "meanings": [
+        "同情的、有同情心的",
+        "赞同的"
+      ]
+    },
+    {
+      "word": "sympathy",
+      "pos": "n.",
+      "meanings": [
+        "同情",
+        "赞同"
+      ]
+    },
+    {
+      "word": "version",
+      "pos": "n.",
+      "meanings": [
+        "版本",
+        "（从不同角度的）说法"
+      ]
+    },
+    {
+      "word": "innocence",
+      "pos": "n.",
+      "meanings": [
+        "天真、单纯",
+        "无罪"
+      ]
+    },
+    {
+      "word": "innocent",
+      "pos": "adj.",
+      "meanings": [
+        "天真无邪的",
+        "无辜的",
+        "无恶意的"
+      ]
+    },
+    {
+      "word": "era",
+      "pos": "n.",
+      "meanings": [
+        "时代、年代",
+        "纪元"
+      ]
+    },
+    {
+      "word": "correspondence",
+      "pos": "n.",
+      "meanings": [
+        "来往信件",
+        "通信联系"
+      ]
+    },
+    {
+      "word": "correspond",
+      "pos": "vi.",
+      "meanings": [
+        "相一致、符合",
+        "相当于",
+        "通信"
+      ]
+    },
+    {
+      "word": "sow",
+      "pos": "vt./vi.",
+      "meanings": [
+        "播种、种"
+      ]
+    },
+    {
+      "word": "seed",
+      "pos": "n.",
+      "meanings": [
+        "种子",
+        "起源、萌芽"
+      ]
+    },
+    {
+      "word": "dominant",
+      "pos": "adj.",
+      "meanings": [
+        "首要的",
+        "占支配地位的",
+        "显著的"
+      ]
+    },
+    {
+      "word": "sonnet",
+      "pos": "n.",
+      "meanings": [
+        "十四行诗"
+      ]
+    },
+    {
+      "word": "deadline",
+      "pos": "n.",
+      "meanings": [
+        "最后期限、截止日期"
+      ]
+    },
+    {
+      "word": "contest",
+      "pos": "n./vt.",
+      "meanings": [
+        "比赛、竞赛",
+        "竞争",
+        "争取赢得（比赛、选举等）",
+        "争辩"
+      ]
+    },
+    {
+      "word": "polish",
+      "pos": "vt./n.",
+      "meanings": [
+        "修改、润色",
+        "抛光",
+        "上光剂",
+        "抛光、擦亮"
+      ]
+    },
+    {
+      "word": "string",
+      "pos": "n./vt./adj.",
+      "meanings": [
+        "细绳、线",
+        "一串",
+        "悬挂、系",
+        "弦乐器的",
+        "线织的"
+      ]
+    },
+    {
+      "word": "wherever",
+      "pos": "conj./adv.",
+      "meanings": [
+        "在任何地方",
+        "在所有……的情况下",
+        "（用于问句）究竟在（到）哪里"
+      ]
+    },
+    {
+      "word": "barren",
+      "pos": "adj.",
+      "meanings": [
+        "贫瘠的",
+        "不结果实的"
+      ]
+    },
+    {
+      "word": "grief",
+      "pos": "n.",
+      "meanings": [
+        "悲伤、悲痛",
+        "伤心事"
+      ]
+    },
+    {
+      "word": "complicated",
+      "pos": "adj.",
+      "meanings": [
+        "复杂的",
+        "难懂的"
+      ]
+    },
+    {
+      "word": "variation",
+      "pos": "n.",
+      "meanings": [
+        "变化",
+        "变体",
+        "变奏曲"
+      ]
+    },
+    {
+      "word": "racial",
+      "pos": "adj.",
+      "meanings": [
+        "种族的、人种的"
+      ]
+    },
+    {
+      "word": "prejudice",
+      "pos": "n./vt.",
+      "meanings": [
+        "偏见、成见",
+        "使怀有（或形成）偏见"
+      ]
+    }
+  ]
+}

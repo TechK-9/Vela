@@ -1,0 +1,781 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "interact",
+      "pos": "n.",
+      "meanings": [
+        "相互交流，互动",
+        "相互作用，相互影响"
+      ]
+    },
+    {
+      "word": "interactive",
+      "pos": "adj.",
+      "meanings": [
+        "交互式的，人机对话的",
+        "相互交流的，互动的"
+      ]
+    },
+    {
+      "word": "variability",
+      "pos": "n.",
+      "meanings": [
+        "可变性，变化性",
+        "（生物、数学、统计学）变异性"
+      ]
+    },
+    {
+      "word": "variable",
+      "pos": "adj.",
+      "meanings": [
+        "易变的，多变的",
+        "时好时坏的",
+        "可变的，可调节的"
+      ]
+    },
+    {
+      "word": "varied",
+      "pos": "adj.",
+      "meanings": [
+        "各种各样的，形形色色的",
+        "多变的",
+        "杂色的"
+      ]
+    },
+    {
+      "word": "varying",
+      "pos": "adj.",
+      "meanings": [
+        "（大小、形状等）相异",
+        "（根据情况）变化",
+        "（使）变化"
+      ]
+    },
+    {
+      "word": "appropriately",
+      "pos": "adv.",
+      "meanings": [
+        "适当地，恰当地"
+      ]
+    },
+    {
+      "word": "appropriateness",
+      "pos": "n.",
+      "meanings": [
+        "适当，适合，适宜性",
+        "得体，妥当"
+      ]
+    },
+    {
+      "word": "approval",
+      "pos": "n.",
+      "meanings": [
+        "称许，赞成",
+        "批准，许可"
+      ]
+    },
+    {
+      "word": "approved",
+      "pos": "adj.",
+      "meanings": [
+        "（正式）认可的，核准的",
+        "同意，赞成",
+        "批准，通过"
+      ]
+    },
+    {
+      "word": "approving",
+      "pos": "adj.",
+      "meanings": [
+        "赞成的，赞许的，满意的",
+        "赞成，同意",
+        "批准，通过"
+      ]
+    },
+    {
+      "word": "demonstrable",
+      "pos": "adj.",
+      "meanings": [
+        "可论证的，可证明的，可证实的",
+        "显而易见的，明显的"
+      ]
+    },
+    {
+      "word": "demonstration",
+      "pos": "n.",
+      "meanings": [
+        "演示，展示",
+        "游行，示威",
+        "证实"
+      ]
+    },
+    {
+      "word": "demonstrative",
+      "pos": "adj.",
+      "meanings": [
+        "感情外露的",
+        "（证据）结论性的，提供证明的",
+        "指示的"
+      ]
+    },
+    {
+      "word": "demonstratively",
+      "pos": "adv.",
+      "meanings": [
+        "论证地"
+      ]
+    },
+    {
+      "word": "gesticulate",
+      "pos": "vi.",
+      "meanings": [
+        "打手势，用姿势示意（尤指讲话时）",
+        "用手势谈话，做姿势表达"
+      ]
+    },
+    {
+      "word": "gesticulation",
+      "pos": "n.",
+      "meanings": [
+        "手势",
+        "姿势",
+        "示意动作"
+      ]
+    },
+    {
+      "word": "employee",
+      "pos": "n.",
+      "meanings": [
+        "雇员"
+      ]
+    },
+    {
+      "word": "employment",
+      "pos": "n.",
+      "meanings": [
+        "雇用",
+        "使用，利用",
+        "工作，就业"
+      ]
+    },
+    {
+      "word": "interpretable",
+      "pos": "adj.",
+      "meanings": [
+        "可解释的，可说明的，可理解的",
+        "（较少用）可翻译的，可译的"
+      ]
+    },
+    {
+      "word": "interpretation",
+      "pos": "n.",
+      "meanings": [
+        "解释，理解",
+        "表演，演奏，艺术处理",
+        "口译"
+      ]
+    },
+    {
+      "word": "interpretative",
+      "pos": "adj.",
+      "meanings": [
+        "解释的，作为说明的，阐释的"
+      ]
+    },
+    {
+      "word": "interpreter",
+      "pos": "n.",
+      "meanings": [
+        "口译者，译员",
+        "演奏者，表演者",
+        "解释程序"
+      ]
+    },
+    {
+      "word": "interpretive",
+      "pos": "adj.",
+      "meanings": [
+        "解释的，作为说明的，诠释的"
+      ]
+    },
+    {
+      "word": "difference",
+      "pos": "n.",
+      "meanings": [
+        "差异，不同之处",
+        "差额",
+        "分歧"
+      ]
+    },
+    {
+      "word": "different",
+      "pos": "adj.",
+      "meanings": [
+        "不同的",
+        "分别的，各别的",
+        "与众不同的"
+      ]
+    },
+    {
+      "word": "differently",
+      "pos": "adv.",
+      "meanings": [
+        "不同地"
+      ]
+    },
+    {
+      "word": "cheeky",
+      "pos": "adj.",
+      "meanings": [
+        "厚脸皮的，放肆的（略带无礼但显得调皮逗趣，多用于英式口语）",
+        "（贬义）无耻的，厚颜的"
+      ]
+    },
+    {
+      "word": "favor",
+      "pos": "n.",
+      "meanings": [
+        "较喜欢，偏爱，偏袒",
+        "支持，赞同",
+        "有利于，有助于"
+      ]
+    },
+    {
+      "word": "favorable",
+      "pos": "adj.",
+      "meanings": [
+        "有利的，顺利的，适宜的",
+        "赞成的，赞许的，肯定的",
+        "良好的，讨人喜欢的"
+      ]
+    },
+    {
+      "word": "favored",
+      "pos": "adj.",
+      "meanings": [
+        "受到优待的，受宠的，最受喜爱的",
+        "有利的，占优势的，得天独厚的",
+        "（运动员、候选人等）被看好的，热门的"
+      ]
+    },
+    {
+      "word": "favourable",
+      "pos": "adj.",
+      "meanings": [
+        "有利的，适宜的",
+        "称赞的，赞成的",
+        "（价格）优惠的，合理的"
+      ]
+    },
+    {
+      "word": "bowing",
+      "pos": "n.",
+      "meanings": [
+        "鞠躬，行礼",
+        "运弓法（演奏弦乐器时运用琴弓的技巧）",
+        "鞠躬"
+      ]
+    },
+    {
+      "word": "reliability",
+      "pos": "n.",
+      "meanings": [
+        "可靠性",
+        "可信度"
+      ]
+    },
+    {
+      "word": "reliably",
+      "pos": "adv.",
+      "meanings": [
+        "可靠地",
+        "确实地"
+      ]
+    },
+    {
+      "word": "incidence",
+      "pos": "n.",
+      "meanings": [
+        "发生率",
+        "入射"
+      ]
+    },
+    {
+      "word": "incidental",
+      "pos": "adj.",
+      "meanings": [
+        "附带的，次要的",
+        "伴随而来的，免不了的",
+        "偶然发生的"
+      ]
+    },
+    {
+      "word": "incidentally",
+      "pos": "adv.",
+      "meanings": [
+        "顺便说一句",
+        "偶然地",
+        "附带地，伴随地"
+      ]
+    },
+    {
+      "word": "tried",
+      "pos": "adj.",
+      "meanings": [
+        "经过验证的，可靠的",
+        "试图，努力",
+        "试用，试做，试验"
+      ]
+    },
+    {
+      "word": "try",
+      "pos": "n.",
+      "meanings": [
+        "试图，努力",
+        "试用，试做，试验",
+        "品尝"
+      ]
+    },
+    {
+      "word": "trying",
+      "pos": "adj.",
+      "meanings": [
+        "令人厌烦的，难对付的",
+        "试图，努力",
+        "试用，试做，试验"
+      ]
+    },
+    {
+      "word": "slighting",
+      "pos": "adj.",
+      "meanings": [
+        "对（某人）冷落",
+        "摧毁（防御工事）",
+        "粗心对待（slight 的现在分词）"
+      ]
+    },
+    {
+      "word": "twined",
+      "pos": "adj.",
+      "meanings": [
+        "twine 的过去式和过去分词",
+        "缠绕的，盘绕的",
+        "搓成的，捻成的"
+      ]
+    },
+    {
+      "word": "twinned",
+      "pos": "adj.",
+      "meanings": [
+        "（使）结成友好城市",
+        "（使）紧密结合（twin 的过去式及过去分词）",
+        "孪晶的"
+      ]
+    },
+    {
+      "word": "twinning",
+      "pos": "n.",
+      "meanings": [
+        "孪生，双生",
+        "成对，配对",
+        "双晶形成"
+      ]
+    },
+    {
+      "word": "assessable",
+      "pos": "adj.",
+      "meanings": [
+        "可估价的，可评价的，可评估的",
+        "（税收）可征税的，可征收的，应课税的"
+      ]
+    },
+    {
+      "word": "assessor",
+      "pos": "n.",
+      "meanings": [
+        "评估员，评审员",
+        "评税员，财产估价员",
+        "保险公估人，估损人"
+      ]
+    },
+    {
+      "word": "intercept",
+      "pos": "vt.",
+      "meanings": [
+        "拦截，阻截",
+        "抄截（对方的传球）",
+        "截断，中止（光等电磁辐射）"
+      ]
+    },
+    {
+      "word": "interest",
+      "pos": "n.",
+      "meanings": [
+        "兴趣，关注",
+        "吸引力，趣味",
+        "爱好"
+      ]
+    },
+    {
+      "word": "internally",
+      "pos": "adv.",
+      "meanings": [
+        "在国内，在组织内部",
+        "在体内，在内部",
+        "（计算机）内部"
+      ]
+    },
+    {
+      "word": "bending",
+      "pos": "n.",
+      "meanings": [
+        "弯曲，弯曲度",
+        "弯曲（bend 的现在分词）"
+      ]
+    },
+    {
+      "word": "revealing",
+      "pos": "adj.",
+      "meanings": [
+        "透露真情的",
+        "有启迪作用的",
+        "（衣物）暴露的，袒胸露肩的"
+      ]
+    },
+    {
+      "word": "clarification",
+      "pos": "n.",
+      "meanings": [
+        "澄清，阐明",
+        "净化"
+      ]
+    },
+    {
+      "word": "clarified",
+      "pos": "adj.",
+      "meanings": [
+        "澄清的，透明的（多用于液体、黄油等）",
+        "clarify 的过去式和过去分词：阐明，说明",
+        "使（液体）澄清、净化"
+      ]
+    },
+    {
+      "word": "clarity",
+      "pos": "n.",
+      "meanings": [
+        "清晰易懂",
+        "思路清晰",
+        "（画面或声音的）清晰，清楚"
+      ]
+    },
+    {
+      "word": "educate",
+      "pos": "vi.",
+      "meanings": [
+        "（在学校）教育",
+        "教导，培养"
+      ]
+    },
+    {
+      "word": "educated",
+      "pos": "adj.",
+      "meanings": [
+        "受过教育的",
+        "有教养的",
+        "有根据的（用于 educated guess，指基于知识或经验而非凭空猜测）"
+      ]
+    },
+    {
+      "word": "education",
+      "pos": "n.",
+      "meanings": [
+        "（尤指学校）教育",
+        "培养，训练",
+        "教育机构，教育界人士"
+      ]
+    },
+    {
+      "word": "educational",
+      "pos": "adj.",
+      "meanings": [
+        "教育的",
+        "有教育意义的"
+      ]
+    },
+    {
+      "word": "ticking",
+      "pos": "n.",
+      "meanings": [
+        "坚质条纹棉布或亚麻布",
+        "（指钟表发出的）滴答响声",
+        "发出滴答声，打勾（tick 的现在分词）"
+      ]
+    },
+    {
+      "word": "lowering",
+      "pos": "n.",
+      "meanings": [
+        "（缓慢地）放下，降下（人或物）",
+        "减少，降低",
+        "乌云密布的，阴沉的，昏暗的"
+      ]
+    },
+    {
+      "word": "implied",
+      "pos": "adj.",
+      "meanings": [
+        "暗示，暗指",
+        "意味着……为必然结果，即必然包含（imply 的过去式及过去分词）",
+        "暗指的，暗含的，含蓄的"
+      ]
+    },
+    {
+      "word": "occupancy",
+      "pos": "n.",
+      "meanings": [
+        "居住，占用",
+        "占用人数，容纳人数",
+        "（尤指酒店的）入住率，居住率"
+      ]
+    },
+    {
+      "word": "occupant",
+      "pos": "n.",
+      "meanings": [
+        "居住者，住户",
+        "（某一时刻房间、交通工具、床等的）占用者",
+        "（职位或官职的）占有者"
+      ]
+    },
+    {
+      "word": "occupied",
+      "pos": "adj.",
+      "meanings": [
+        "忙于……的，从事……的",
+        "（床、椅子、房间等）已被占用的",
+        "（地方）被占领的，遭侵占的"
+      ]
+    },
+    {
+      "word": "staring",
+      "pos": "adj.",
+      "meanings": [
+        "凝视的，目不转睛的",
+        "瞪着眼的",
+        "显眼的"
+      ]
+    },
+    {
+      "word": "distracted",
+      "pos": "adj.",
+      "meanings": [
+        "注意力分散的，心烦意乱的",
+        "使分心，使转移注意力",
+        "使困惑（distract 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "distraction",
+      "pos": "n.",
+      "meanings": [
+        "使人分心的事物，干扰",
+        "分心，注意力分散",
+        "消遣，娱乐"
+      ]
+    },
+    {
+      "word": "perceived",
+      "pos": "adj.",
+      "meanings": [
+        "感知到的，察觉到的",
+        "感观的",
+        "感知，察觉"
+      ]
+    },
+    {
+      "word": "perceptible",
+      "pos": "adj.",
+      "meanings": [
+        "可察觉的",
+        "可感知的",
+        "看得见的"
+      ]
+    },
+    {
+      "word": "perception",
+      "pos": "n.",
+      "meanings": [
+        "看法，认识",
+        "感觉，感知",
+        "洞察力"
+      ]
+    },
+    {
+      "word": "perceptive",
+      "pos": "adj.",
+      "meanings": [
+        "感知力强的，有洞察力的，思维敏捷的",
+        "视觉的，听觉的，感觉的"
+      ]
+    },
+    {
+      "word": "distinguishable",
+      "pos": "adj.",
+      "meanings": [
+        "区别得开的",
+        "可辨认的，可辨识的"
+      ]
+    },
+    {
+      "word": "distinguished",
+      "pos": "adj.",
+      "meanings": [
+        "卓越的，杰出的",
+        "高贵的，尊贵的",
+        "区别，分清"
+      ]
+    },
+    {
+      "word": "distinguishing",
+      "pos": "adj.",
+      "meanings": [
+        "（常作定语）有区别的，起区分作用的，辨识性的",
+        "区别，区分，辨别（distinguish 的现在分词/动名词形式，常接 between A and B 或 A from B）",
+        "表现突出（distinguish oneself 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "embarrass",
+      "pos": "vt.",
+      "meanings": [
+        "（使）尴尬，窘迫",
+        "使难堪，使为难",
+        "妨碍（人，移动，行动）"
+      ]
+    },
+    {
+      "word": "embarrassment",
+      "pos": "n.",
+      "meanings": [
+        "尴尬，难堪",
+        "使人难堪的人（或事）",
+        "拮据，经济困难"
+      ]
+    },
+    {
+      "word": "mere",
+      "pos": "adj.",
+      "meanings": [
+        "仅仅，只不过",
+        "只凭……就足以",
+        "小湖，池塘"
+      ]
+    },
+    {
+      "word": "calling",
+      "pos": "n.",
+      "meanings": [
+        "强烈愿望，使命感",
+        "行业，职业",
+        "（动物或人的）喊叫"
+      ]
+    },
+    {
+      "word": "weeping",
+      "pos": "adj.",
+      "meanings": [
+        "哭泣，流泪，悲痛（weep 的现在分词）",
+        "渗出（液体）（weep 的现在分词）",
+        "哭泣的，落泪的"
+      ]
+    },
+    {
+      "word": "conflicting",
+      "pos": "adj.",
+      "meanings": [
+        "冲突的",
+        "相矛盾的",
+        "不一致的"
+      ]
+    },
+    {
+      "word": "inquiring",
+      "pos": "adj.",
+      "meanings": [
+        "好问的，爱探索的，爱追究的",
+        "询问的，探询的，打听的（英式亦作 enquiring）",
+        "inquire 的现在分词（英式亦作 enquiring）：打听"
+      ]
+    },
+    {
+      "word": "ultimate",
+      "pos": "adj.",
+      "meanings": [
+        "最终的，最后的",
+        "最根本的，最基础的",
+        "极限的，终极的"
+      ]
+    },
+    {
+      "word": "ultimatum",
+      "pos": "n.",
+      "meanings": [
+        "最后通牒，一方向另一方提出的不容拒绝的最后要求，常附有若不接受将采取行动的威胁"
+      ]
+    },
+    {
+      "word": "adjusted",
+      "pos": "adj.",
+      "meanings": [
+        "调整过的，调节了的，经校正的",
+        "调整，调节，校正（adjust 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "adjustment",
+      "pos": "n.",
+      "meanings": [
+        "调整，校正",
+        "（行为、思想的）调节，适应",
+        "调节器"
+      ]
+    },
+    {
+      "word": "intervening",
+      "pos": "adj.",
+      "meanings": [
+        "介于中间的",
+        "其间的（指时间上分隔两个事件或时间点）",
+        "居间的（指空间上位于两个物体或区域之间）"
+      ]
+    },
+    {
+      "word": "reactive",
+      "pos": "adj.",
+      "meanings": [
+        "（化学）反应的，易起化学反应的，活性的",
+        "（指人或组织）被动反应的，事后应对的，回应性的",
+        "（生理、心理）对刺激产生反应的，应答的"
+      ]
+    },
+    {
+      "word": "reactor",
+      "pos": "n.",
+      "meanings": [
+        "核反应堆",
+        "反应器，反应炉",
+        "（物理）电抗器"
+      ]
+    },
+    {
+      "word": "toned",
+      "pos": "adj.",
+      "meanings": [
+        "（身体、肌肉）紧实的，健美的",
+        "年久变色的",
+        "有声调的，具有……音质的"
+      ]
+    }
+  ]
+}

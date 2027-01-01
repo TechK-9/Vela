@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "interaction",
+      "pos": "n.",
+      "meanings": [
+        "交流、相互影响"
+      ]
+    },
+    {
+      "word": "vary",
+      "pos": "vi.",
+      "meanings": [
+        "（根据情况）变化、改变"
+      ]
+    },
+    {
+      "word": "appropriate",
+      "pos": "adj.",
+      "meanings": [
+        "合适的、恰当的"
+      ]
+    },
+    {
+      "word": "by contrast",
+      "pos": "phr.",
+      "meanings": [
+        "相比之下"
+      ]
+    },
+    {
+      "word": "approve",
+      "pos": "vt.",
+      "meanings": [
+        "赞成、同意",
+        "批准、通过"
+      ]
+    },
+    {
+      "word": "demonstrate",
+      "pos": "vt.",
+      "meanings": [
+        "表现、表达、说明、证明"
+      ]
+    },
+    {
+      "word": "gesture",
+      "pos": "n.",
+      "meanings": [
+        "手势、姿势、姿态"
+      ]
+    },
+    {
+      "word": "witness",
+      "pos": "n.",
+      "meanings": [
+        "当场看到、目击、见证",
+        "目击者、证人"
+      ]
+    },
+    {
+      "word": "employ",
+      "pos": "vt.",
+      "meanings": [
+        "使用、应用、雇用"
+      ]
+    },
+    {
+      "word": "identical",
+      "pos": "adj.",
+      "meanings": [
+        "相同的"
+      ]
+    },
+    {
+      "word": "interpret",
+      "pos": "vi./vt.",
+      "meanings": [
+        "把……理解（解释）为",
+        "口译"
+      ]
+    },
+    {
+      "word": "differ",
+      "pos": "vi.",
+      "meanings": [
+        "相异、不同于"
+      ]
+    },
+    {
+      "word": "by comparison",
+      "pos": "phr.",
+      "meanings": [
+        "（与……）相比较"
+      ]
+    },
+    {
+      "word": "cheek",
+      "pos": "n.",
+      "meanings": [
+        "面颊、脸颊"
+      ]
+    },
+    {
+      "word": "favour",
+      "pos": "n.",
+      "meanings": [
+        "较喜欢、选择、有利于",
+        "帮助、恩惠、赞同"
+      ]
+    },
+    {
+      "word": "bow",
+      "pos": "n.",
+      "meanings": [
+        "鞠躬、点头",
+        "低（头）",
+        "弓、蝴蝶结"
+      ]
+    },
+    {
+      "word": "waist",
+      "pos": "n.",
+      "meanings": [
+        "腰、腰部"
+      ]
+    },
+    {
+      "word": "make inferences",
+      "pos": "phr.",
+      "meanings": [
+        "推理、推断"
+      ]
+    },
+    {
+      "word": "break down",
+      "pos": "phr.",
+      "meanings": [
+        "消除、分解、打破"
+      ]
+    },
+    {
+      "word": "barrier",
+      "pos": "n.",
+      "meanings": [
+        "隔阂、障碍"
+      ]
+    },
+    {
+      "word": "fake",
+      "pos": "adj.",
+      "meanings": [
+        "假装的、假的、冒充的"
+      ]
+    },
+    {
+      "word": "anger",
+      "pos": "vt.",
+      "meanings": [
+        "愤怒、怒气",
+        "使生气、激怒"
+      ]
+    },
+    {
+      "word": "reliable",
+      "pos": "adj.",
+      "meanings": [
+        "可靠的、可信赖的"
+      ]
+    },
+    {
+      "word": "incident",
+      "pos": "n.",
+      "meanings": [
+        "发生的事情、严重事件、冲突"
+      ]
+    },
+    {
+      "word": "trial",
+      "pos": "n.",
+      "meanings": [
+        "审讯、审判、试验、试用"
+      ]
+    },
+    {
+      "word": "slight",
+      "pos": "adj.",
+      "meanings": [
+        "轻微的、略微的、细小的"
+      ]
+    },
+    {
+      "word": "slightly",
+      "pos": "adv.",
+      "meanings": [
+        "略微、稍微"
+      ]
+    },
+    {
+      "word": "twin",
+      "pos": "n.",
+      "meanings": [
+        "双胞胎之一的、孪生之一的",
+        "孪生之一、双胞胎之一"
+      ]
+    },
+    {
+      "word": "nonverbal",
+      "pos": "adj.",
+      "meanings": [
+        "不涉及言语的、非言语的"
+      ]
+    },
+    {
+      "word": "assessment",
+      "pos": "n.",
+      "meanings": [
+        "评价、评定"
+      ]
+    },
+    {
+      "word": "assess",
+      "pos": "vt.",
+      "meanings": [
+        "评估、评价"
+      ]
+    },
+    {
+      "word": "internal",
+      "pos": "adj.",
+      "meanings": [
+        "内部的、里面的"
+      ]
+    },
+    {
+      "word": "straighten up",
+      "pos": "phr.",
+      "meanings": [
+        "直起来、整理、收拾整齐"
+      ]
+    },
+    {
+      "word": "slump",
+      "pos": "phr.",
+      "meanings": [
+        "垂头弯腰地走（或坐等）"
+      ]
+    },
+    {
+      "word": "pose",
+      "pos": "vt.",
+      "meanings": [
+        "故作姿态、（为画像、拍照等摆的）姿势",
+        "摆好姿势",
+        "造成（威胁、问题等）"
+      ]
+    },
+    {
+      "word": "bend",
+      "pos": "vt.",
+      "meanings": [
+        "（使）弯曲、倾斜、偏向"
+      ]
+    },
+    {
+      "word": "reveal",
+      "pos": "vt.",
+      "meanings": [
+        "揭示、显示、露出"
+      ]
+    },
+    {
+      "word": "clarify",
+      "pos": "vt.",
+      "meanings": [
+        "使更清晰易懂、阐明、澄清"
+      ]
+    },
+    {
+      "word": "in other words",
+      "pos": "phr.",
+      "meanings": [
+        "换句话说、也就是说"
+      ]
+    },
+    {
+      "word": "educator",
+      "pos": "n.",
+      "meanings": [
+        "教师、教育工作者、教育家"
+      ]
+    },
+    {
+      "word": "tick",
+      "pos": "n.",
+      "meanings": [
+        "给（试卷、问题等）打钩号",
+        "（钟表）发出嘀嗒声",
+        "钩号"
+      ]
+    },
+    {
+      "word": "tendency",
+      "pos": "n.",
+      "meanings": [
+        "趋势、倾向"
+      ]
+    },
+    {
+      "word": "lower",
+      "pos": "adj.",
+      "meanings": [
+        "把……放低、降低、减少",
+        "下面的、下方的、较小的"
+      ]
+    },
+    {
+      "word": "imply",
+      "pos": "vt.",
+      "meanings": [
+        "意味着、暗示"
+      ]
+    },
+    {
+      "word": "barely",
+      "pos": "adv.",
+      "meanings": [
+        "几乎不、勉强才能、刚刚"
+      ]
+    },
+    {
+      "word": "chin",
+      "pos": "n.",
+      "meanings": [
+        "下巴"
+      ]
+    },
+    {
+      "word": "occupy",
+      "pos": "vt.",
+      "meanings": [
+        "占据、占用"
+      ]
+    },
+    {
+      "word": "stare",
+      "pos": "n.",
+      "meanings": [
+        "盯着看、凝视"
+      ]
+    },
+    {
+      "word": "ceiling",
+      "pos": "n.",
+      "meanings": [
+        "天花板、上限"
+      ]
+    },
+    {
+      "word": "distract",
+      "pos": "vt.",
+      "meanings": [
+        "分散（注意力）、使分心"
+      ]
+    },
+    {
+      "word": "perceive",
+      "pos": "vt.",
+      "meanings": [
+        "察觉、看待、理解"
+      ]
+    },
+    {
+      "word": "distinguish",
+      "pos": "vi./vt.",
+      "meanings": [
+        "区分、辨别"
+      ]
+    },
+    {
+      "word": "anxiety",
+      "pos": "n.",
+      "meanings": [
+        "焦虑、担心、害怕"
+      ]
+    },
+    {
+      "word": "chest",
+      "pos": "n.",
+      "meanings": [
+        "胸部、胸膛"
+      ]
+    },
+    {
+      "word": "embarrassed",
+      "pos": "adj.",
+      "meanings": [
+        "难堪的、尴尬的"
+      ]
+    },
+    {
+      "word": "ashamed",
+      "pos": "adj.",
+      "meanings": [
+        "羞愧、惭愧"
+      ]
+    },
+    {
+      "word": "merely",
+      "pos": "adv.",
+      "meanings": [
+        "只是、仅仅、只不过"
+      ]
+    },
+    {
+      "word": "call",
+      "pos": "phr.",
+      "meanings": [
+        "（短暂地）访问、要求（某人讲话等）、正式邀请"
+      ]
+    },
+    {
+      "word": "bother",
+      "pos": "vi./n.",
+      "meanings": [
+        "费心、麻烦、因……操心",
+        "麻烦、不便"
+      ]
+    },
+    {
+      "word": "weep",
+      "pos": "vi./vt.",
+      "meanings": [
+        "哭泣、流泪"
+      ]
+    },
+    {
+      "word": "at work",
+      "pos": "phr.",
+      "meanings": [
+        "有某种影响、在工作"
+      ]
+    },
+    {
+      "word": "conflict",
+      "pos": "vi.",
+      "meanings": [
+        "矛盾、冲突",
+        "冲突、抵触"
+      ]
+    },
+    {
+      "word": "inquire",
+      "pos": "vi./vt.",
+      "meanings": [
+        "询问、打听"
+      ]
+    },
+    {
+      "word": "ultimately",
+      "pos": "adv.",
+      "meanings": [
+        "最终、最后"
+      ]
+    },
+    {
+      "word": "adjust",
+      "pos": "vi./vt.",
+      "meanings": [
+        "调整、调节",
+        "适应、（使）习惯"
+      ]
+    },
+    {
+      "word": "intervene",
+      "pos": "vi.",
+      "meanings": [
+        "干预、介入"
+      ]
+    },
+    {
+      "word": "react",
+      "pos": "vi.",
+      "meanings": [
+        "（对……）起反应、回应",
+        "（对食物等）有不良反应"
+      ]
+    },
+    {
+      "word": "component",
+      "pos": "n.",
+      "meanings": [
+        "组成部分、零件"
+      ]
+    },
+    {
+      "word": "tone",
+      "pos": "n.",
+      "meanings": [
+        "语气、腔调、口吻"
+      ]
+    }
+  ]
+}

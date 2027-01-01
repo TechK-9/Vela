@@ -1,0 +1,705 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "costumed",
+      "pos": "adj.",
+      "meanings": [
+        "穿着特种服装的",
+        "穿着戏装（或化装服）的",
+        "装扮成…的"
+      ]
+    },
+    {
+      "word": "congratulatory",
+      "pos": "adj.",
+      "meanings": [
+        "祝贺的，恭贺的"
+      ]
+    },
+    {
+      "word": "riddled",
+      "pos": "adj.",
+      "meanings": [
+        "布满孔洞的，千疮百孔的",
+        "（常与 with 连用）充满（不良事物）的，充斥……的，泛滥的",
+        "riddle 的过去式和过去分词：解谜"
+      ]
+    },
+    {
+      "word": "ceremonial",
+      "pos": "adj.",
+      "meanings": [
+        "仪式的，礼节的",
+        "（职务）礼仪性的，象征性的",
+        "仪式，典礼，礼节"
+      ]
+    },
+    {
+      "word": "ranging",
+      "pos": "n.",
+      "meanings": [
+        "（在一定的范围内）变化，变动（常与 from...to... 连用）",
+        "排列，排序",
+        "徘徊，漫步"
+      ]
+    },
+    {
+      "word": "figurative",
+      "pos": "adj.",
+      "meanings": [
+        "比喻的",
+        "形象的",
+        "有文采的，用修辞手段的"
+      ]
+    },
+    {
+      "word": "figured",
+      "pos": "adj.",
+      "meanings": [
+        "figure 的过去式及过去分词：认为",
+        "估计",
+        "计算"
+      ]
+    },
+    {
+      "word": "charismatic",
+      "pos": "adj.",
+      "meanings": [
+        "有超凡魅力的",
+        "（基督教派）蒙受神恩的，有特恩的",
+        "（力量）神赐的，（能力）神授的"
+      ]
+    },
+    {
+      "word": "charmed",
+      "pos": "adj.",
+      "meanings": [
+        "着迷的，喜悦的（均常作表语，常与 by、with 连用）",
+        "幸运的，有魔法护佑的（常与 life 搭配，如 a charmed life 毫无灾祸的生活）",
+        "charm 的过去式和过去分词，表示迷住，使陶醉"
+      ]
+    },
+    {
+      "word": "charming",
+      "pos": "adj.",
+      "meanings": [
+        "迷人的，富有魅力的",
+        "（表示不赞成）讨厌的，真够可以的",
+        "吸引，迷住"
+      ]
+    },
+    {
+      "word": "joyous",
+      "pos": "adj.",
+      "meanings": [
+        "高兴的，令人愉快的"
+      ]
+    },
+    {
+      "word": "harvesting",
+      "pos": "adj.",
+      "meanings": [
+        "收割（庄稼）",
+        "捕猎、捕捞（动物、鱼、贝类等）或采集、采伐（野生植物、林木等）",
+        "（为实验或移植等）采集或切除（人或动物的细胞、组织、器官等）"
+      ]
+    },
+    {
+      "word": "gathering",
+      "pos": "n.",
+      "meanings": [
+        "聚集，聚会",
+        "搜集，采集",
+        "聚集，召集"
+      ]
+    },
+    {
+      "word": "feat",
+      "pos": "n.",
+      "meanings": [
+        "功绩，壮举",
+        "武艺，技艺",
+        "合适的，灵巧的"
+      ]
+    },
+    {
+      "word": "featured",
+      "pos": "adj.",
+      "meanings": [
+        "有……特色（或特征）的",
+        "以……为特色",
+        "起重要作用，占重要地位"
+      ]
+    },
+    {
+      "word": "featureless",
+      "pos": "adj.",
+      "meanings": [
+        "无特色的，无显著特征的"
+      ]
+    },
+    {
+      "word": "decorated",
+      "pos": "adj.",
+      "meanings": [
+        "装饰的，修饰的",
+        "获授勋章的",
+        "（建筑）英国哥特式建筑装饰风格的"
+      ]
+    },
+    {
+      "word": "decoration",
+      "pos": "n.",
+      "meanings": [
+        "装饰，装饰品",
+        "勋章，奖章",
+        "装潢，装饰风格"
+      ]
+    },
+    {
+      "word": "decorative",
+      "pos": "adj.",
+      "meanings": [
+        "装饰性的，用作装饰的"
+      ]
+    },
+    {
+      "word": "significance",
+      "pos": "n.",
+      "meanings": [
+        "重要性，意义",
+        "意思，含义"
+      ]
+    },
+    {
+      "word": "significantly",
+      "pos": "adv.",
+      "meanings": [
+        "显著地，相当数量地",
+        "值得注意的是（用于表示某事非常重要）",
+        "意味深长地，别有含意地"
+      ]
+    },
+    {
+      "word": "signification",
+      "pos": "n.",
+      "meanings": [
+        "意义，含义，意思",
+        "（语言学、符号学）表示，意指，表意"
+      ]
+    },
+    {
+      "word": "signify",
+      "pos": "vi.",
+      "meanings": [
+        "意味着，象征",
+        "表达，显示（感情、意愿等）",
+        "要紧，有重要性"
+      ]
+    },
+    {
+      "word": "faded",
+      "pos": "adj.",
+      "meanings": [
+        "褪色的",
+        "（记忆等）消褪的",
+        "（记忆等）消退的"
+      ]
+    },
+    {
+      "word": "fading",
+      "pos": "n.",
+      "meanings": [
+        "褪色",
+        "衰退，逐渐消失",
+        "凋谢"
+      ]
+    },
+    {
+      "word": "typically",
+      "pos": "adv.",
+      "meanings": [
+        "典型地，有代表性地",
+        "一般，通常",
+        "一向如此地，不出所料地"
+      ]
+    },
+    {
+      "word": "typify",
+      "pos": "vt.",
+      "meanings": [
+        "代表，作为……的典型，具有……的特点",
+        "象征"
+      ]
+    },
+    {
+      "word": "commerce",
+      "pos": "n.",
+      "meanings": [
+        "贸易，商业",
+        "社交，交往",
+        "性交"
+      ]
+    },
+    {
+      "word": "commercialization",
+      "pos": "n.",
+      "meanings": [
+        "商业化，商品化"
+      ]
+    },
+    {
+      "word": "commercialize",
+      "pos": "vt.",
+      "meanings": [
+        "使商业化",
+        "使商品化"
+      ]
+    },
+    {
+      "word": "commercialized",
+      "pos": "adj.",
+      "meanings": [
+        "商业化的，商品化的",
+        "使商业化，使商品化",
+        "靠……赚钱（commercialize 的过去分词）"
+      ]
+    },
+    {
+      "word": "reflected",
+      "pos": "adj.",
+      "meanings": [
+        "反射（光、热或声音）",
+        "反映，照出（影像）",
+        "显示，表明，体现"
+      ]
+    },
+    {
+      "word": "reflecting",
+      "pos": "adj.",
+      "meanings": [
+        "反射（光、热或声音）",
+        "反映，照出（影像）",
+        "显示，表明"
+      ]
+    },
+    {
+      "word": "reflection",
+      "pos": "n.",
+      "meanings": [
+        "（光、热或声音的）反射",
+        "反射光，反射热，回声",
+        "（反射出来的）影像，倒影"
+      ]
+    },
+    {
+      "word": "reflective",
+      "pos": "adj.",
+      "meanings": [
+        "反射的，反光的",
+        "沉思的，深思的",
+        "体现……的，反映……的"
+      ]
+    },
+    {
+      "word": "reflectivity",
+      "pos": "n.",
+      "meanings": [
+        "（物理）反射率，反射比",
+        "（光学）反射性"
+      ]
+    },
+    {
+      "word": "believe",
+      "pos": "vi.",
+      "meanings": [
+        "相信",
+        "认为，猜想",
+        "信教"
+      ]
+    },
+    {
+      "word": "believing",
+      "pos": "adj.",
+      "meanings": [
+        "相信",
+        "相信（某人）的话",
+        "认为……有可能"
+      ]
+    },
+    {
+      "word": "faithful",
+      "pos": "adj.",
+      "meanings": [
+        "忠实的，忠诚的",
+        "如实的，忠于原事（物）的",
+        "忠贞的"
+      ]
+    },
+    {
+      "word": "faithfully",
+      "pos": "adv.",
+      "meanings": [
+        "忠实地，忠诚地",
+        "准确地，如实地",
+        "有规律地"
+      ]
+    },
+    {
+      "word": "occasional",
+      "pos": "adj.",
+      "meanings": [
+        "偶尔的，不经常的",
+        "（家具）特定场合才使用的",
+        "（文章、演讲或宗教仪式等）在特殊场合所作的，为特殊场合所准备的"
+      ]
+    },
+    {
+      "word": "atmospheric",
+      "pos": "adj.",
+      "meanings": [
+        "大气（层）的，有关大气的",
+        "有神秘（美）感的，富有情调的"
+      ]
+    },
+    {
+      "word": "envelop",
+      "pos": "n.",
+      "meanings": [
+        "覆盖，包住"
+      ]
+    },
+    {
+      "word": "enveloped",
+      "pos": "n.",
+      "meanings": [
+        "包围，包裹，笼罩（envelop 的过去式和过去分词）",
+        "被包围的，被裹住的，被笼罩的"
+      ]
+    },
+    {
+      "word": "enveloping",
+      "pos": "n.",
+      "meanings": [
+        "包裹住（envelop 的现在分词）",
+        "（军队）包围（敌军）",
+        "四周包围的"
+      ]
+    },
+    {
+      "word": "merriment",
+      "pos": "n.",
+      "meanings": [
+        "欢笑，欢乐"
+      ]
+    },
+    {
+      "word": "mirth",
+      "pos": "n.",
+      "meanings": [
+        "（文学）欢笑，欢乐，高兴"
+      ]
+    },
+    {
+      "word": "roasting",
+      "pos": "adj.",
+      "meanings": [
+        "烤，烘，烘焙",
+        "烘干",
+        "（使）受热发烫"
+      ]
+    },
+    {
+      "word": "please",
+      "pos": "n.",
+      "meanings": [
+        "好吗，请（用于客气地请求）",
+        "请千万，请务必（用于加强请求的语气）",
+        "行，谢谢（用于接受别人的好意）"
+      ]
+    },
+    {
+      "word": "pleasing",
+      "pos": "adj.",
+      "meanings": [
+        "令人高兴的，令人满意的",
+        "使满意，使愉快",
+        "选择，喜欢（please 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "pleasure",
+      "pos": "n.",
+      "meanings": [
+        "快乐，满足，欣慰",
+        "乐事，趣事",
+        "（尤指工作、职责之外的）娱乐，消遣"
+      ]
+    },
+    {
+      "word": "frankness",
+      "pos": "n.",
+      "meanings": [
+        "率直，坦白",
+        "直言不讳"
+      ]
+    },
+    {
+      "word": "in",
+      "pos": "prep.",
+      "meanings": [
+        "在……内，在……里（面），在（某地）",
+        "进……里",
+        "在……期间"
+      ]
+    },
+    {
+      "word": "innermost",
+      "pos": "adj.",
+      "meanings": [
+        "内心深处的，秘密的",
+        "最里面的，最深处的，最接近中心的"
+      ]
+    },
+    {
+      "word": "inward",
+      "pos": "adj.",
+      "meanings": [
+        "内心的，精神的",
+        "向内的，向中心的",
+        "向内 (=inwards)"
+      ]
+    },
+    {
+      "word": "autonomy",
+      "pos": "n.",
+      "meanings": [
+        "自治，自治权",
+        "独立自主，自主权"
+      ]
+    },
+    {
+      "word": "regional",
+      "pos": "adj.",
+      "meanings": [
+        "地区的，区域的",
+        "（与）首都以外各地（有关）的",
+        "（邮票、报纸等）地方版"
+      ]
+    },
+    {
+      "word": "representation",
+      "pos": "n.",
+      "meanings": [
+        "代理人，代表",
+        "描绘，表现",
+        "表示，象征"
+      ]
+    },
+    {
+      "word": "representational",
+      "pos": "adj.",
+      "meanings": [
+        "具象的，写实的，具象派的",
+        "代表的，表征的，表示的"
+      ]
+    },
+    {
+      "word": "fan",
+      "pos": "n.",
+      "meanings": [
+        "风扇，扇子",
+        "粉丝，狂热爱好者",
+        "扇形"
+      ]
+    },
+    {
+      "word": "fancied",
+      "pos": "adj.",
+      "meanings": [
+        "空想的，想象的，虚构的",
+        "受喜爱的，被特别爱好的",
+        "（竞赛中）被看好的"
+      ]
+    },
+    {
+      "word": "fanciful",
+      "pos": "adj.",
+      "meanings": [
+        "想象的，空想的，虚构的",
+        "爱空想的，富于幻想的",
+        "奇特的，稀奇的，花哨的"
+      ]
+    },
+    {
+      "word": "absolute",
+      "pos": "adj.",
+      "meanings": [
+        "完全的，纯粹的",
+        "绝对的，无疑的",
+        "十足的"
+      ]
+    },
+    {
+      "word": "absolutism",
+      "pos": "n.",
+      "meanings": [
+        "专制主义",
+        "绝对主义，绝对论"
+      ]
+    },
+    {
+      "word": "momentary",
+      "pos": "adj.",
+      "meanings": [
+        "片刻的，短暂的",
+        "随时会发生的"
+      ]
+    },
+    {
+      "word": "momentous",
+      "pos": "adj.",
+      "meanings": [
+        "重大的，重要的"
+      ]
+    },
+    {
+      "word": "tentatively",
+      "pos": "adv.",
+      "meanings": [
+        "暂时地",
+        "试验性地，试探性地，犹豫地"
+      ]
+    },
+    {
+      "word": "tenting",
+      "pos": "n.",
+      "meanings": [
+        "搭帐篷露营，扎营",
+        "（印制电路板）盖孔法，封孔",
+        "（医学）帐篷样隆起，幕状变形（如二尖瓣幕状区）"
+      ]
+    },
+    {
+      "word": "potted",
+      "pos": "adj.",
+      "meanings": [
+        "盆栽的",
+        "罐装的",
+        "（电子元件等）封装的，密封的"
+      ]
+    },
+    {
+      "word": "briefing",
+      "pos": "n.",
+      "meanings": [
+        "情况介绍会",
+        "简报",
+        "详细指示，详情介绍"
+      ]
+    },
+    {
+      "word": "briefly",
+      "pos": "adv.",
+      "meanings": [
+        "简短地，简要地",
+        "短暂地，暂时地"
+      ]
+    },
+    {
+      "word": "branched",
+      "pos": "adj.",
+      "meanings": [
+        "分枝的，有枝的",
+        "分叉的，枝状的",
+        "分叉"
+      ]
+    },
+    {
+      "word": "branching",
+      "pos": "n.",
+      "meanings": [
+        "分支，分枝，分叉",
+        "分歧",
+        "（计算机）分支结构及版本分支"
+      ]
+    },
+    {
+      "word": "wed",
+      "pos": "vi.",
+      "meanings": [
+        "结婚，娶，嫁",
+        "（使）结合",
+        "坚持，专心于（活动、信仰或制度）"
+      ]
+    },
+    {
+      "word": "wedded",
+      "pos": "adj.",
+      "meanings": [
+        "已婚的，已结婚的",
+        "对（某事物）极为热爱或执着而不肯放弃的（be wedded to sth）",
+        "结合的，融合的"
+      ]
+    },
+    {
+      "word": "clapping",
+      "pos": "n.",
+      "meanings": [
+        "拍手，鼓掌",
+        "掌声，拍手声",
+        "拍打法（按摩的一种手法）"
+      ]
+    },
+    {
+      "word": "respectability",
+      "pos": "n.",
+      "meanings": [
+        "体面",
+        "可敬",
+        "有社会地位"
+      ]
+    },
+    {
+      "word": "respectable",
+      "pos": "adj.",
+      "meanings": [
+        "值得尊敬的，体面的",
+        "相当好的，不错的",
+        "有一定价值的，相当重要的"
+      ]
+    },
+    {
+      "word": "respecter",
+      "pos": "n.",
+      "meanings": [
+        "尊敬的人",
+        "势利的人"
+      ]
+    },
+    {
+      "word": "respectful",
+      "pos": "adj.",
+      "meanings": [
+        "表示敬意的，尊敬的"
+      ]
+    },
+    {
+      "word": "horrendous",
+      "pos": "adj.",
+      "meanings": [
+        "极其可怕的，骇人的",
+        "（程度、规模）极其严重的，大得惊人的"
+      ]
+    },
+    {
+      "word": "horrific",
+      "pos": "adj.",
+      "meanings": [
+        "可怕的，令人毛骨悚然的",
+        "极其糟糕的，大得骇人的"
+      ]
+    }
+  ]
+}

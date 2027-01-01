@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "precision",
+      "pos": "n.",
+      "meanings": [
+        "精确（性），准确（性）",
+        "严谨，细致",
+        "（测量、计算或说明的）精确化（尤以数字表现）"
+      ]
+    },
+    {
+      "word": "realistically",
+      "pos": "adv.",
+      "meanings": [
+        "现实地，实际地，实事求是地",
+        "（艺术、文学、影视等）逼真地，写实地",
+        "实际上，说实话（用于句首强调）"
+      ]
+    },
+    {
+      "word": "primer",
+      "pos": "n.",
+      "meanings": [
+        "底漆，底层涂料",
+        "妆前乳",
+        "初级读本，入门指南"
+      ]
+    },
+    {
+      "word": "primeval",
+      "pos": "adj.",
+      "meanings": [
+        "原始的，远古的",
+        "初期的（亦作 primaeval）"
+      ]
+    },
+    {
+      "word": "primitivism",
+      "pos": "n.",
+      "meanings": [
+        "原始主义",
+        "尚古主义",
+        "原始的风格"
+      ]
+    },
+    {
+      "word": "primordial",
+      "pos": "adj.",
+      "meanings": [
+        "原始的，远古的，原生的",
+        "根本的，原初的"
+      ]
+    },
+    {
+      "word": "dimensional",
+      "pos": "adj.",
+      "meanings": [
+        "维度的"
+      ]
+    },
+    {
+      "word": "humanist",
+      "pos": "n.",
+      "meanings": [
+        "人文主义者，人文学者"
+      ]
+    },
+    {
+      "word": "human",
+      "pos": "adj.",
+      "meanings": [
+        "人的，人类的",
+        "（尤指缺点或弱点）显示人的本性的",
+        "有人情味的"
+      ]
+    },
+    {
+      "word": "humane",
+      "pos": "adj.",
+      "meanings": [
+        "人道的，仁慈的",
+        "（学科分支）人文的，高尚的"
+      ]
+    },
+    {
+      "word": "humanism",
+      "pos": "n.",
+      "meanings": [
+        "人本主义，人文主义",
+        "人文学科研究"
+      ]
+    },
+    {
+      "word": "humanitarian",
+      "pos": "adj.",
+      "meanings": [
+        "人道主义的，博爱的",
+        "基督凡人论的",
+        "人道主义者，博爱者"
+      ]
+    },
+    {
+      "word": "humanitarianism",
+      "pos": "n.",
+      "meanings": [
+        "人道主义",
+        "博爱主义"
+      ]
+    },
+    {
+      "word": "influence",
+      "pos": "n.",
+      "meanings": [
+        "影响，作用",
+        "势力，影响力",
+        "有影响的人（或事物）"
+      ]
+    },
+    {
+      "word": "reputable",
+      "pos": "adj.",
+      "meanings": [
+        "声誉好的，值得信赖的"
+      ]
+    },
+    {
+      "word": "repute",
+      "pos": "n.",
+      "meanings": [
+        "名誉，名声",
+        "声望，美誉",
+        "被普遍认为，普遍传说（be reputed）"
+      ]
+    },
+    {
+      "word": "reputed",
+      "pos": "adj.",
+      "meanings": [
+        "据说的，普遍认为的，号称的",
+        "名誉好的，有名望的（常与 well 等连用）",
+        "repute 的过去式和过去分词（多用于被动结构，被认为，被普遍认为）"
+      ]
+    },
+    {
+      "word": "nobility",
+      "pos": "n.",
+      "meanings": [
+        "贵族",
+        "崇高，高尚"
+      ]
+    },
+    {
+      "word": "nobly",
+      "pos": "adv.",
+      "meanings": [
+        "崇高地，高贵地",
+        "慷慨无私地，豪爽地",
+        "出身高贵（常用于 nobly born）"
+      ]
+    },
+    {
+      "word": "ranking",
+      "pos": "adj.",
+      "meanings": [
+        "上级的",
+        "头等的",
+        "超群的"
+      ]
+    },
+    {
+      "word": "purchaser",
+      "pos": "n.",
+      "meanings": [
+        "买方，购买者"
+      ]
+    },
+    {
+      "word": "myth",
+      "pos": "n.",
+      "meanings": [
+        "错误的观点，荒诞的说法",
+        "神话，神话故事",
+        "虚构的人（或事），想象中的人（或事）"
+      ]
+    },
+    {
+      "word": "mythic",
+      "pos": "adj.",
+      "meanings": [
+        "神话的，神话中的",
+        "虚构的，想象的",
+        "神话般的，传奇式的，赫赫有名的"
+      ]
+    },
+    {
+      "word": "mythical",
+      "pos": "adj.",
+      "meanings": [
+        "神话的，神话中的",
+        "想象的，虚构的"
+      ]
+    },
+    {
+      "word": "mythological",
+      "pos": "adj.",
+      "meanings": [
+        "神话的",
+        "神话学的",
+        "虚构的"
+      ]
+    },
+    {
+      "word": "clientele",
+      "pos": "n.",
+      "meanings": [
+        "顾客群，客户群",
+        "（总称）委托人"
+      ]
+    },
+    {
+      "word": "photographic",
+      "pos": "adj.",
+      "meanings": [
+        "摄影的，照片的",
+        "（记忆）精确的，能详细记录的"
+      ]
+    },
+    {
+      "word": "emergence",
+      "pos": "n.",
+      "meanings": [
+        "出现，显现",
+        "崭露头角",
+        "摆脱困境"
+      ]
+    },
+    {
+      "word": "emergent",
+      "pos": "adj.",
+      "meanings": [
+        "新兴的，处于发展初期的",
+        "（特征）突现的，突创的",
+        "（植物，尤指森林中的大树）突出的，露头的"
+      ]
+    },
+    {
+      "word": "emerging",
+      "pos": "adj.",
+      "meanings": [
+        "新兴的，发展初期的",
+        "浮现，出现",
+        "显露，知悉"
+      ]
+    },
+    {
+      "word": "conveyance",
+      "pos": "n.",
+      "meanings": [
+        "运送，输送",
+        "运输工具，交通工具",
+        "表达，传达"
+      ]
+    },
+    {
+      "word": "subject",
+      "pos": "n.",
+      "meanings": [
+        "主题，话题",
+        "学科，科目，课程",
+        "主语"
+      ]
+    },
+    {
+      "word": "subjectivity",
+      "pos": "n.",
+      "meanings": [
+        "主观性，主观",
+        "（哲学、文学理论）主体性"
+      ]
+    },
+    {
+      "word": "out",
+      "pos": "adv.",
+      "meanings": [
+        "出现",
+        "向外",
+        "在室外"
+      ]
+    },
+    {
+      "word": "outermost",
+      "pos": "adj.",
+      "meanings": [
+        "（通常作定语）最外面的，离中心最远的"
+      ]
+    },
+    {
+      "word": "outing",
+      "pos": "n.",
+      "meanings": [
+        "短途旅游，远足",
+        "出门，外出",
+        "（尤指在体育项目或电影中的）出场"
+      ]
+    },
+    {
+      "word": "outward",
+      "pos": "adj.",
+      "meanings": [
+        "外表的，表面的",
+        "（特定方面）可见的，外部的",
+        "朝外的，向外的"
+      ]
+    },
+    {
+      "word": "subsequently",
+      "pos": "adv.",
+      "meanings": [
+        "后来，随后"
+      ]
+    },
+    {
+      "word": "fondle",
+      "pos": "vi.",
+      "meanings": [
+        "轻抚，抚弄（某物）",
+        "爱抚，抚摸（某人）",
+        "爱抚，抚弄"
+      ]
+    },
+    {
+      "word": "fondling",
+      "pos": "n.",
+      "meanings": [
+        "爱抚，抚弄（fondle 的现在分词或动名词）",
+        "爱抚的动作，抚摸",
+        "被溺爱的人"
+      ]
+    },
+    {
+      "word": "fondness",
+      "pos": "n.",
+      "meanings": [
+        "爱好",
+        "喜爱"
+      ]
+    },
+    {
+      "word": "sculptural",
+      "pos": "adj.",
+      "meanings": [
+        "雕刻的，雕塑的",
+        "雕刻般的，雕塑般的"
+      ]
+    },
+    {
+      "word": "sculptured",
+      "pos": "adj.",
+      "meanings": [
+        "用刻纹装饰的",
+        "具刻纹的",
+        "雕刻"
+      ]
+    },
+    {
+      "word": "sculpt",
+      "pos": "vt.",
+      "meanings": [
+        "雕刻，造型",
+        "塑造（使成特定外形）",
+        "从事雕刻，造型"
+      ]
+    },
+    {
+      "word": "archer",
+      "pos": "n.",
+      "meanings": [
+        "弓箭手，射箭运动员",
+        "阿彻，阿切尔（姓氏）",
+        "the Archer 射手座，人马座（Sagittarius）"
+      ]
+    },
+    {
+      "word": "arching",
+      "pos": "adj.",
+      "meanings": [
+        "形成拱的，拱形的",
+        "使成弓形弯曲，弓起（arch 的现在分词形式）",
+        "弓状结构（拱形结构）"
+      ]
+    },
+    {
+      "word": "invest",
+      "pos": "vi.",
+      "meanings": [
+        "投资",
+        "投入（时间或精力）",
+        "赋予，授予"
+      ]
+    },
+    {
+      "word": "investor",
+      "pos": "n.",
+      "meanings": [
+        "投资者，投资机构"
+      ]
+    },
+    {
+      "word": "permafrost",
+      "pos": "n.",
+      "meanings": [
+        "（地质、地理）多年冻土，永久冻土，永冻土"
+      ]
+    },
+    {
+      "word": "permanence",
+      "pos": "n.",
+      "meanings": [
+        "永久（性），持久（性）"
+      ]
+    },
+    {
+      "word": "memorable",
+      "pos": "adj.",
+      "meanings": [
+        "难忘的，值得纪念的"
+      ]
+    },
+    {
+      "word": "criticise",
+      "pos": "vt.",
+      "meanings": [
+        "批评",
+        "评论",
+        "评判（criticize 的英式拼写）"
+      ]
+    },
+    {
+      "word": "criticize",
+      "pos": "vi.",
+      "meanings": [
+        "批评，指责",
+        "评论"
+      ]
+    },
+    {
+      "word": "animate",
+      "pos": "adj.",
+      "meanings": [
+        "有生命的，有活力的",
+        "使生动，使兴奋",
+        "把……制作成动画"
+      ]
+    },
+    {
+      "word": "animated",
+      "pos": "adj.",
+      "meanings": [
+        "活跃的，生气勃勃的",
+        "动画（片）的，栩栩如生的",
+        "使生动，使兴奋"
+      ]
+    },
+    {
+      "word": "animating",
+      "pos": "adj.",
+      "meanings": [
+        "有生气的",
+        "启发的，令人鼓舞的",
+        "赋予生命"
+      ]
+    },
+    {
+      "word": "framed",
+      "pos": "adj.",
+      "meanings": [
+        "遭到陷害的，被诬陷的",
+        "（图画、照片等）放在框中的，镶框的",
+        "（建筑物等）以某种材料构成框架的"
+      ]
+    },
+    {
+      "word": "framer",
+      "pos": "n.",
+      "meanings": [
+        "制框者，画框制作人",
+        "制定者，起草者，筹划者",
+        "（通信、网络）成帧器"
+      ]
+    },
+    {
+      "word": "framing",
+      "pos": "n.",
+      "meanings": [
+        "框架，构架",
+        "装框，加框",
+        "（摄影、影视）取景，构图"
+      ]
+    },
+    {
+      "word": "symphonic",
+      "pos": "adj.",
+      "meanings": [
+        "交响乐的",
+        "交响性的",
+        "声音和谐的，和声的"
+      ]
+    },
+    {
+      "word": "symphonious",
+      "pos": "adj.",
+      "meanings": [
+        "和谐的",
+        "调和的"
+      ]
+    },
+    {
+      "word": "exhibit",
+      "pos": "n.",
+      "meanings": [
+        "表现出",
+        "卖弄，炫耀",
+        "提出（证据等）"
+      ]
+    },
+    {
+      "word": "exhibitionist",
+      "pos": "n.",
+      "meanings": [
+        "裸露症患者",
+        "倾向自我宣传的人",
+        "喜欢出风头的人"
+      ]
+    },
+    {
+      "word": "bronzed",
+      "pos": "adj.",
+      "meanings": [
+        "（皮肤晒得）古铜色的",
+        "镀青铜的",
+        "镀青铜于"
+      ]
+    },
+    {
+      "word": "artist",
+      "pos": "n.",
+      "meanings": [
+        "艺术家，美术家",
+        "表演艺术家",
+        "大师，行家"
+      ]
+    },
+    {
+      "word": "artistically",
+      "pos": "adv.",
+      "meanings": [
+        "艺术方面地"
+      ]
+    },
+    {
+      "word": "artistry",
+      "pos": "n.",
+      "meanings": [
+        "艺术技巧，艺术才能",
+        "艺术性，艺术效果",
+        "工艺"
+      ]
+    },
+    {
+      "word": "civic",
+      "pos": "adj.",
+      "meanings": [
+        "城镇的，市政的",
+        "公民的，市民的"
+      ]
+    },
+    {
+      "word": "civics",
+      "pos": "n.",
+      "meanings": [
+        "公民学，公民教育（研究公民的权利与义务及政府运作的学科）"
+      ]
+    },
+    {
+      "word": "civilise",
+      "pos": "vt.",
+      "meanings": [
+        "教化，使文明化，使开化",
+        "使有教养，使文雅，培养品味和判断力（civilize 的英式拼写）",
+        "变成文明社会"
+      ]
+    },
+    {
+      "word": "civility",
+      "pos": "n.",
+      "meanings": [
+        "（多作不可数名词）礼貌，礼仪，端庄",
+        "（常用复数 civilities）礼貌的言行，客套话"
+      ]
+    },
+    {
+      "word": "civilization",
+      "pos": "n.",
+      "meanings": [
+        "文明",
+        "文明社会，文明国家",
+        "人类社会"
+      ]
+    },
+    {
+      "word": "civilize",
+      "pos": "vi.",
+      "meanings": [
+        "教化，熏陶",
+        "改善，改进",
+        "使文明，使开化"
+      ]
+    },
+    {
+      "word": "civilized",
+      "pos": "adj.",
+      "meanings": [
+        "文明的，开化的",
+        "有法制伦理的，有道德的",
+        "有礼貌的，举止得体的"
+      ]
+    },
+    {
+      "word": "recognized",
+      "pos": "adj.",
+      "meanings": [
+        "公认的，认可的",
+        "认识，辨别出",
+        "承认，意识到"
+      ]
+    },
+    {
+      "word": "expansionist",
+      "pos": "adj.",
+      "meanings": [
+        "扩张主义的，主张扩张的（多指国家、政府或组织推行领土或势力扩张的政策、行为或倾向）",
+        "领土扩张论者，扩张主义者"
+      ]
+    },
+    {
+      "word": "guaranteed",
+      "pos": "adj.",
+      "meanings": [
+        "肯定的，保障的",
+        "（贷款）有担保的",
+        "保证，担保"
+      ]
+    },
+    {
+      "word": "contemporaneous",
+      "pos": "adj.",
+      "meanings": [
+        "同时期的",
+        "同时代的，同时发生的"
+      ]
+    },
+    {
+      "word": "worth",
+      "pos": "adj.",
+      "meanings": [
+        "价值……的，值……钱的",
+        "值得的，具有……价值的",
+        "拥有……财产的"
+      ]
+    },
+    {
+      "word": "worthless",
+      "pos": "adj.",
+      "meanings": [
+        "无价值的，没用处的",
+        "不中用的，品质差的"
+      ]
+    }
+  ]
+}

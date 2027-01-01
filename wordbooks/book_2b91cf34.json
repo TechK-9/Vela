@@ -1,0 +1,552 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "basis",
+      "pos": "n.",
+      "meanings": [
+        "基础、基点",
+        "根据"
+      ]
+    },
+    {
+      "word": "on the basis of",
+      "pos": "phr.",
+      "meanings": [
+        "在某事的基础上、根据某事"
+      ]
+    },
+    {
+      "word": "loan",
+      "pos": "n.",
+      "meanings": [
+        "贷款、借款"
+      ]
+    },
+    {
+      "word": "take out a loan",
+      "pos": "phr.",
+      "meanings": [
+        "取得贷款"
+      ]
+    },
+    {
+      "word": "plastic",
+      "pos": "n./adj.",
+      "meanings": [
+        "塑料",
+        "塑料制的、塑料的"
+      ]
+    },
+    {
+      "word": "apologise",
+      "pos": "vi.",
+      "meanings": [
+        "道歉、谢罪"
+      ]
+    },
+    {
+      "word": "ignore",
+      "pos": "vt.",
+      "meanings": [
+        "忽视、对……不予理会"
+      ]
+    },
+    {
+      "word": "in return",
+      "pos": "phr.",
+      "meanings": [
+        "作为回报、作为回应"
+      ]
+    },
+    {
+      "word": "judge",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "评价、评判、判断",
+        "法官、审判员、裁判员"
+      ]
+    },
+    {
+      "word": "scene",
+      "pos": "n.",
+      "meanings": [
+        "（戏剧或歌剧的）场",
+        "现场、场面"
+      ]
+    },
+    {
+      "word": "narrator",
+      "pos": "n.",
+      "meanings": [
+        "（书、戏剧或电影中的）叙述者、讲述者",
+        "（电视节目中的）幕后解说员"
+      ]
+    },
+    {
+      "word": "narration",
+      "pos": "n.",
+      "meanings": [
+        "叙述、讲述、解说"
+      ]
+    },
+    {
+      "word": "bet",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "打赌、赌注",
+        "下赌注、用……打赌",
+        "敢说"
+      ]
+    },
+    {
+      "word": "make a bet",
+      "pos": "phr.",
+      "meanings": [
+        "打个赌"
+      ]
+    },
+    {
+      "word": "servant",
+      "pos": "n.",
+      "meanings": [
+        "仆人、用人"
+      ]
+    },
+    {
+      "word": "as a matter of fact",
+      "pos": "phr.",
+      "meanings": [
+        "事实上、其实、说真的"
+      ]
+    },
+    {
+      "word": "by accident",
+      "pos": "phr.",
+      "meanings": [
+        "偶然地、意外地"
+      ]
+    },
+    {
+      "word": "sail",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（船）航行、（人）乘船航行"
+      ]
+    },
+    {
+      "word": "spot",
+      "pos": "vt./n.",
+      "meanings": [
+        "看见、注意到、发现",
+        "地点、处所",
+        "斑点、污迹"
+      ]
+    },
+    {
+      "word": "consulate",
+      "pos": "n.",
+      "meanings": [
+        "领事馆"
+      ]
+    },
+    {
+      "word": "dare",
+      "pos": "vi./aux.",
+      "meanings": [
+        "胆敢、敢于"
+      ]
+    },
+    {
+      "word": "sort",
+      "pos": "n.",
+      "meanings": [
+        "种类、类别"
+      ]
+    },
+    {
+      "word": "mining",
+      "pos": "n.",
+      "meanings": [
+        "采矿、采矿业"
+      ]
+    },
+    {
+      "word": "patience",
+      "pos": "n.",
+      "meanings": [
+        "耐心、忍耐力、毅力"
+      ]
+    },
+    {
+      "word": "to be honest",
+      "pos": "phr.",
+      "meanings": [
+        "说实话、坦率地说"
+      ]
+    },
+    {
+      "word": "ought to",
+      "pos": "phr.",
+      "meanings": [
+        "应该、应当"
+      ]
+    },
+    {
+      "word": "be about to do sth",
+      "pos": "phr.",
+      "meanings": [
+        "即将或正要（做某事）"
+      ]
+    },
+    {
+      "word": "indicate",
+      "pos": "vt./vi.",
+      "meanings": [
+        "表明、显示",
+        "象征、暗示"
+      ]
+    },
+    {
+      "word": "beneath",
+      "pos": "adv./prep.",
+      "meanings": [
+        "在（或往）……下面",
+        "在……的表面之下"
+      ]
+    },
+    {
+      "word": "postpone",
+      "pos": "vt.",
+      "meanings": [
+        "延迟、延期、延缓"
+      ]
+    },
+    {
+      "word": "odd",
+      "pos": "adj.",
+      "meanings": [
+        "奇怪的、怪异的、反常的"
+      ]
+    },
+    {
+      "word": "obligation",
+      "pos": "n.",
+      "meanings": [
+        "义务、职责、责任"
+      ]
+    },
+    {
+      "word": "intention",
+      "pos": "n.",
+      "meanings": [
+        "打算、计划",
+        "意图、目的"
+      ]
+    },
+    {
+      "word": "nowhere",
+      "pos": "adv.",
+      "meanings": [
+        "无处、哪里都不"
+      ]
+    },
+    {
+      "word": "in case",
+      "pos": "phr.",
+      "meanings": [
+        "以防、以防万一"
+      ]
+    },
+    {
+      "word": "extent",
+      "pos": "n.",
+      "meanings": [
+        "程度、限度",
+        "大小、范围"
+      ]
+    },
+    {
+      "word": "to... extent",
+      "pos": "phr.",
+      "meanings": [
+        "到……程度、在……程度上"
+      ]
+    },
+    {
+      "word": "opera",
+      "pos": "n.",
+      "meanings": [
+        "歌剧"
+      ]
+    },
+    {
+      "word": "musical",
+      "pos": "n./adj.",
+      "meanings": [
+        "音乐剧",
+        "音乐的"
+      ]
+    },
+    {
+      "word": "dinosaur",
+      "pos": "n.",
+      "meanings": [
+        "恐龙"
+      ]
+    },
+    {
+      "word": "hug",
+      "pos": "vt./vi.",
+      "meanings": [
+        "拥抱、抱紧"
+      ]
+    },
+    {
+      "word": "pursue",
+      "pos": "vt.",
+      "meanings": [
+        "追求、致力于"
+      ]
+    },
+    {
+      "word": "duty",
+      "pos": "n.",
+      "meanings": [
+        "责任、义务、职责",
+        "值班"
+      ]
+    },
+    {
+      "word": "on duty",
+      "pos": "phr.",
+      "meanings": [
+        "值班、值勤"
+      ]
+    },
+    {
+      "word": "hesitate",
+      "pos": "vi.",
+      "meanings": [
+        "犹豫、迟疑",
+        "顾虑"
+      ]
+    },
+    {
+      "word": "sequence",
+      "pos": "vt.",
+      "meanings": [
+        "按顺序排列",
+        "顺序",
+        "一系列"
+      ]
+    },
+    {
+      "word": "eventually",
+      "pos": "adv.",
+      "meanings": [
+        "最后、终于"
+      ]
+    },
+    {
+      "word": "tailor",
+      "pos": "n./vt.",
+      "meanings": [
+        "（男装）裁缝",
+        "专门制作、定做"
+      ]
+    },
+    {
+      "word": "clerk",
+      "pos": "n.",
+      "meanings": [
+        "职员、文书、店员"
+      ]
+    },
+    {
+      "word": "manner",
+      "pos": "n.",
+      "meanings": [
+        "举止、行为方式",
+        "方法",
+        "礼貌、礼仪"
+      ]
+    },
+    {
+      "word": "in a manner",
+      "pos": "phr.",
+      "meanings": [
+        "以一种……的方式",
+        "带着一副……的样子"
+      ]
+    },
+    {
+      "word": "downstairs",
+      "pos": "adv.",
+      "meanings": [
+        "顺楼梯而下",
+        "在楼下、往楼下"
+      ]
+    },
+    {
+      "word": "stair",
+      "pos": "n.",
+      "meanings": [
+        "楼梯、梯级"
+      ]
+    },
+    {
+      "word": "aside",
+      "pos": "adv.",
+      "meanings": [
+        "到旁边、在旁边",
+        "留、存"
+      ]
+    },
+    {
+      "word": "frown",
+      "pos": "n.",
+      "meanings": [
+        "皱眉"
+      ]
+    },
+    {
+      "word": "in that case",
+      "pos": "phr.",
+      "meanings": [
+        "既然那样、假使那样的话"
+      ]
+    },
+    {
+      "word": "option",
+      "pos": "n.",
+      "meanings": [
+        "可选择的事物",
+        "选择、选择权"
+      ]
+    },
+    {
+      "word": "broad",
+      "pos": "adj.",
+      "meanings": [
+        "宽阔的、广大的",
+        "广泛的"
+      ]
+    },
+    {
+      "word": "indeed",
+      "pos": "adv.",
+      "meanings": [
+        "其实、实际上",
+        "当然、确实"
+      ]
+    },
+    {
+      "word": "normal",
+      "pos": "adj./n.",
+      "meanings": [
+        "典型的、正常的、一般的",
+        "精神正常的",
+        "常态、通常标准、一般水平"
+      ]
+    },
+    {
+      "word": "willing",
+      "pos": "adj.",
+      "meanings": [
+        "愿意、乐意"
+      ]
+    },
+    {
+      "word": "be willing to do sth",
+      "pos": "phr.",
+      "meanings": [
+        "愿意或乐意做某事"
+      ]
+    },
+    {
+      "word": "element",
+      "pos": "n.",
+      "meanings": [
+        "要素、基本部分"
+      ]
+    },
+    {
+      "word": "plot",
+      "pos": "n.",
+      "meanings": [
+        "故事情节",
+        "布局",
+        "阴谋"
+      ]
+    },
+    {
+      "word": "ambassador",
+      "pos": "n.",
+      "meanings": [
+        "大使、使节",
+        "代表"
+      ]
+    },
+    {
+      "word": "upper- class",
+      "pos": "adj.",
+      "meanings": [
+        "上流社会的、上等阶层的"
+      ]
+    },
+    {
+      "word": "upper",
+      "pos": "adj.",
+      "meanings": [
+        "上面的、上层的、靠上部的"
+      ]
+    },
+    {
+      "word": "the upper class",
+      "pos": "phr.",
+      "meanings": [
+        "上流社会、上等阶层"
+      ]
+    },
+    {
+      "word": "maintain",
+      "pos": "vt.",
+      "meanings": [
+        "维持、保持",
+        "维修、保养"
+      ]
+    },
+    {
+      "word": "permission",
+      "pos": "n.",
+      "meanings": [
+        "准许、许可、批准",
+        "许可证"
+      ]
+    },
+    {
+      "word": "permit",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "允许、准许",
+        "使有可能",
+        "许可证、特许证（尤指限期的）"
+      ]
+    },
+    {
+      "word": "saying",
+      "pos": "n.",
+      "meanings": [
+        "谚语、格言、警句"
+      ]
+    },
+    {
+      "word": "external",
+      "pos": "adj.",
+      "meanings": [
+        "外部的、外面的、外来的"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "technique",
+      "pos": "n.",
+      "meanings": [
+        "技能、技术、技艺"
+      ]
+    },
+    {
+      "word": "leaflet",
+      "pos": "n.",
+      "meanings": [
+        "散页印刷品、传单、小册子"
+      ]
+    },
+    {
+      "word": "organ",
+      "pos": "n.",
+      "meanings": [
+        "（人或动植物的）器官"
+      ]
+    },
+    {
+      "word": "toxin",
+      "pos": "n.",
+      "meanings": [
+        "毒素（尤指细菌产生的致病物质）"
+      ]
+    },
+    {
+      "word": "ray",
+      "pos": "n.",
+      "meanings": [
+        "光线、光束",
+        "（热、电等）射线"
+      ]
+    },
+    {
+      "word": "sense of touch",
+      "pos": "phr.",
+      "meanings": [
+        "触觉"
+      ]
+    },
+    {
+      "word": "radiation",
+      "pos": "n.",
+      "meanings": [
+        "辐射、放射线"
+      ]
+    },
+    {
+      "word": "acid",
+      "pos": "n./adj.",
+      "meanings": [
+        "酸",
+        "酸性的"
+      ]
+    },
+    {
+      "word": "millimeter",
+      "pos": "n.",
+      "meanings": [
+        "毫米、千分之一米"
+      ]
+    },
+    {
+      "word": "minor",
+      "pos": "adj.",
+      "meanings": [
+        "较小的、轻微的",
+        "次要的"
+      ]
+    },
+    {
+      "word": "layer",
+      "pos": "n.",
+      "meanings": [
+        "层、表层",
+        "层次"
+      ]
+    },
+    {
+      "word": "electric",
+      "pos": "adj.",
+      "meanings": [
+        "电的、用电的、电动的"
+      ]
+    },
+    {
+      "word": "electric shock",
+      "pos": "phr.",
+      "meanings": [
+        "触电、电击"
+      ]
+    },
+    {
+      "word": "victim",
+      "pos": "n.",
+      "meanings": [
+        "受害者",
+        "患者"
+      ]
+    },
+    {
+      "word": "swollen",
+      "pos": "adj.",
+      "meanings": [
+        "（身体部位）肿起的、肿胀的"
+      ]
+    },
+    {
+      "word": "swell",
+      "pos": "vi.",
+      "meanings": [
+        "膨胀、肿胀"
+      ]
+    },
+    {
+      "word": "blister",
+      "pos": "n.",
+      "meanings": [
+        "（皮肤上因摩擦、烫伤等引起的）水疱",
+        "（金属等表面的）气泡、水泡"
+      ]
+    },
+    {
+      "word": "underneath",
+      "pos": "adv./prep.",
+      "meanings": [
+        "在……底下",
+        "隐藏在下面"
+      ]
+    },
+    {
+      "word": "nerve",
+      "pos": "n.",
+      "meanings": [
+        "神经"
+      ]
+    },
+    {
+      "word": "fabric",
+      "pos": "n.",
+      "meanings": [
+        "织物、布料",
+        "（社会、机构等的）结构"
+      ]
+    },
+    {
+      "word": "loose",
+      "pos": "adj.",
+      "meanings": [
+        "松的、未系紧的",
+        "宽松的"
+      ]
+    },
+    {
+      "word": "urgent",
+      "pos": "adj.",
+      "meanings": [
+        "紧急的、急迫的、迫切的"
+      ]
+    },
+    {
+      "word": "ease",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "（使）宽慰",
+        "减轻、缓解",
+        "容易、舒适、自在"
+      ]
+    },
+    {
+      "word": "paramedic",
+      "pos": "n.",
+      "meanings": [
+        "急救医生、护理人员"
+      ]
+    },
+    {
+      "word": "swallow",
+      "pos": "vt./vi.",
+      "meanings": [
+        "吞下、咽下"
+      ]
+    },
+    {
+      "word": "wrap",
+      "pos": "vt./vi.",
+      "meanings": [
+        "包、裹",
+        "（用手臂等）围住"
+      ]
+    },
+    {
+      "word": "bathtub",
+      "pos": "n.",
+      "meanings": [
+        "浴缸、浴盆"
+      ]
+    },
+    {
+      "word": "bath",
+      "pos": "n./vt.",
+      "meanings": [
+        "洗澡",
+        "浴缸、浴盆",
+        "给……洗澡"
+      ]
+    },
+    {
+      "word": "slip",
+      "pos": "n./vi.",
+      "meanings": [
+        "滑到、滑落",
+        "溜走",
+        "小错误",
+        "纸条"
+      ]
+    },
+    {
+      "word": "mosquito",
+      "pos": "n.",
+      "meanings": [
+        "蚊子"
+      ]
+    },
+    {
+      "word": "elderly",
+      "pos": "adj.",
+      "meanings": [
+        "年纪较大的、上了年纪的（婉辞）"
+      ]
+    },
+    {
+      "word": "carpet",
+      "pos": "n.",
+      "meanings": [
+        "地毯"
+      ]
+    },
+    {
+      "word": "operator",
+      "pos": "n.",
+      "meanings": [
+        "电话接线员",
+        "操作员"
+      ]
+    },
+    {
+      "word": "ambulance",
+      "pos": "n.",
+      "meanings": [
+        "救护车"
+      ]
+    },
+    {
+      "word": "delay",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "推迟、延期（做某事）",
+        "耽误、耽搁、延误",
+        "耽搁（的时间）"
+      ]
+    },
+    {
+      "word": "needle",
+      "pos": "n.",
+      "meanings": [
+        "针、缝衣针",
+        "注射针",
+        "指针"
+      ]
+    },
+    {
+      "word": "IV needle",
+      "pos": "n.",
+      "meanings": [
+        "静脉注射针"
+      ]
+    },
+    {
+      "word": "vital sign",
+      "pos": "phr.",
+      "meanings": [
+        "生命体征"
+      ]
+    },
+    {
+      "word": "ward",
+      "pos": "n.",
+      "meanings": [
+        "病房"
+      ]
+    },
+    {
+      "word": "drown",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）淹死、溺死",
+        "浸泡、淹没"
+      ]
+    },
+    {
+      "word": "sprain",
+      "pos": "n./vt.",
+      "meanings": [
+        "扭伤"
+      ]
+    },
+    {
+      "word": "ankle",
+      "pos": "n.",
+      "meanings": [
+        "踝、踝关节"
+      ]
+    },
+    {
+      "word": "bleeding",
+      "pos": "n.",
+      "meanings": [
+        "流血、失血"
+      ]
+    },
+    {
+      "word": "bleed",
+      "pos": "vi.",
+      "meanings": [
+        "流血、失血"
+      ]
+    },
+    {
+      "word": "panic",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "（使）惊慌、惊恐、恐慌"
+      ]
+    },
+    {
+      "word": "interrupt",
+      "pos": "vt./vi.",
+      "meanings": [
+        "打断、打扰",
+        "使暂停、使中断"
+      ]
+    },
+    {
+      "word": "scream",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "（因愤怒或恐惧）高声喊、大声叫、尖叫",
+        "尖锐刺耳的声音"
+      ]
+    },
+    {
+      "word": "fellow",
+      "pos": "n./adj.",
+      "meanings": [
+        "同类的、同情况的",
+        "同伴的、同事的、同辈的",
+        "男人、家伙"
+      ]
+    },
+    {
+      "word": "diner",
+      "pos": "n.",
+      "meanings": [
+        "（尤指餐馆的）就餐者"
+      ]
+    },
+    {
+      "word": "choke",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）窒息",
+        "（使）哽咽"
+      ]
+    },
+    {
+      "word": "steak",
+      "pos": "n.",
+      "meanings": [
+        "牛排、肉排"
+      ]
+    },
+    {
+      "word": "throat",
+      "pos": "n.",
+      "meanings": [
+        "咽喉、喉咙"
+      ]
+    },
+    {
+      "word": "desperate",
+      "pos": "adj.",
+      "meanings": [
+        "绝望的",
+        "孤注一掷的",
+        "非常需要的"
+      ]
+    },
+    {
+      "word": "slap",
+      "pos": "n./vt.",
+      "meanings": [
+        "（用手掌）打、拍",
+        "拍击声"
+      ]
+    },
+    {
+      "word": "help...to one's feet",
+      "pos": "phr.",
+      "meanings": [
+        "帮助某人站起身来"
+      ]
+    },
+    {
+      "word": "practical",
+      "pos": "adj.",
+      "meanings": [
+        "切实可行的",
+        "实际的、实践的"
+      ]
+    },
+    {
+      "word": "obstruction",
+      "pos": "n.",
+      "meanings": [
+        "阻碍、堵塞",
+        "阻塞物"
+      ]
+    },
+    {
+      "word": "fist",
+      "pos": "n.",
+      "meanings": [
+        "拳、拳头"
+      ]
+    },
+    {
+      "word": "grab",
+      "pos": "n./vt.",
+      "meanings": [
+        "抓住、攫取、抓取",
+        "抢夺"
+      ]
+    },
+    {
+      "word": "tightly",
+      "pos": "adv.",
+      "meanings": [
+        "紧紧地、牢固地、紧密地"
+      ]
+    },
+    {
+      "word": "tight",
+      "pos": "adj./adv.",
+      "meanings": [
+        "牢固的、绷紧的",
+        "紧身的",
+        "严密的",
+        "紧紧地、牢固地"
+      ]
+    },
+    {
+      "word": "motion",
+      "pos": "n.",
+      "meanings": [
+        "运动、移动"
+      ]
+    },
+    {
+      "word": "face up/down",
+      "pos": "phr.",
+      "meanings": [
+        "面朝上（朝下）"
+      ]
+    },
+    {
+      "word": "justify",
+      "pos": "vt.",
+      "meanings": [
+        "证明……有道理、是……的正当理由",
+        "为……辩护"
+      ]
+    },
+    {
+      "word": "welfare",
+      "pos": "n.",
+      "meanings": [
+        "幸福、福祉、安康",
+        "福利"
+      ]
+    },
+    {
+      "word": "collapse",
+      "pos": "vi.",
+      "meanings": [
+        "（突然）倒塌",
+        "（因病等）昏倒"
+      ]
+    },
+    {
+      "word": "manual",
+      "pos": "n./adj.",
+      "meanings": [
+        "使用手册、说明书",
+        "用手的、手工的、手控的",
+        "体力的"
+      ]
+    },
+    {
+      "word": "sleep in",
+      "pos": "phr.",
+      "meanings": [
+        "迟起、睡过头、睡懒觉"
+      ]
+    },
+    {
+      "word": "out of shape",
+      "pos": "phr.",
+      "meanings": [
+        "健康状况不好"
+      ]
+    },
+    {
+      "word": "foggy",
+      "pos": "adj.",
+      "meanings": [
+        "有雾的"
+      ]
+    },
+    {
+      "word": "suburb",
+      "pos": "n.",
+      "meanings": [
+        "郊区、城外"
+      ]
+    },
+    {
+      "word": "membership",
+      "pos": "n.",
+      "meanings": [
+        "会员身份",
+        "全体会员",
+        "会员人数"
+      ]
+    }
+  ]
+}

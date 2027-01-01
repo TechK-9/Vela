@@ -1,0 +1,490 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "cuisine",
+      "pos": "n.",
+      "meanings": [
+        "菜肴",
+        "风味、烹饪"
+      ]
+    },
+    {
+      "word": "prior",
+      "pos": "adj.",
+      "meanings": [
+        "先前的",
+        "优先的"
+      ]
+    },
+    {
+      "word": "prior to",
+      "pos": "phr.",
+      "meanings": [
+        "在……之前的"
+      ]
+    },
+    {
+      "word": "consist",
+      "pos": "vi.",
+      "meanings": [
+        "由……组成"
+      ]
+    },
+    {
+      "word": "consist of",
+      "pos": "phr.",
+      "meanings": [
+        "由……组成（或构成）"
+      ]
+    },
+    {
+      "word": "pepper",
+      "pos": "n.",
+      "meanings": [
+        "甜椒、灯笼椒",
+        "胡椒粉"
+      ]
+    },
+    {
+      "word": "recipe",
+      "pos": "n.",
+      "meanings": [
+        "烹饪法、食谱"
+      ]
+    },
+    {
+      "word": "bold",
+      "pos": "adj.",
+      "meanings": [
+        "大胆自信的、敢于冒险的"
+      ]
+    },
+    {
+      "word": "chef",
+      "pos": "n.",
+      "meanings": [
+        "大厨、主厨"
+      ]
+    },
+    {
+      "word": "peppercorn",
+      "pos": "n.",
+      "meanings": [
+        "胡椒粒"
+      ]
+    },
+    {
+      "word": "vinegar",
+      "pos": "n.",
+      "meanings": [
+        "醋"
+      ]
+    },
+    {
+      "word": "stuff",
+      "pos": "n./vt.",
+      "meanings": [
+        "填满、把……塞进",
+        "东西、物品"
+      ]
+    },
+    {
+      "word": "slice",
+      "pos": "n./vt.",
+      "meanings": [
+        "（切下的食物）薄片",
+        "把……切成薄片"
+      ]
+    },
+    {
+      "word": "slice...off",
+      "pos": "phr.",
+      "meanings": [
+        "切下"
+      ]
+    },
+    {
+      "word": "onion",
+      "pos": "n.",
+      "meanings": [
+        "洋葱、葱头"
+      ]
+    },
+    {
+      "word": "lamb",
+      "pos": "n.",
+      "meanings": [
+        "羊羔肉",
+        "羔羊"
+      ]
+    },
+    {
+      "word": "lamb kebab",
+      "pos": "n.",
+      "meanings": [
+        "烤羊肉串"
+      ]
+    },
+    {
+      "word": "elegant",
+      "pos": "adj.",
+      "meanings": [
+        "精美的、讲究的",
+        "文雅的"
+      ]
+    },
+    {
+      "word": "dim sum",
+      "pos": "n.",
+      "meanings": [
+        "点心（中国食品）"
+      ]
+    },
+    {
+      "word": "exceptional",
+      "pos": "adj.",
+      "meanings": [
+        "特别的、罕见的"
+      ]
+    },
+    {
+      "word": "minimum",
+      "pos": "n./adj.",
+      "meanings": [
+        "最小值、最少量",
+        "最低（限度）的、最小的"
+      ]
+    },
+    {
+      "word": "consume",
+      "pos": "vt.",
+      "meanings": [
+        "吃、喝、饮",
+        "消耗"
+      ]
+    },
+    {
+      "word": "temper",
+      "pos": "n.",
+      "meanings": [
+        "脾气、火气"
+      ]
+    },
+    {
+      "word": "vegetarian",
+      "pos": "n.",
+      "meanings": [
+        "素食者"
+      ]
+    },
+    {
+      "word": "junk",
+      "pos": "n.",
+      "meanings": [
+        "无用的东西"
+      ]
+    },
+    {
+      "word": "junk food",
+      "pos": "n.",
+      "meanings": [
+        "垃圾食品"
+      ]
+    },
+    {
+      "word": "garlic",
+      "pos": "n.",
+      "meanings": [
+        "蒜"
+      ]
+    },
+    {
+      "word": "bacon",
+      "pos": "n.",
+      "meanings": [
+        "熏猪肉、咸肉"
+      ]
+    },
+    {
+      "word": "ham",
+      "pos": "n.",
+      "meanings": [
+        "火腿"
+      ]
+    },
+    {
+      "word": "sausage",
+      "pos": "n.",
+      "meanings": [
+        "香肠、腊肠"
+      ]
+    },
+    {
+      "word": "cabbage",
+      "pos": "n.",
+      "meanings": [
+        "甘蓝、卷心菜、洋白菜"
+      ]
+    },
+    {
+      "word": "bean curd",
+      "pos": "n.",
+      "meanings": [
+        "豆腐"
+      ]
+    },
+    {
+      "word": "brand",
+      "pos": "n.",
+      "meanings": [
+        "品牌"
+      ]
+    },
+    {
+      "word": "olive",
+      "pos": "n.",
+      "meanings": [
+        "油橄榄、橄榄树"
+      ]
+    },
+    {
+      "word": "fig",
+      "pos": "n.",
+      "meanings": [
+        "无花果"
+      ]
+    },
+    {
+      "word": "ingredient",
+      "pos": "n.",
+      "meanings": [
+        "（尤指烹饪）材料、成分"
+      ]
+    },
+    {
+      "word": "dessert",
+      "pos": "n.",
+      "meanings": [
+        "（饭后）甜点"
+      ]
+    },
+    {
+      "word": "dough",
+      "pos": "n.",
+      "meanings": [
+        "生面团"
+      ]
+    },
+    {
+      "word": "stable",
+      "pos": "adj.",
+      "meanings": [
+        "稳定的",
+        "稳重的"
+      ]
+    },
+    {
+      "word": "haggis",
+      "pos": "n.",
+      "meanings": [
+        "（苏格兰）羊杂碎肚"
+      ]
+    },
+    {
+      "word": "canteen",
+      "pos": "n.",
+      "meanings": [
+        "食堂、餐厅"
+      ]
+    },
+    {
+      "word": "cafeteria",
+      "pos": "n.",
+      "meanings": [
+        "自助餐厅、自助食堂"
+      ]
+    },
+    {
+      "word": "bun",
+      "pos": "n.",
+      "meanings": [
+        "圆面包",
+        "小圆甜饼"
+      ]
+    },
+    {
+      "word": "chilli",
+      "pos": "n.",
+      "meanings": [
+        "辣椒"
+      ]
+    },
+    {
+      "word": "pork",
+      "pos": "n.",
+      "meanings": [
+        "猪肉"
+      ]
+    },
+    {
+      "word": "red braised pork",
+      "pos": "n.",
+      "meanings": [
+        "红烧肉"
+      ]
+    },
+    {
+      "word": "pearl",
+      "pos": "n.",
+      "meanings": [
+        "珍珠"
+      ]
+    },
+    {
+      "word": "somewhat",
+      "pos": "adv.",
+      "meanings": [
+        "有点、稍微"
+      ]
+    },
+    {
+      "word": "madam",
+      "pos": "n.",
+      "meanings": [
+        "夫人、女士"
+      ]
+    },
+    {
+      "word": "calorie",
+      "pos": "n.",
+      "meanings": [
+        "卡路里（热量单位）"
+      ]
+    },
+    {
+      "word": "association",
+      "pos": "n.",
+      "meanings": [
+        "协会",
+        "关联"
+      ]
+    },
+    {
+      "word": "regardless",
+      "pos": "adv.",
+      "meanings": [
+        "不顾、不加理会"
+      ]
+    },
+    {
+      "word": "regardless of",
+      "pos": "phr.",
+      "meanings": [
+        "不管、不顾"
+      ]
+    },
+    {
+      "word": "category",
+      "pos": "n.",
+      "meanings": [
+        "类别、种类"
+      ]
+    },
+    {
+      "word": "vitamin",
+      "pos": "n.",
+      "meanings": [
+        "维生素"
+      ]
+    },
+    {
+      "word": "fibre/fiber",
+      "pos": "n.",
+      "meanings": [
+        "纤维",
+        "纤维制品"
+      ]
+    },
+    {
+      "word": "quantity",
+      "pos": "n.",
+      "meanings": [
+        "数量、数额"
+      ]
+    },
+    {
+      "word": "dairy",
+      "pos": "n./adj.",
+      "meanings": [
+        "奶制的、乳品（业）的",
+        "乳制品",
+        "乳品店、牛奶厂"
+      ]
+    },
+    {
+      "word": "moderation",
+      "pos": "n.",
+      "meanings": [
+        "适度、合理"
+      ]
+    },
+    {
+      "word": "ideal",
+      "pos": "n./adj.",
+      "meanings": [
+        "完美的、理想的",
+        "想象的",
+        "理想、完美的人（或事物）"
+      ]
+    },
+    {
+      "word": "fundamental",
+      "pos": "n./adj.",
+      "meanings": [
+        "根本的、基础的、基本的",
+        "基本规律、基本法则"
+      ]
+    },
+    {
+      "word": "chew",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "咀嚼、嚼碎"
+      ]
+    },
+    {
+      "word": "consistent",
+      "pos": "adj.",
+      "meanings": [
+        "一致的",
+        "连续的"
+      ]
+    },
+    {
+      "word": "modest",
+      "pos": "adj.",
+      "meanings": [
+        "些许的",
+        "谦虚的",
+        "朴素的"
+      ]
+    },
+    {
+      "word": "trick",
+      "pos": "n.",
+      "meanings": [
+        "诀窍",
+        "计谋、把戏"
+      ]
+    },
+    {
+      "word": "overall",
+      "pos": "adv./adj.",
+      "meanings": [
+        "总体上、大致上",
+        "全面的、综合的"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "fitness",
+      "pos": "n.",
+      "meanings": [
+        "健康、健壮",
+        "适合"
+      ]
+    },
+    {
+      "word": "soccer",
+      "pos": "n.",
+      "meanings": [
+        "足球、足球运动"
+      ]
+    },
+    {
+      "word": "stadium",
+      "pos": "n.",
+      "meanings": [
+        "体育场、运动场"
+      ]
+    },
+    {
+      "word": "boxing",
+      "pos": "n.",
+      "meanings": [
+        "拳击（运动）"
+      ]
+    },
+    {
+      "word": "badminton",
+      "pos": "n.",
+      "meanings": [
+        "羽毛球运动"
+      ]
+    },
+    {
+      "word": "event",
+      "pos": "n.",
+      "meanings": [
+        "比赛项目",
+        "大事",
+        "公开活动"
+      ]
+    },
+    {
+      "word": "come along",
+      "pos": "phr.",
+      "meanings": [
+        "跟随",
+        "到达",
+        "进步",
+        "赶快"
+      ]
+    },
+    {
+      "word": "ski",
+      "pos": "adj./vi.",
+      "meanings": [
+        "滑雪的",
+        "滑雪"
+      ]
+    },
+    {
+      "word": "host",
+      "pos": "vt./n.",
+      "meanings": [
+        "主办、主持",
+        "主人、东道主",
+        "节目主持人"
+      ]
+    },
+    {
+      "word": "track",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "跑道",
+        "足迹",
+        "铁路轨道",
+        "追踪、跟踪"
+      ]
+    },
+    {
+      "word": "track and field",
+      "pos": "phr.",
+      "meanings": [
+        "田径"
+      ]
+    },
+    {
+      "word": "gym",
+      "pos": "n.",
+      "meanings": [
+        "健身房",
+        "体育馆"
+      ]
+    },
+    {
+      "word": "gymnastics",
+      "pos": "n.",
+      "meanings": [
+        "体操（训练）"
+      ]
+    },
+    {
+      "word": "work out",
+      "pos": "phr.",
+      "meanings": [
+        "锻炼",
+        "计算出",
+        "解决"
+      ]
+    },
+    {
+      "word": "sweat",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "使出汗",
+        "出汗弄湿",
+        "出汗、流汗",
+        "汗水"
+      ]
+    },
+    {
+      "word": "make it",
+      "pos": "phr.",
+      "meanings": [
+        "获得成功",
+        "准时到达"
+      ]
+    },
+    {
+      "word": "legend",
+      "pos": "n.",
+      "meanings": [
+        "传奇故事（或人物）",
+        "传说"
+      ]
+    },
+    {
+      "word": "athlete",
+      "pos": "n.",
+      "meanings": [
+        "运动员、运动健儿"
+      ]
+    },
+    {
+      "word": "master",
+      "pos": "n./vt.",
+      "meanings": [
+        "高手",
+        "主人",
+        "精通、掌握"
+      ]
+    },
+    {
+      "word": "set an example",
+      "pos": "phr.",
+      "meanings": [
+        "树立榜样"
+      ]
+    },
+    {
+      "word": "honour",
+      "pos": "n.",
+      "meanings": [
+        "荣誉",
+        "尊敬",
+        "荣幸"
+      ]
+    },
+    {
+      "word": "glory",
+      "pos": "n.",
+      "meanings": [
+        "荣誉、光荣",
+        "赞美"
+      ]
+    },
+    {
+      "word": "medal",
+      "pos": "n.",
+      "meanings": [
+        "奖章、勋章"
+      ]
+    },
+    {
+      "word": "championship",
+      "pos": "n.",
+      "meanings": [
+        "锦标赛、冠军赛",
+        "冠军称号"
+      ]
+    },
+    {
+      "word": "champion",
+      "pos": "n.",
+      "meanings": [
+        "冠军、优胜者"
+      ]
+    },
+    {
+      "word": "determination",
+      "pos": "n.",
+      "meanings": [
+        "决心、决定"
+      ]
+    },
+    {
+      "word": "apart",
+      "pos": "adv.",
+      "meanings": [
+        "分离、分开",
+        "成碎片"
+      ]
+    },
+    {
+      "word": "fall apart",
+      "pos": "phr.",
+      "meanings": [
+        "破裂、破碎",
+        "崩溃"
+      ]
+    },
+    {
+      "word": "injure",
+      "pos": "vt.",
+      "meanings": [
+        "使受伤",
+        "损害"
+      ]
+    },
+    {
+      "word": "injured",
+      "pos": "adj.",
+      "meanings": [
+        "受伤的、有伤的"
+      ]
+    },
+    {
+      "word": "injury",
+      "pos": "n.",
+      "meanings": [
+        "伤害、损伤"
+      ]
+    },
+    {
+      "word": "captain",
+      "pos": "n.",
+      "meanings": [
+        "（运动队）队长",
+        "船长",
+        "机长"
+      ]
+    },
+    {
+      "word": "lose heart",
+      "pos": "phr.",
+      "meanings": [
+        "丧失信心、泄气"
+      ]
+    },
+    {
+      "word": "graceful",
+      "pos": "adj.",
+      "meanings": [
+        "优美的、优雅的"
+      ]
+    },
+    {
+      "word": "strength",
+      "pos": "n.",
+      "meanings": [
+        "力量、体力"
+      ]
+    },
+    {
+      "word": "failure",
+      "pos": "n.",
+      "meanings": [
+        "失败",
+        "失败的人（或事物）"
+      ]
+    },
+    {
+      "word": "give up",
+      "pos": "phr.",
+      "meanings": [
+        "放弃",
+        "投降"
+      ]
+    },
+    {
+      "word": "compete",
+      "pos": "vi.",
+      "meanings": [
+        "竞争、对抗"
+      ]
+    },
+    {
+      "word": "make sense",
+      "pos": "phr.",
+      "meanings": [
+        "有道理、合乎情理",
+        "表述清楚"
+      ]
+    },
+    {
+      "word": "pretend",
+      "pos": "vi./vt.",
+      "meanings": [
+        "假装、装扮"
+      ]
+    },
+    {
+      "word": "pretend to do sth",
+      "pos": "phr.",
+      "meanings": [
+        "假装做某事"
+      ]
+    },
+    {
+      "word": "even if/though",
+      "pos": "phr.",
+      "meanings": [
+        "即使、虽然"
+      ]
+    },
+    {
+      "word": "million",
+      "pos": "num.",
+      "meanings": [
+        "一百万"
+      ]
+    },
+    {
+      "word": "cheat",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "作弊、舞弊",
+        "欺骗、蒙骗",
+        "欺骗手段",
+        "骗子"
+      ]
+    },
+    {
+      "word": "audience",
+      "pos": "n.",
+      "meanings": [
+        "观众、听众"
+      ]
+    },
+    {
+      "word": "positive",
+      "pos": "adj.",
+      "meanings": [
+        "积极的、正面的",
+        "乐观的",
+        "肯定的"
+      ]
+    },
+    {
+      "word": "slim",
+      "pos": "adj.",
+      "meanings": [
+        "苗条的",
+        "单薄的"
+      ]
+    },
+    {
+      "word": "diet",
+      "pos": "n./vi.",
+      "meanings": [
+        "规定饮食、日常饮食",
+        "节食"
+      ]
+    },
+    {
+      "word": "make a difference",
+      "pos": "phr.",
+      "meanings": [
+        "有作用或影响"
+      ]
+    },
+    {
+      "word": "rather",
+      "pos": "adv.",
+      "meanings": [
+        "相当、有点儿"
+      ]
+    },
+    {
+      "word": "rather than",
+      "pos": "phr.",
+      "meanings": [
+        "而不是"
+      ]
+    },
+    {
+      "word": "push-up",
+      "pos": "n.",
+      "meanings": [
+        "俯卧撑"
+      ]
+    },
+    {
+      "word": "cut ...out",
+      "pos": "phr.",
+      "meanings": [
+        "停止做（或使用、食用）",
+        "剪下"
+      ]
+    },
+    {
+      "word": "now and then",
+      "pos": "phr.",
+      "meanings": [
+        "有时、偶尔"
+      ]
+    },
+    {
+      "word": "compare ... with/to ...",
+      "pos": "phr.",
+      "meanings": [
+        "与…比较"
+      ]
+    },
+    {
+      "word": "jog",
+      "pos": "vi./n.",
+      "meanings": [
+        "慢跑"
+      ]
+    },
+    {
+      "word": "stress",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "压力、紧张",
+        "重音",
+        "强调",
+        "重读",
+        "使焦虑不安"
+      ]
+    },
+    {
+      "word": "error",
+      "pos": "n.",
+      "meanings": [
+        "错误、差错"
+      ]
+    }
+  ]
+}

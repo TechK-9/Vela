@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "tale",
+      "pos": "n.",
+      "meanings": [
+        "故事",
+        "叙述"
+      ]
+    },
+    {
+      "word": "merchant",
+      "pos": "n./adj.",
+      "meanings": [
+        "商人、批发商",
+        "海上货运的"
+      ]
+    },
+    {
+      "word": "set sail",
+      "pos": "phr.",
+      "meanings": [
+        "起航、开航"
+      ]
+    },
+    {
+      "word": "extend",
+      "pos": "vt.",
+      "meanings": [
+        "扩展、延长",
+        "使伸长"
+      ]
+    },
+    {
+      "word": "negotiate",
+      "pos": "vt./vi.",
+      "meanings": [
+        "商定、达成（协议）",
+        "谈判、磋商、协商"
+      ]
+    },
+    {
+      "word": "fleet",
+      "pos": "n.",
+      "meanings": [
+        "舰队",
+        "机群",
+        "车队"
+      ]
+    },
+    {
+      "word": "behold",
+      "pos": "vt.",
+      "meanings": [
+        "看、看见"
+      ]
+    },
+    {
+      "word": "league",
+      "pos": "n.",
+      "meanings": [
+        "等级、水平",
+        "联合会",
+        "联赛"
+      ]
+    },
+    {
+      "word": "in a league of one's own",
+      "pos": "phr.",
+      "meanings": [
+        "独领风骚"
+      ]
+    },
+    {
+      "word": "royal",
+      "pos": "adj.",
+      "meanings": [
+        "皇家的、王室的",
+        "高贵的"
+      ]
+    },
+    {
+      "word": "spice",
+      "pos": "n.",
+      "meanings": [
+        "（调味）香料"
+      ]
+    },
+    {
+      "word": "withdraw",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（使）撤回、撤离"
+      ]
+    },
+    {
+      "word": "withdraw from",
+      "pos": "phr.",
+      "meanings": [
+        "退出、撤回"
+      ]
+    },
+    {
+      "word": "channel",
+      "pos": "n.",
+      "meanings": [
+        "航道",
+        "海峡",
+        "频道"
+      ]
+    },
+    {
+      "word": "maritime",
+      "pos": "adj.",
+      "meanings": [
+        "海的",
+        "海运的、海事的"
+      ]
+    },
+    {
+      "word": "bond",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "纽带、关系",
+        "增强信任关系",
+        "使牢固结合"
+      ]
+    },
+    {
+      "word": "in hand",
+      "pos": "phr.",
+      "meanings": [
+        "在手头",
+        "可供使用"
+      ]
+    },
+    {
+      "word": "politics",
+      "pos": "n.",
+      "meanings": [
+        "政治",
+        "政治观点"
+      ]
+    },
+    {
+      "word": "profession",
+      "pos": "n.",
+      "meanings": [
+        "职业、行业"
+      ]
+    },
+    {
+      "word": "tournament",
+      "pos": "n.",
+      "meanings": [
+        "锦标赛",
+        "联赛"
+      ]
+    },
+    {
+      "word": "mixture",
+      "pos": "n.",
+      "meanings": [
+        "混合",
+        "结合体",
+        "混合物"
+      ]
+    },
+    {
+      "word": "laptop",
+      "pos": "n.",
+      "meanings": [
+        "笔记本电脑、便携式电脑"
+      ]
+    },
+    {
+      "word": "coverage",
+      "pos": "n.",
+      "meanings": [
+        "新闻报道",
+        "覆盖范围"
+      ]
+    },
+    {
+      "word": "press conference",
+      "pos": "phr.",
+      "meanings": [
+        "记者招待会、新闻发布会"
+      ]
+    },
+    {
+      "word": "applaud",
+      "pos": "vt./vi.",
+      "meanings": [
+        "鼓掌",
+        "称赞、赞赏"
+      ]
+    },
+    {
+      "word": "tax",
+      "pos": "vt./n.",
+      "meanings": [
+        "对……征税、使纳税",
+        "税、税款"
+      ]
+    },
+    {
+      "word": "manned",
+      "pos": "adj.",
+      "meanings": [
+        "有人控制的、需人操纵的"
+      ]
+    },
+    {
+      "word": "submersible",
+      "pos": "n.",
+      "meanings": [
+        "潜水器",
+        "可潜船"
+      ]
+    },
+    {
+      "word": "underwater",
+      "pos": "adv./adj.",
+      "meanings": [
+        "在水下",
+        "水下的"
+      ]
+    },
+    {
+      "word": "coral",
+      "pos": "n.",
+      "meanings": [
+        "珊瑚"
+      ]
+    },
+    {
+      "word": "migration",
+      "pos": "n.",
+      "meanings": [
+        "迁移、迁徙、移居"
+      ]
+    },
+    {
+      "word": "directory",
+      "pos": "n.",
+      "meanings": [
+        "名录、电话号码簿",
+        "（计算机文件或程序的）目录"
+      ]
+    },
+    {
+      "word": "meanwhile",
+      "pos": "adv.",
+      "meanings": [
+        "与此同时",
+        "（比较两方面）对比之下"
+      ]
+    },
+    {
+      "word": "exploit",
+      "pos": "vt.",
+      "meanings": [
+        "开发",
+        "利用",
+        "剥削"
+      ]
+    },
+    {
+      "word": "gallon",
+      "pos": "n.",
+      "meanings": [
+        "加仑（容积单位，1英制加仑约等于4.5升）"
+      ]
+    },
+    {
+      "word": "murder",
+      "pos": "vt./n.",
+      "meanings": [
+        "谋杀、凶杀",
+        "毁坏"
+      ]
+    },
+    {
+      "word": "mercy",
+      "pos": "n.",
+      "meanings": [
+        "仁慈、宽恕",
+        "恩惠"
+      ]
+    },
+    {
+      "word": "possession",
+      "pos": "n.",
+      "meanings": [
+        "个人财产",
+        "拥有",
+        "控制"
+      ]
+    },
+    {
+      "word": "opponent",
+      "pos": "n.",
+      "meanings": [
+        "反对者",
+        "对手、竞争者"
+      ]
+    },
+    {
+      "word": "log",
+      "pos": "vt./n.",
+      "meanings": [
+        "把……载入正式记录、记录",
+        "正式记录、日志",
+        "原木"
+      ]
+    },
+    {
+      "word": "marine",
+      "pos": "adj.",
+      "meanings": [
+        "海的",
+        "海产的、海生的"
+      ]
+    },
+    {
+      "word": "arrest",
+      "pos": "n./vt.",
+      "meanings": [
+        "逮捕、拘留",
+        "中止",
+        "阻止"
+      ]
+    }
+  ]
+}

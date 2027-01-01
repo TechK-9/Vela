@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "default",
+      "name": "默认词库",
+      "file": "words.json"
+    },
+    {
+      "id": "book_181f5a1c",
+      "name": "选修二 Unit 1",
+      "file": "wordbooks/book_181f5a1c.json"
+    },
+    {
+      "id": "book_0e5964b4",
+      "name": "选修二 Unit 2",
+      "file": "wordbooks/book_0e5964b4.json"
+    },
+    {
+      "id": "book_bf42a172",
+      "name": "选修二 Unit 3",
+      "file": "wordbooks/book_bf42a172.json"
+    },
+    {
+      "id": "book_d353ac76",
+      "name": "选修二 Unit 4",
+      "file": "wordbooks/book_d353ac76.json"
+    },
+    {
+      "id": "book_5806a1e5",
+      "name": "选修二 Unit 5",
+      "file": "wordbooks/book_5806a1e5.json"
+    },
+    {
+      "id": "book_c2460d7a",
+      "name": "必修一 Welcome Unit",
+      "file": "wordbooks/book_c2460d7a.json"
+    },
+    {
+      "id": "book_931cb816",
+      "name": "必修一 Unit 1",
+      "file": "wordbooks/book_931cb816.json"
+    },
+    {
+      "id": "book_4a55baff",
+      "name": "必修一 Unit 2",
+      "file": "wordbooks/book_4a55baff.json"
+    },
+    {
+      "id": "book_0693eafa",
+      "name": "必修一 Unit 3",
+      "file": "wordbooks/book_0693eafa.json"
+    },
+    {
+      "id": "book_0635e657",
+      "name": "必修一 Unit 4",
+      "file": "wordbooks/book_0635e657.json"
+    },
+    {
+      "id": "book_d7c5bb05",
+      "name": "必修一 Unit 5",
+      "file": "wordbooks/book_d7c5bb05.json"
+    },
+    {
+      "id": "book_fec67bc5",
+      "name": "必修二 Unit 1",
+      "file": "wordbooks/book_fec67bc5.json"
+    },
+    {
+      "id": "book_b4d47835",
+      "name": "必修二 Unit 2",
+      "file": "wordbooks/book_b4d47835.json"
+    },
+    {
+      "id": "book_a95ef1d7",
+      "name": "必修二 Unit 3",
+      "file": "wordbooks/book_a95ef1d7.json"
+    },
+    {
+      "id": "book_d69795bd",
+      "name": "必修二 Unit 4",
+      "file": "wordbooks/book_d69795bd.json"
+    },
+    {
+      "id": "book_47f87f6d",
+      "name": "必修二 Unit 5",
+      "file": "wordbooks/book_47f87f6d.json"
+    },
+    {
+      "id": "book_ec6c4cb1",
+      "name": "必修三 Unit 1",
+      "file": "wordbooks/book_ec6c4cb1.json"
+    },
+    {
+      "id": "book_a4aaef26",
+      "name": "必修三 Unit 2",
+      "file": "wordbooks/book_a4aaef26.json"
+    },
+    {
+      "id": "book_24948532",
+      "name": "必修三 Unit 3",
+      "file": "wordbooks/book_24948532.json"
+    },
+    {
+      "id": "book_96f1a9b2",
+      "name": "必修三 Unit 4",
+      "file": "wordbooks/book_96f1a9b2.json"
+    },
+    {
+      "id": "book_2b91cf34",
+      "name": "必修三 Unit 5",
+      "file": "wordbooks/book_2b91cf34.json"
+    },
+    {
+      "id": "book_0cbaec3d",
+      "name": "选修一 Unit 1",
+      "file": "wordbooks/book_0cbaec3d.json"
+    },
+    {
+      "id": "book_cf71247f",
+      "name": "选修一 Unit 2",
+      "file": "wordbooks/book_cf71247f.json"
+    },
+    {
+      "id": "book_836e32f2",
+      "name": "选修一 Unit 3",
+      "file": "wordbooks/book_836e32f2.json"
+    },
+    {
+      "id": "book_adccb6da",
+      "name": "选修一 Unit 4",
+      "file": "wordbooks/book_adccb6da.json"
+    },
+    {
+      "id": "book_942c113a",
+      "name": "选修一 Unit 5",
+      "file": "wordbooks/book_942c113a.json"
+    },
+    {
+      "id": "book_37978125",
+      "name": "选修三 Unit 1",
+      "file": "wordbooks/book_37978125.json"
+    },
+    {
+      "id": "book_80241eee",
+      "name": "选修三 Unit 2",
+      "file": "wordbooks/book_80241eee.json"
+    },
+    {
+      "id": "book_03d73b16",
+      "name": "选修三 Unit 3",
+      "file": "wordbooks/book_03d73b16.json"
+    },
+    {
+      "id": "book_d1824142",
+      "name": "选修三 Unit 4",
+      "file": "wordbooks/book_d1824142.json"
+    },
+    {
+      "id": "book_14ca886c",
+      "name": "选修三 Unit 5",
+      "file": "wordbooks/book_14ca886c.json"
+    },
+    {
+      "id": "book_f25b535d",
+      "name": "选修四 Unit 1",
+      "file": "wordbooks/book_f25b535d.json"
+    },
+    {
+      "id": "book_68d71c6a",
+      "name": "选修四 Unit 2",
+      "file": "wordbooks/book_68d71c6a.json"
+    },
+    {
+      "id": "book_062cf436",
+      "name": "选修四 Unit 3",
+      "file": "wordbooks/book_062cf436.json"
+    },
+    {
+      "id": "book_06113fc7",
+      "name": "选修四 Unit 4",
+      "file": "wordbooks/book_06113fc7.json"
+    },
+    {
+      "id": "book_2973688e",
+      "name": "选修四 Unit 5",
+      "file": "wordbooks/book_2973688e.json"
+    },
+    {
+      "id": "book_35226d04",
+      "name": "默认词库 · 拓展",
+      "file": "wordbooks/book_35226d04.json"
+    },
+    {
+      "id": "book_e432fafb",
+      "name": "选修二 Unit 1 · 拓展",
+      "file": "wordbooks/book_e432fafb.json"
+    },
+    {
+      "id": "book_855eab90",
+      "name": "选修二 Unit 2 · 拓展",
+      "file": "wordbooks/book_855eab90.json"
+    },
+    {
+      "id": "book_1833c37c",
+      "name": "选修二 Unit 3 · 拓展",
+      "file": "wordbooks/book_1833c37c.json"
+    },
+    {
+      "id": "book_9743f69c",
+      "name": "选修二 Unit 4 · 拓展",
+      "file": "wordbooks/book_9743f69c.json"
+    },
+    {
+      "id": "book_8764cdb6",
+      "name": "选修二 Unit 5 · 拓展",
+      "file": "wordbooks/book_8764cdb6.json"
+    },
+    {
+      "id": "book_d3e00149",
+      "name": "必修一 Welcome Unit · 拓展",
+      "file": "wordbooks/book_d3e00149.json"
+    },
+    {
+      "id": "book_086f13d8",
+      "name": "必修一 Unit 1 · 拓展",
+      "file": "wordbooks/book_086f13d8.json"
+    },
+    {
+      "id": "book_24afc078",
+      "name": "必修一 Unit 2 · 拓展",
+      "file": "wordbooks/book_24afc078.json"
+    },
+    {
+      "id": "book_d22587d1",
+      "name": "必修一 Unit 3 · 拓展",
+      "file": "wordbooks/book_d22587d1.json"
+    },
+    {
+      "id": "book_80ded202",
+      "name": "必修一 Unit 4 · 拓展",
+      "file": "wordbooks/book_80ded202.json"
+    },
+    {
+      "id": "book_6fd60dfb",
+      "name": "必修一 Unit 5 · 拓展",
+      "file": "wordbooks/book_6fd60dfb.json"
+    },
+    {
+      "id": "book_cc65fb12",
+      "name": "必修二 Unit 1 · 拓展",
+      "file": "wordbooks/book_cc65fb12.json"
+    },
+    {
+      "id": "book_b49e7def",
+      "name": "必修二 Unit 2 · 拓展",
+      "file": "wordbooks/book_b49e7def.json"
+    },
+    {
+      "id": "book_f139026b",
+      "name": "必修二 Unit 3 · 拓展",
+      "file": "wordbooks/book_f139026b.json"
+    },
+    {
+      "id": "book_4ddcd487",
+      "name": "必修二 Unit 4 · 拓展",
+      "file": "wordbooks/book_4ddcd487.json"
+    },
+    {
+      "id": "book_334c4a73",
+      "name": "必修二 Unit 5 · 拓展",
+      "file": "wordbooks/book_334c4a73.json"
+    },
+    {
+      "id": "book_048b2ba1",
+      "name": "必修三 Unit 1 · 拓展",
+      "file": "wordbooks/book_048b2ba1.json"
+    },
+    {
+      "id": "book_13c439b5",
+      "name": "必修三 Unit 2 · 拓展",
+      "file": "wordbooks/book_13c439b5.json"
+    },
+    {
+      "id": "book_e4f837d5",
+      "name": "必修三 Unit 3 · 拓展",
+      "file": "wordbooks/book_e4f837d5.json"
+    },
+    {
+      "id": "book_12f0a1c7",
+      "name": "必修三 Unit 4 · 拓展",
+      "file": "wordbooks/book_12f0a1c7.json"
+    },
+    {
+      "id": "book_4af349e5",
+      "name": "必修三 Unit 5 · 拓展",
+      "file": "wordbooks/book_4af349e5.json"
+    },
+    {
+      "id": "book_c2369354",
+      "name": "选修一 Unit 1 · 拓展",
+      "file": "wordbooks/book_c2369354.json"
+    },
+    {
+      "id": "book_608bb222",
+      "name": "选修一 Unit 2 · 拓展",
+      "file": "wordbooks/book_608bb222.json"
+    },
+    {
+      "id": "book_d75967a9",
+      "name": "选修一 Unit 3 · 拓展",
+      "file": "wordbooks/book_d75967a9.json"
+    },
+    {
+      "id": "book_12be4a86",
+      "name": "选修一 Unit 4 · 拓展",
+      "file": "wordbooks/book_12be4a86.json"
+    },
+    {
+      "id": "book_9f3898ba",
+      "name": "选修一 Unit 5 · 拓展",
+      "file": "wordbooks/book_9f3898ba.json"
+    },
+    {
+      "id": "book_31e3c3f0",
+      "name": "选修三 Unit 1 · 拓展",
+      "file": "wordbooks/book_31e3c3f0.json"
+    },
+    {
+      "id": "book_36355e75",
+      "name": "选修三 Unit 2 · 拓展",
+      "file": "wordbooks/book_36355e75.json"
+    },
+    {
+      "id": "book_85020a7f",
+      "name": "选修三 Unit 3 · 拓展",
+      "file": "wordbooks/book_85020a7f.json"
+    },
+    {
+      "id": "book_bc22a131",
+      "name": "选修三 Unit 4 · 拓展",
+      "file": "wordbooks/book_bc22a131.json"
+    },
+    {
+      "id": "book_9e23ecd4",
+      "name": "选修三 Unit 5 · 拓展",
+      "file": "wordbooks/book_9e23ecd4.json"
+    },
+    {
+      "id": "book_bc63d915",
+      "name": "选修四 Unit 1 · 拓展",
+      "file": "wordbooks/book_bc63d915.json"
+    },
+    {
+      "id": "book_c0390686",
+      "name": "选修四 Unit 2 · 拓展",
+      "file": "wordbooks/book_c0390686.json"
+    },
+    {
+      "id": "book_7d44e235",
+      "name": "选修四 Unit 3 · 拓展",
+      "file": "wordbooks/book_7d44e235.json"
+    },
+    {
+      "id": "book_80893ac6",
+      "name": "选修四 Unit 4 · 拓展",
+      "file": "wordbooks/book_80893ac6.json"
+    },
+    {
+      "id": "book_f2aa73de",
+      "name": "选修四 Unit 5 · 拓展",
+      "file": "wordbooks/book_f2aa73de.json"
+    }
+  ],
+  "groups": [
+    {
+      "id": "group_a96e8962",
+      "name": "选修二",
+      "book_ids": []
+    },
+    {
+      "id": "group_a51b11ce",
+      "name": "必修一",
+      "book_ids": []
+    },
+    {
+      "id": "group_f182134f",
+      "name": "必修二",
+      "book_ids": []
+    },
+    {
+      "id": "group_d4501373",
+      "name": "必修三",
+      "book_ids": []
+    },
+    {
+      "id": "group_5a563f15",
+      "name": "选修一",
+      "book_ids": []
+    },
+    {
+      "id": "group_010a521e",
+      "name": "选修三",
+      "book_ids": []
+    },
+    {
+      "id": "group_d930b230",
+      "name": "选修四",
+      "book_ids": []
+    },
+    {
+      "id": "group_f10c6ea2",
+      "name": "基础",
+      "book_ids": [
+        "book_181f5a1c",
+        "book_0e5964b4",
+        "book_bf42a172",
+        "book_d353ac76",
+        "book_5806a1e5"
+      ],
+      "parent_id": "group_a96e8962"
+    },
+    {
+      "id": "group_2473bfd5",
+      "name": "拓展",
+      "book_ids": [
+        "book_e432fafb",
+        "book_855eab90",
+        "book_1833c37c",
+        "book_9743f69c",
+        "book_8764cdb6"
+      ],
+      "parent_id": "group_a96e8962"
+    },
+    {
+      "id": "group_cfc3158f",
+      "name": "基础",
+      "book_ids": [
+        "book_c2460d7a",
+        "book_931cb816",
+        "book_4a55baff",
+        "book_0693eafa",
+        "book_0635e657",
+        "book_d7c5bb05"
+      ],
+      "parent_id": "group_a51b11ce"
+    },
+    {
+      "id": "group_87ea5ea2",
+      "name": "拓展",
+      "book_ids": [
+        "book_d3e00149",
+        "book_086f13d8",
+        "book_24afc078",
+        "book_d22587d1",
+        "book_80ded202",
+        "book_6fd60dfb"
+      ],
+      "parent_id": "group_a51b11ce"
+    },
+    {
+      "id": "group_8dfb5239",
+      "name": "基础",
+      "book_ids": [
+        "book_fec67bc5",
+        "book_b4d47835",
+        "book_a95ef1d7",
+        "book_d69795bd",
+        "book_47f87f6d"
+      ],
+      "parent_id": "group_f182134f"
+    },
+    {
+      "id": "group_f02e60de",
+      "name": "拓展",
+      "book_ids": [
+        "book_cc65fb12",
+        "book_b49e7def",
+        "book_f139026b",
+        "book_4ddcd487",
+        "book_334c4a73"
+      ],
+      "parent_id": "group_f182134f"
+    },
+    {
+      "id": "group_f11c6f0a",
+      "name": "基础",
+      "book_ids": [
+        "book_ec6c4cb1",
+        "book_a4aaef26",
+        "book_24948532",
+        "book_96f1a9b2",
+        "book_2b91cf34"
+      ],
+      "parent_id": "group_d4501373"
+    },
+    {
+      "id": "group_ff49c044",
+      "name": "拓展",
+      "book_ids": [
+        "book_048b2ba1",
+        "book_13c439b5",
+        "book_e4f837d5",
+        "book_12f0a1c7",
+        "book_4af349e5"
+      ],
+      "parent_id": "group_d4501373"
+    },
+    {
+      "id": "group_642fd163",
+      "name": "基础",
+      "book_ids": [
+        "book_0cbaec3d",
+        "book_cf71247f",
+        "book_836e32f2",
+        "book_adccb6da",
+        "book_942c113a"
+      ],
+      "parent_id": "group_5a563f15"
+    },
+    {
+      "id": "group_0a0ad8c3",
+      "name": "拓展",
+      "book_ids": [
+        "book_c2369354",
+        "book_608bb222",
+        "book_d75967a9",
+        "book_12be4a86",
+        "book_9f3898ba"
+      ],
+      "parent_id": "group_5a563f15"
+    },
+    {
+      "id": "group_b10ae653",
+      "name": "基础",
+      "book_ids": [
+        "book_37978125",
+        "book_80241eee",
+        "book_03d73b16",
+        "book_d1824142",
+        "book_14ca886c"
+      ],
+      "parent_id": "group_010a521e"
+    },
+    {
+      "id": "group_68e0411a",
+      "name": "拓展",
+      "book_ids": [
+        "book_31e3c3f0",
+        "book_36355e75",
+        "book_85020a7f",
+        "book_bc22a131",
+        "book_9e23ecd4"
+      ],
+      "parent_id": "group_010a521e"
+    },
+    {
+      "id": "group_9b156274",
+      "name": "基础",
+      "book_ids": [
+        "book_f25b535d",
+        "book_68d71c6a",
+        "book_062cf436",
+        "book_06113fc7",
+        "book_2973688e"
+      ],
+      "parent_id": "group_d930b230"
+    },
+    {
+      "id": "group_041717b7",
+      "name": "拓展",
+      "book_ids": [
+        "book_bc63d915",
+        "book_c0390686",
+        "book_7d44e235",
+        "book_80893ac6",
+        "book_f2aa73de"
+      ],
+      "parent_id": "group_d930b230"
+    }
+  ]
+}

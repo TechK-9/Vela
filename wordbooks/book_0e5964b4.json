@@ -1,0 +1,558 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "complex",
+      "pos": "adj.",
+      "meanings": [
+        "复杂的",
+        "难懂的",
+        "（语法）复合的"
+      ]
+    },
+    {
+      "word": "recall",
+      "pos": "vt./vi.",
+      "meanings": [
+        "记起、回想起"
+      ]
+    },
+    {
+      "word": "qualification",
+      "pos": "n.",
+      "meanings": [
+        "（通过考试或学习课程取得的）资格、资历"
+      ]
+    },
+    {
+      "word": "qualify",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）具备资格、（使）合格"
+      ]
+    },
+    {
+      "word": "ambition",
+      "pos": "n.",
+      "meanings": [
+        "追求的目标、夙愿",
+        "野心、抱负"
+      ]
+    },
+    {
+      "word": "ambitious",
+      "pos": "adj.",
+      "meanings": [
+        "有野心的、有雄心的"
+      ]
+    },
+    {
+      "word": "adaptation",
+      "pos": "n.",
+      "meanings": [
+        "适应",
+        "改编本"
+      ]
+    },
+    {
+      "word": "comfort",
+      "pos": "n./vt.",
+      "meanings": [
+        "安逸、舒服",
+        "令人感到安慰的人或事物",
+        "安慰、抚慰"
+      ]
+    },
+    {
+      "word": "tutor",
+      "pos": "n.",
+      "meanings": [
+        "（英国大学中的）助教、导师",
+        "家庭教师"
+      ]
+    },
+    {
+      "word": "cite",
+      "pos": "vt.",
+      "meanings": [
+        "引用、引述"
+      ]
+    },
+    {
+      "word": "participation",
+      "pos": "n.",
+      "meanings": [
+        "参加、参与"
+      ]
+    },
+    {
+      "word": "participate",
+      "pos": "vi.",
+      "meanings": [
+        "参加",
+        "参与"
+      ]
+    },
+    {
+      "word": "participate in",
+      "pos": "phr.",
+      "meanings": [
+        "参加、参与"
+      ]
+    },
+    {
+      "word": "presentation",
+      "pos": "n.",
+      "meanings": [
+        "报告、陈述",
+        "出示、拿出"
+      ]
+    },
+    {
+      "word": "speak up",
+      "pos": "phr.",
+      "meanings": [
+        "大声点说",
+        "明确表态"
+      ]
+    },
+    {
+      "word": "feel at home",
+      "pos": "phr.",
+      "meanings": [
+        "舒服自在、不拘束"
+      ]
+    },
+    {
+      "word": "engage",
+      "pos": "vt./vi.",
+      "meanings": [
+        "参加、参与（活动）",
+        "吸引（注意力、兴趣）"
+      ]
+    },
+    {
+      "word": "engage in",
+      "pos": "phr.",
+      "meanings": [
+        "（使）从事、参与"
+      ]
+    },
+    {
+      "word": "involve",
+      "pos": "vt.",
+      "meanings": [
+        "包含",
+        "需要",
+        "涉及",
+        "影响",
+        "（使）参加"
+      ]
+    },
+    {
+      "word": "get involved in",
+      "pos": "phr.",
+      "meanings": [
+        "参与、卷入",
+        "与……有关联"
+      ]
+    },
+    {
+      "word": "messenger",
+      "pos": "n.",
+      "meanings": [
+        "送信人、信使"
+      ]
+    },
+    {
+      "word": "edition",
+      "pos": "n.",
+      "meanings": [
+        "（报纸、杂志）一份",
+        "（广播、电视节目）一期、一辑",
+        "版次"
+      ]
+    },
+    {
+      "word": "culture shock",
+      "pos": "phr.",
+      "meanings": [
+        "文化冲击"
+      ]
+    },
+    {
+      "word": "zone",
+      "pos": "n.",
+      "meanings": [
+        "（有别于周围的）地区、地带、区域"
+      ]
+    },
+    {
+      "word": "comfort zone",
+      "pos": "phr.",
+      "meanings": [
+        "舒适区、舒适范围"
+      ]
+    },
+    {
+      "word": "overwhelming",
+      "pos": "adj.",
+      "meanings": [
+        "无法抗拒的、压倒性的",
+        "巨大的"
+      ]
+    },
+    {
+      "word": "homesickness",
+      "pos": "n.",
+      "meanings": [
+        "思乡病、乡愁"
+      ]
+    },
+    {
+      "word": "motivated",
+      "pos": "adj.",
+      "meanings": [
+        "积极的、主动的"
+      ]
+    },
+    {
+      "word": "motivation",
+      "pos": "n.",
+      "meanings": [
+        "动力、积极性",
+        "动机"
+      ]
+    },
+    {
+      "word": "motivate",
+      "pos": "vt.",
+      "meanings": [
+        "成为……的动机",
+        "激发、激励"
+      ]
+    },
+    {
+      "word": "advisor",
+      "pos": "n.",
+      "meanings": [
+        "顾问"
+      ]
+    },
+    {
+      "word": "reasonable",
+      "pos": "adj.",
+      "meanings": [
+        "有道理的、合情理的"
+      ]
+    },
+    {
+      "word": "expectation",
+      "pos": "n.",
+      "meanings": [
+        "期望、预期、期待"
+      ]
+    },
+    {
+      "word": "applicant",
+      "pos": "n.",
+      "meanings": [
+        "申请人"
+      ]
+    },
+    {
+      "word": "firm",
+      "pos": "n./adj.",
+      "meanings": [
+        "公司、商行、事务所",
+        "结实的、牢固的",
+        "坚定的"
+      ]
+    },
+    {
+      "word": "exposure",
+      "pos": "n.",
+      "meanings": [
+        "接触、体验",
+        "暴露、揭露"
+      ]
+    },
+    {
+      "word": "expose",
+      "pos": "vt.",
+      "meanings": [
+        "使暴露、显露",
+        "使体验、使暴露于（险境）"
+      ]
+    },
+    {
+      "word": "insight",
+      "pos": "n.",
+      "meanings": [
+        "洞察力、眼光"
+      ]
+    },
+    {
+      "word": "departure",
+      "pos": "n.",
+      "meanings": [
+        "离开、启程、出发"
+      ]
+    },
+    {
+      "word": "setting",
+      "pos": "n.",
+      "meanings": [
+        "环境、背景",
+        "（小说等的）情节背景"
+      ]
+    },
+    {
+      "word": "grasp",
+      "pos": "vt./vi.",
+      "meanings": [
+        "理解、领会",
+        "抓紧"
+      ]
+    },
+    {
+      "word": "dramatic",
+      "pos": "adj.",
+      "meanings": [
+        "巨大的、突然的、急剧的",
+        "喜剧（般）的"
+      ]
+    },
+    {
+      "word": "expense",
+      "pos": "n.",
+      "meanings": [
+        "费用、花费、开销"
+      ]
+    },
+    {
+      "word": "cost an arm and a leg",
+      "pos": "phr.",
+      "meanings": [
+        "（使）花一大笔钱"
+      ]
+    },
+    {
+      "word": "tremendous",
+      "pos": "adj.",
+      "meanings": [
+        "巨大的、极大的"
+      ]
+    },
+    {
+      "word": "behave",
+      "pos": "vt./vi.",
+      "meanings": [
+        "表现",
+        "表现得体、有礼貌"
+      ]
+    },
+    {
+      "word": "surroundings",
+      "pos": "n.",
+      "meanings": [
+        "环境、周围的事物"
+      ]
+    },
+    {
+      "word": "surrounding",
+      "pos": "adj.",
+      "meanings": [
+        "周围的、附近的"
+      ]
+    },
+    {
+      "word": "mature",
+      "pos": "adj.",
+      "meanings": [
+        "成熟的"
+      ]
+    },
+    {
+      "word": "depressed",
+      "pos": "adj.",
+      "meanings": [
+        "沮丧的、意志消沉的"
+      ]
+    },
+    {
+      "word": "depress",
+      "pos": "vt.",
+      "meanings": [
+        "使沮丧、使忧愁"
+      ]
+    },
+    {
+      "word": "boom",
+      "pos": "n./vi.",
+      "meanings": [
+        "迅速发展、繁荣"
+      ]
+    },
+    {
+      "word": "strengthen",
+      "pos": "vt./vi.",
+      "meanings": [
+        "加强、增强、巩固"
+      ]
+    },
+    {
+      "word": "deny",
+      "pos": "vt.",
+      "meanings": [
+        "否认、否定",
+        "拒绝"
+      ]
+    },
+    {
+      "word": "optimistic",
+      "pos": "adj.",
+      "meanings": [
+        "乐观的"
+      ]
+    },
+    {
+      "word": "gain",
+      "pos": "n./vt.",
+      "meanings": [
+        "获得、赢得、取得",
+        "增加",
+        "好处"
+      ]
+    },
+    {
+      "word": "perspective",
+      "pos": "n.",
+      "meanings": [
+        "（思考问题的）角度、观点"
+      ]
+    },
+    {
+      "word": "competence",
+      "pos": "n.",
+      "meanings": [
+        "能力、胜任、本领"
+      ]
+    },
+    {
+      "word": "competent",
+      "pos": "adj.",
+      "meanings": [
+        "有能力的、称职的"
+      ]
+    },
+    {
+      "word": "envoy",
+      "pos": "n.",
+      "meanings": [
+        "使者、使节、代表"
+      ]
+    },
+    {
+      "word": "cooperate",
+      "pos": "vi.",
+      "meanings": [
+        "合作、协作、配合"
+      ]
+    },
+    {
+      "word": "angle",
+      "pos": "n.",
+      "meanings": [
+        "角、角度",
+        "立场"
+      ]
+    },
+    {
+      "word": "outlook",
+      "pos": "n.",
+      "meanings": [
+        "前景、可能性",
+        "观点"
+      ]
+    },
+    {
+      "word": "belt",
+      "pos": "n.",
+      "meanings": [
+        "腰带",
+        "地带"
+      ]
+    },
+    {
+      "word": "initiative",
+      "pos": "n.",
+      "meanings": [
+        "倡议、新方案"
+      ]
+    },
+    {
+      "word": "sincerely",
+      "pos": "adv.",
+      "meanings": [
+        "真诚地、诚实地"
+      ]
+    },
+    {
+      "word": "budget",
+      "pos": "n.",
+      "meanings": [
+        "预算"
+      ]
+    },
+    {
+      "word": "side with",
+      "pos": "phr.",
+      "meanings": [
+        "支持、站在……的一边"
+      ]
+    },
+    {
+      "word": "logical",
+      "pos": "adj.",
+      "meanings": [
+        "符合逻辑的、合乎情理的"
+      ]
+    },
+    {
+      "word": "as far as I know",
+      "pos": "phr.",
+      "meanings": [
+        "据我所知"
+      ]
+    },
+    {
+      "word": "as far as I am concerned",
+      "pos": "phr.",
+      "meanings": [
+        "就我而言、依我看来"
+      ]
+    },
+    {
+      "word": "in summary",
+      "pos": "phr.",
+      "meanings": [
+        "总的来说、总之"
+      ]
+    },
+    {
+      "word": "generally speaking",
+      "pos": "phr.",
+      "meanings": [
+        "一般来说"
+      ]
+    },
+    {
+      "word": "outcome",
+      "pos": "n.",
+      "meanings": [
+        "结果、效果"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "heritage",
+      "pos": "n.",
+      "meanings": [
+        "遗产（指国家或社会长期形成的历史、传统和特色）"
+      ]
+    },
+    {
+      "word": "creatively",
+      "pos": "adv.",
+      "meanings": [
+        "创造性地、有创造力地"
+      ]
+    },
+    {
+      "word": "creative",
+      "pos": "adj.",
+      "meanings": [
+        "创造性的、有创造力的、有创意的"
+      ]
+    },
+    {
+      "word": "temple",
+      "pos": "n.",
+      "meanings": [
+        "庙、寺"
+      ]
+    },
+    {
+      "word": "relic",
+      "pos": "n.",
+      "meanings": [
+        "遗物、遗迹"
+      ]
+    },
+    {
+      "word": "mount",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "山峰",
+        "爬上、骑上",
+        "爬、登上"
+      ]
+    },
+    {
+      "word": "former",
+      "pos": "adj.",
+      "meanings": [
+        "以前的",
+        "（两者中）前者的"
+      ]
+    },
+    {
+      "word": "clue",
+      "pos": "n.",
+      "meanings": [
+        "线索、提示"
+      ]
+    },
+    {
+      "word": "preserve",
+      "pos": "vt./n.",
+      "meanings": [
+        "保存、保护",
+        "维持",
+        "保护区"
+      ]
+    },
+    {
+      "word": "promote",
+      "pos": "vt.",
+      "meanings": [
+        "促进",
+        "提升",
+        "推销",
+        "晋级"
+      ]
+    },
+    {
+      "word": "cypress",
+      "pos": "n.",
+      "meanings": [
+        "柏树"
+      ]
+    },
+    {
+      "word": "app",
+      "pos": "n.",
+      "meanings": [
+        "应用程序、应用软件（application的缩略形式）"
+      ]
+    },
+    {
+      "word": "application",
+      "pos": "n.",
+      "meanings": [
+        "申请（表）",
+        "用途、运用、应用（程序）"
+      ]
+    },
+    {
+      "word": "take part in",
+      "pos": "phr.",
+      "meanings": [
+        "参与（某事）、参加（某活动）"
+      ]
+    },
+    {
+      "word": "give way to",
+      "pos": "phr.",
+      "meanings": [
+        "让步、屈服"
+      ]
+    },
+    {
+      "word": "balance",
+      "pos": "n./vt.",
+      "meanings": [
+        "平衡、均匀",
+        "使平衡"
+      ]
+    },
+    {
+      "word": "keep balance",
+      "pos": "phr.",
+      "meanings": [
+        "保持平衡"
+      ]
+    },
+    {
+      "word": "lead to",
+      "pos": "phr.",
+      "meanings": [
+        "导致"
+      ]
+    },
+    {
+      "word": "dam",
+      "pos": "n.",
+      "meanings": [
+        "水坝、拦河坝"
+      ]
+    },
+    {
+      "word": "proposal",
+      "pos": "n.",
+      "meanings": [
+        "提议、建议"
+      ]
+    },
+    {
+      "word": "make a proposal",
+      "pos": "phr.",
+      "meanings": [
+        "提出建议"
+      ]
+    },
+    {
+      "word": "protest",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "抗议",
+        "（公开）反对"
+      ]
+    },
+    {
+      "word": "likely",
+      "pos": "adj./adv.",
+      "meanings": [
+        "可能的",
+        "可能地"
+      ]
+    },
+    {
+      "word": "turn to",
+      "pos": "phr.",
+      "meanings": [
+        "向……求助"
+      ]
+    },
+    {
+      "word": "committee",
+      "pos": "n.",
+      "meanings": [
+        "委员会"
+      ]
+    },
+    {
+      "word": "establish",
+      "pos": "vt.",
+      "meanings": [
+        "建立、创立"
+      ]
+    },
+    {
+      "word": "limit",
+      "pos": "n./vt.",
+      "meanings": [
+        "限度",
+        "限制、限定"
+      ]
+    },
+    {
+      "word": "prevent",
+      "pos": "vt.",
+      "meanings": [
+        "阻止、阻碍、阻挠"
+      ]
+    },
+    {
+      "word": "prevent from",
+      "pos": "phr.",
+      "meanings": [
+        "阻止、不准"
+      ]
+    },
+    {
+      "word": "loss",
+      "pos": "n.",
+      "meanings": [
+        "丧失、损失"
+      ]
+    },
+    {
+      "word": "contribution",
+      "pos": "n.",
+      "meanings": [
+        "捐款、捐赠",
+        "贡献"
+      ]
+    },
+    {
+      "word": "contribute",
+      "pos": "vi./vt.",
+      "meanings": [
+        "捐献、捐助"
+      ]
+    },
+    {
+      "word": "department",
+      "pos": "n.",
+      "meanings": [
+        "部、司、科"
+      ]
+    },
+    {
+      "word": "fund",
+      "pos": "n.",
+      "meanings": [
+        "基金、专款"
+      ]
+    },
+    {
+      "word": "within",
+      "pos": "prep./adv.",
+      "meanings": [
+        "在（某段时间、距离或范围）之内"
+      ]
+    },
+    {
+      "word": "investigate",
+      "pos": "vi./vt.",
+      "meanings": [
+        "调查、研究"
+      ]
+    },
+    {
+      "word": "issue",
+      "pos": "n./vt.",
+      "meanings": [
+        "重要议题、争论的问题",
+        "宣布、公布"
+      ]
+    },
+    {
+      "word": "conduct",
+      "pos": "n./vt.",
+      "meanings": [
+        "行为、举止",
+        "管理方法",
+        "组织、安排",
+        "带领"
+      ]
+    },
+    {
+      "word": "document",
+      "pos": "n./vt.",
+      "meanings": [
+        "文件、公文",
+        "（计算机）文档",
+        "记录、记载（详情）"
+      ]
+    },
+    {
+      "word": "donate",
+      "pos": "vt.",
+      "meanings": [
+        "（尤指向慈善机构）捐赠、赠送",
+        "献（血）"
+      ]
+    },
+    {
+      "word": "donate...to...",
+      "pos": "phr.",
+      "meanings": [
+        "向…捐赠"
+      ]
+    },
+    {
+      "word": "disappear",
+      "pos": "vi.",
+      "meanings": [
+        "消失",
+        "灭绝、消亡"
+      ]
+    },
+    {
+      "word": "attempt",
+      "pos": "n./vt.",
+      "meanings": [
+        "企图、试图、尝试"
+      ]
+    },
+    {
+      "word": "make sure",
+      "pos": "phr.",
+      "meanings": [
+        "确保、设法保证"
+      ]
+    },
+    {
+      "word": "worthwhile",
+      "pos": "adj.",
+      "meanings": [
+        "值得做的、值得花时间的"
+      ]
+    },
+    {
+      "word": "download",
+      "pos": "vt./n.",
+      "meanings": [
+        "下载",
+        "已下载的数据资料"
+      ]
+    },
+    {
+      "word": "republic",
+      "pos": "n.",
+      "meanings": [
+        "共和国"
+      ]
+    },
+    {
+      "word": "professional",
+      "pos": "adj./n.",
+      "meanings": [
+        "专业的、职业的",
+        "专业人员、职业选手"
+      ]
+    },
+    {
+      "word": "archaeologist",
+      "pos": "n.",
+      "meanings": [
+        "考古学家"
+      ]
+    },
+    {
+      "word": "entrance",
+      "pos": "n.",
+      "meanings": [
+        "入口",
+        "进入"
+      ]
+    },
+    {
+      "word": "pyramid",
+      "pos": "n.",
+      "meanings": [
+        "（古埃及的）金字塔",
+        "棱锥体"
+      ]
+    },
+    {
+      "word": "process",
+      "pos": "n./vt.",
+      "meanings": [
+        "过程、进程",
+        "步骤",
+        "处理、加工"
+      ]
+    },
+    {
+      "word": "overseas",
+      "pos": "adj./adv.",
+      "meanings": [
+        "海外的",
+        "在海外"
+      ]
+    },
+    {
+      "word": "exit",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "出口、通道",
+        "出去、离去"
+      ]
+    },
+    {
+      "word": "sheet",
+      "pos": "n.",
+      "meanings": [
+        "一张（纸）",
+        "床单、被单"
+      ]
+    },
+    {
+      "word": "parade",
+      "pos": "n./vi.",
+      "meanings": [
+        "游行",
+        "检阅",
+        "游行庆祝、游行示威"
+      ]
+    },
+    {
+      "word": "mirror",
+      "pos": "n.",
+      "meanings": [
+        "镜子"
+      ]
+    },
+    {
+      "word": "roof",
+      "pos": "n.",
+      "meanings": [
+        "顶部、屋顶"
+      ]
+    },
+    {
+      "word": "chiwen",
+      "pos": "n.",
+      "meanings": [
+        "鸱吻"
+      ]
+    },
+    {
+      "word": "dragon",
+      "pos": "n.",
+      "meanings": [
+        "龙"
+      ]
+    },
+    {
+      "word": "forgive",
+      "pos": "vt./vi.",
+      "meanings": [
+        "原谅、宽恕",
+        "对不起、请原谅"
+      ]
+    },
+    {
+      "word": "digital",
+      "pos": "adj.",
+      "meanings": [
+        "数码的、数字显示的"
+      ]
+    },
+    {
+      "word": "image",
+      "pos": "n.",
+      "meanings": [
+        "形象、印象"
+      ]
+    },
+    {
+      "word": "cave",
+      "pos": "n.",
+      "meanings": [
+        "山洞、洞穴"
+      ]
+    },
+    {
+      "word": "throughout",
+      "pos": "prep.",
+      "meanings": [
+        "各处、遍及",
+        "自始至终"
+      ]
+    },
+    {
+      "word": "quality",
+      "pos": "n./adj.",
+      "meanings": [
+        "质量、品质",
+        "素质",
+        "特征",
+        "优质的、高质量的"
+      ]
+    },
+    {
+      "word": "all over the world",
+      "pos": "phr.",
+      "meanings": [
+        "在世界各地"
+      ]
+    },
+    {
+      "word": "tradition",
+      "pos": "n.",
+      "meanings": [
+        "传统、传统的信仰或风俗"
+      ]
+    },
+    {
+      "word": "further",
+      "pos": "adv.",
+      "meanings": [
+        "更远",
+        "进一步"
+      ]
+    },
+    {
+      "word": "historic",
+      "pos": "adj.",
+      "meanings": [
+        "历史上著名（或重要）的",
+        "有史时期的"
+      ]
+    },
+    {
+      "word": "opinion",
+      "pos": "n.",
+      "meanings": [
+        "意见、想法、看法"
+      ]
+    },
+    {
+      "word": "quote",
+      "pos": "vt.",
+      "meanings": [
+        "引用"
+      ]
+    },
+    {
+      "word": "paraphrase",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "（用更容易理解的文字）解释"
+      ]
+    },
+    {
+      "word": "comparison",
+      "pos": "n.",
+      "meanings": [
+        "比较、相比"
+      ]
+    },
+    {
+      "word": "contrast",
+      "pos": "n./vt.",
+      "meanings": [
+        "对比、对照"
+      ]
+    },
+    {
+      "word": "identify",
+      "pos": "vt.",
+      "meanings": [
+        "确认",
+        "认出",
+        "找到"
+      ]
+    },
+    {
+      "word": "forever",
+      "pos": "adv.",
+      "meanings": [
+        "永远、长久地"
+      ]
+    }
+  ]
+}

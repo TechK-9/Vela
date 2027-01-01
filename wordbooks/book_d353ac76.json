@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "airline",
+      "pos": "n.",
+      "meanings": [
+        "航空公司"
+      ]
+    },
+    {
+      "word": "bay",
+      "pos": "n.",
+      "meanings": [
+        "（海或湖的）湾"
+      ]
+    },
+    {
+      "word": "craft",
+      "pos": "n.",
+      "meanings": [
+        "手艺、工艺、技艺"
+      ]
+    },
+    {
+      "word": "antique",
+      "pos": "n./adj.",
+      "meanings": [
+        "古物、古董",
+        "古老的、古董的"
+      ]
+    },
+    {
+      "word": "pleasant",
+      "pos": "adj.",
+      "meanings": [
+        "令人愉快的",
+        "友好的"
+      ]
+    },
+    {
+      "word": "arise",
+      "pos": "vi.",
+      "meanings": [
+        "起身",
+        "出现",
+        "由……引起"
+      ]
+    },
+    {
+      "word": "massive",
+      "pos": "adj.",
+      "meanings": [
+        "巨大的",
+        "非常严重的"
+      ]
+    },
+    {
+      "word": "literally",
+      "pos": "adv.",
+      "meanings": [
+        "字面上",
+        "真正地"
+      ]
+    },
+    {
+      "word": "breath",
+      "pos": "n.",
+      "meanings": [
+        "呼吸的空气"
+      ]
+    },
+    {
+      "word": "take one's breath away",
+      "pos": "phr.",
+      "meanings": [
+        "令人惊叹"
+      ]
+    },
+    {
+      "word": "bound",
+      "pos": "adj.",
+      "meanings": [
+        "准备前往（某地）",
+        "一定会"
+      ]
+    },
+    {
+      "word": "scenery",
+      "pos": "n.",
+      "meanings": [
+        "风景、景色"
+      ]
+    },
+    {
+      "word": "awesome",
+      "pos": "adj.",
+      "meanings": [
+        "令人惊叹的",
+        "可怕的",
+        "很好的"
+      ]
+    },
+    {
+      "word": "spectacular",
+      "pos": "n./adj.",
+      "meanings": [
+        "壮观的、壮丽的、惊人的",
+        "壮丽的场面、精彩的表演"
+      ]
+    },
+    {
+      "word": "peak",
+      "pos": "n.",
+      "meanings": [
+        "顶峰、山峰",
+        "尖形"
+      ]
+    },
+    {
+      "word": "highlight",
+      "pos": "n./vt.",
+      "meanings": [
+        "最好或最精彩的部分",
+        "突出、强调、使醒目"
+      ]
+    },
+    {
+      "word": "goat",
+      "pos": "n.",
+      "meanings": [
+        "山羊"
+      ]
+    },
+    {
+      "word": "grizzly bear",
+      "pos": "n.",
+      "meanings": [
+        "灰熊"
+      ]
+    },
+    {
+      "word": "drill",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "钻（孔）、打（眼）",
+        "钻（头）",
+        "训练、演习"
+      ]
+    },
+    {
+      "word": "freezing",
+      "pos": "adj.",
+      "meanings": [
+        "极冷的、冰冻的"
+      ]
+    },
+    {
+      "word": "freezing cold",
+      "pos": "phr.",
+      "meanings": [
+        "极冷的、冻僵的"
+      ]
+    },
+    {
+      "word": "freeze",
+      "pos": "vt./vi.",
+      "meanings": [
+        "结冰、（使）冻住"
+      ]
+    },
+    {
+      "word": "mall",
+      "pos": "n.",
+      "meanings": [
+        "购物商场、购物广场"
+      ]
+    },
+    {
+      "word": "prairie",
+      "pos": "n.",
+      "meanings": [
+        "北美草原"
+      ]
+    },
+    {
+      "word": "anticipate",
+      "pos": "vt.",
+      "meanings": [
+        "预料、预见",
+        "期望"
+      ]
+    },
+    {
+      "word": "bunch",
+      "pos": "n.",
+      "meanings": [
+        "束、串、捆"
+      ]
+    },
+    {
+      "word": "a bunch of",
+      "pos": "phr.",
+      "meanings": [
+        "一束、一串、一群",
+        "大量"
+      ]
+    },
+    {
+      "word": "thunder",
+      "pos": "n./vi.",
+      "meanings": [
+        "打雷、轰隆隆地响",
+        "轰隆隆地快速移动",
+        "雷声、轰隆声"
+      ]
+    },
+    {
+      "word": "frost",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "霜",
+        "严寒天气、霜冻",
+        "使蒙上霜、结霜"
+      ]
+    },
+    {
+      "word": "curtain",
+      "pos": "n.",
+      "meanings": [
+        "窗帘"
+      ]
+    },
+    {
+      "word": "border",
+      "pos": "n.",
+      "meanings": [
+        "国界",
+        "边界（地区）"
+      ]
+    },
+    {
+      "word": "duration",
+      "pos": "n.",
+      "meanings": [
+        "持续时间、期间"
+      ]
+    },
+    {
+      "word": "harbour",
+      "pos": "n.",
+      "meanings": [
+        "（海）港、港口"
+      ]
+    },
+    {
+      "word": "enrol",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）加入",
+        "注册、登记"
+      ]
+    },
+    {
+      "word": "quarry",
+      "pos": "n.",
+      "meanings": [
+        "采石场"
+      ]
+    },
+    {
+      "word": "idiom",
+      "pos": "n.",
+      "meanings": [
+        "习语、成语"
+      ]
+    },
+    {
+      "word": "contrary",
+      "pos": "n./adj.",
+      "meanings": [
+        "相反的、相对立的",
+        "相反的事实（或事情）"
+      ]
+    },
+    {
+      "word": "contrary to",
+      "pos": "phr.",
+      "meanings": [
+        "相反的、相对立的"
+      ]
+    },
+    {
+      "word": "anyhow",
+      "pos": "adv.",
+      "meanings": [
+        "（结束交谈或转移话题时）不过、反正"
+      ]
+    },
+    {
+      "word": "alongside",
+      "pos": "adv./prep.",
+      "meanings": [
+        "在……旁边、在旁边",
+        "与……一起"
+      ]
+    },
+    {
+      "word": "proceed",
+      "pos": "vi.",
+      "meanings": [
+        "行进",
+        "继续做"
+      ]
+    },
+    {
+      "word": "proceed to",
+      "pos": "phr.",
+      "meanings": [
+        "进而做（参加）"
+      ]
+    },
+    {
+      "word": "shore",
+      "pos": "n.",
+      "meanings": [
+        "岸、滨"
+      ]
+    },
+    {
+      "word": "astonish",
+      "pos": "vt.",
+      "meanings": [
+        "使十分惊讶、使吃惊"
+      ]
+    },
+    {
+      "word": "misty",
+      "pos": "adj.",
+      "meanings": [
+        "多雾的",
+        "模糊的"
+      ]
+    },
+    {
+      "word": "mist",
+      "pos": "n.",
+      "meanings": [
+        "薄雾、水汽"
+      ]
+    },
+    {
+      "word": "steel",
+      "pos": "n.",
+      "meanings": [
+        "钢",
+        "钢铁工业"
+      ]
+    },
+    {
+      "word": "dusk",
+      "pos": "n.",
+      "meanings": [
+        "黄昏、傍晚"
+      ]
+    },
+    {
+      "word": "advertisement",
+      "pos": "n.",
+      "meanings": [
+        "广告",
+        "启示"
+      ]
+    },
+    {
+      "word": "accent",
+      "pos": "n.",
+      "meanings": [
+        "口音"
+      ]
+    },
+    {
+      "word": "photographer",
+      "pos": "n.",
+      "meanings": [
+        "摄影师、拍照者"
+      ]
+    },
+    {
+      "word": "owe",
+      "pos": "vt.",
+      "meanings": [
+        "欠（账、债、情等）"
+      ]
+    },
+    {
+      "word": "owe to",
+      "pos": "phr.",
+      "meanings": [
+        "欠（某人的情）",
+        "把……归功于某人"
+      ]
+    },
+    {
+      "word": "toast",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "烤面包片、吐司",
+        "干杯、为……干杯",
+        "烤（尤指面包）"
+      ]
+    },
+    {
+      "word": "cobblestone",
+      "pos": "adj.",
+      "meanings": [
+        "铺有鹅卵石的"
+      ]
+    },
+    {
+      "word": "coherent",
+      "pos": "adj.",
+      "meanings": [
+        "有条理的、清楚易懂的"
+      ]
+    }
+  ]
+}

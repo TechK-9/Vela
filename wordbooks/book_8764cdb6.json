@@ -1,0 +1,636 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "technically",
+      "pos": "adv.",
+      "meanings": [
+        "在技术、工艺或技艺方面，以专门的方式",
+        "严格来说，按照事实、法律或规则的严格意义（常作句首或插入语）",
+        "按专业术语，以专门名称（常与 known、called 等搭配）"
+      ]
+    },
+    {
+      "word": "technician",
+      "pos": "n.",
+      "meanings": [
+        "技师，技术人员",
+        "（体育、艺术等方面）技巧精湛者，精于技巧者"
+      ]
+    },
+    {
+      "word": "technocrat",
+      "pos": "n.",
+      "meanings": [
+        "技术统治论者",
+        "专家政治论者",
+        "技术统治"
+      ]
+    },
+    {
+      "word": "technological",
+      "pos": "adj.",
+      "meanings": [
+        "技术的，科技的，工艺的"
+      ]
+    },
+    {
+      "word": "technology",
+      "pos": "n.",
+      "meanings": [
+        "科技，技术",
+        "技术设备，先进机器",
+        "技术学，工艺学"
+      ]
+    },
+    {
+      "word": "organism",
+      "pos": "n.",
+      "meanings": [
+        "生物，有机体，（尤指）微生物",
+        "有机组织，有机体系"
+      ]
+    },
+    {
+      "word": "organization",
+      "pos": "n.",
+      "meanings": [
+        "组织，机构",
+        "组织工作，筹备工作",
+        "编排，配置，结构"
+      ]
+    },
+    {
+      "word": "organize",
+      "pos": "vi.",
+      "meanings": [
+        "组织，筹备",
+        "设法提供",
+        "（按某一体系）整理，安排"
+      ]
+    },
+    {
+      "word": "radiance",
+      "pos": "n.",
+      "meanings": [
+        "光辉，光芒，发光",
+        "容光焕发",
+        "（物理）辐射亮度"
+      ]
+    },
+    {
+      "word": "radiant",
+      "pos": "adj.",
+      "meanings": [
+        "容光焕发的，喜悦的",
+        "明亮的，灿烂的",
+        "（热、能量）辐射的"
+      ]
+    },
+    {
+      "word": "radiate",
+      "pos": "adj.",
+      "meanings": [
+        "（使品质或情感）显出，流露",
+        "辐射，发射",
+        "自中心辐射出，向周围伸展"
+      ]
+    },
+    {
+      "word": "radiating",
+      "pos": "adj.",
+      "meanings": [
+        "radiate 的现在分词：发射（光、热等能量），辐射",
+        "流露（情感或品质），显现",
+        "呈辐射状发出，从中心向四周伸展"
+      ]
+    },
+    {
+      "word": "radiator",
+      "pos": "n.",
+      "meanings": [
+        "暖气片，散热器",
+        "（暖气片型）燃油炉，电热器",
+        "（车辆或飞机发动机的）冷却器，水箱"
+      ]
+    },
+    {
+      "word": "radioactive",
+      "pos": "adj.",
+      "meanings": [
+        "放射性的，有辐射的"
+      ]
+    },
+    {
+      "word": "acidify",
+      "pos": "vi.",
+      "meanings": [
+        "酸化，变酸",
+        "使……酸化，使……成酸"
+      ]
+    },
+    {
+      "word": "acidity",
+      "pos": "n.",
+      "meanings": [
+        "酸度",
+        "（言辞的）尖酸",
+        "酸性"
+      ]
+    },
+    {
+      "word": "millimetre",
+      "pos": "n.",
+      "meanings": [
+        "毫米，即千分之一米（英式拼写",
+        "美式拼作 millimeter",
+        "常缩写为 mm）"
+      ]
+    },
+    {
+      "word": "layered",
+      "pos": "adj.",
+      "meanings": [
+        "分层的，层状的，成层的",
+        "分层堆积",
+        "用压条法培植（layer 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "electrician",
+      "pos": "n.",
+      "meanings": [
+        "电工，电气技师"
+      ]
+    },
+    {
+      "word": "electrification",
+      "pos": "n.",
+      "meanings": [
+        "电气化",
+        "（物理学）起电，带电，充电"
+      ]
+    },
+    {
+      "word": "electrify",
+      "pos": "vt.",
+      "meanings": [
+        "使电气化",
+        "使激动，使振奋，使震惊",
+        "使带电，使充电，使通电"
+      ]
+    },
+    {
+      "word": "victimize",
+      "pos": "vt.",
+      "meanings": [
+        "使受害，迫害"
+      ]
+    },
+    {
+      "word": "swelled",
+      "pos": "adj.",
+      "meanings": [
+        "膨胀",
+        "隆起",
+        "增大（swell 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "swelling",
+      "pos": "n.",
+      "meanings": [
+        "肿块，肿胀处",
+        "膨胀，肿胀",
+        "自然突出部分"
+      ]
+    },
+    {
+      "word": "nervous",
+      "pos": "adj.",
+      "meanings": [
+        "神经紧张的，担忧的",
+        "神经质的，神经过敏的",
+        "神经的，神经系统的"
+      ]
+    },
+    {
+      "word": "fabricate",
+      "pos": "vt.",
+      "meanings": [
+        "制造，生产",
+        "捏造，编造",
+        "组装，装配"
+      ]
+    },
+    {
+      "word": "fabricated",
+      "pos": "adj.",
+      "meanings": [
+        "编造，捏造（fabricate 的过去式及过去分词）",
+        "制造，建造，装配（fabricate 的过去式及过去分词）",
+        "虚构的，捏造的，伪造的"
+      ]
+    },
+    {
+      "word": "fabrication",
+      "pos": "n.",
+      "meanings": [
+        "捏造的故事，虚构的信息",
+        "制造，生产",
+        "组装，装配"
+      ]
+    },
+    {
+      "word": "eased",
+      "pos": "adj.",
+      "meanings": [
+        "减轻的，缓解的",
+        "放松的",
+        "ease 的过去式和过去分词：（使）减轻，缓解"
+      ]
+    },
+    {
+      "word": "easing",
+      "pos": "n.",
+      "meanings": [
+        "减轻，缓解",
+        "放宽",
+        "（金融）宽松，货币宽松"
+      ]
+    },
+    {
+      "word": "easy",
+      "pos": "adj.",
+      "meanings": [
+        "容易的，不费力的",
+        "舒适的，自如的",
+        "随和的"
+      ]
+    },
+    {
+      "word": "wrapped",
+      "pos": "adj.",
+      "meanings": [
+        "极高兴的，极兴奋的",
+        "有包装的",
+        "包，裹，包装"
+      ]
+    },
+    {
+      "word": "wrapping",
+      "pos": "n.",
+      "meanings": [
+        "包装纸，包装材料",
+        "包，裹",
+        "用……缠绕（或围紧）"
+      ]
+    },
+    {
+      "word": "bathe",
+      "pos": "n.",
+      "meanings": [
+        "洗澡，给（某人）洗澡",
+        "游泳，嬉水",
+        "用水清洗（尤指身体部位）"
+      ]
+    },
+    {
+      "word": "bathing",
+      "pos": "n.",
+      "meanings": [
+        "沐浴，洗澡",
+        "游泳",
+        "洗海水澡"
+      ]
+    },
+    {
+      "word": "bathroom",
+      "pos": "n.",
+      "meanings": [
+        "浴室，盥洗室",
+        "卫生间，厕所",
+        "（尤指成套出售的）浴室用具"
+      ]
+    },
+    {
+      "word": "slippage",
+      "pos": "n.",
+      "meanings": [
+        "滑动，滑移（物体未能保持在原来位置而发生的移动）",
+        "下降，下滑，退步（水准、价值、业绩等未达到预期而降低）",
+        "（机械）打滑，滑转（传动件滑动造成的动力损失）"
+      ]
+    },
+    {
+      "word": "slipping",
+      "pos": "adj.",
+      "meanings": [
+        "滑动",
+        "滑倒",
+        "下降（slip 的现在分词）"
+      ]
+    },
+    {
+      "word": "elder",
+      "pos": "adj.",
+      "meanings": [
+        "年龄较大的",
+        "资格老的",
+        "长者，长辈"
+      ]
+    },
+    {
+      "word": "operant",
+      "pos": "adj.",
+      "meanings": [
+        "（较正式）有效的，起作用的，产生效果的",
+        "操作的",
+        "（心理学）操作性的"
+      ]
+    },
+    {
+      "word": "operate",
+      "pos": "vi.",
+      "meanings": [
+        "操纵，操作（机器或设备）",
+        "（机器等）运转，运行",
+        "管理，经营（企业、部门等）"
+      ]
+    },
+    {
+      "word": "ambulate",
+      "pos": "vi.",
+      "meanings": [
+        "（正式或医学）步行，走动，移动"
+      ]
+    },
+    {
+      "word": "delayed",
+      "pos": "adj.",
+      "meanings": [
+        "延误的，延迟的",
+        "（使）延误，（使）延期",
+        "使耽搁，使迟到"
+      ]
+    },
+    {
+      "word": "needled",
+      "pos": "adj.",
+      "meanings": [
+        "针刺的",
+        "用针缝",
+        "穿行（needle 的过去分词）"
+      ]
+    },
+    {
+      "word": "drowned",
+      "pos": "adj.",
+      "meanings": [
+        "淹死的",
+        "淹死",
+        "（使）淹死"
+      ]
+    },
+    {
+      "word": "blood",
+      "pos": "n.",
+      "meanings": [
+        "血，血液",
+        "出身，血统",
+        "成员，人员"
+      ]
+    },
+    {
+      "word": "blooded",
+      "pos": "adj.",
+      "meanings": [
+        "血统优良的，良种的（多指马、牛等牲畜）",
+        "（构成复合词）有…血的，有…性情或气质的"
+      ]
+    },
+    {
+      "word": "bloody",
+      "pos": "adj.",
+      "meanings": [
+        "流血的，沾满血的",
+        "血腥的，残酷的",
+        "该死的，讨厌的"
+      ]
+    },
+    {
+      "word": "screaming",
+      "pos": "adj.",
+      "meanings": [
+        "尖叫的，尖声的",
+        "使人惊叹的，极其醒目的",
+        "使人捧腹大笑的，极其滑稽可笑的"
+      ]
+    },
+    {
+      "word": "fellowship",
+      "pos": "n.",
+      "meanings": [
+        "交情，友谊",
+        "（有相似爱好的）团体，协会，联谊会",
+        "（高等院校的）研究员"
+      ]
+    },
+    {
+      "word": "dine",
+      "pos": "vi.",
+      "meanings": [
+        "进餐，吃饭",
+        "宴请",
+        "【名】 （Dine）（英）戴恩，（意、葡）迪内，（法）迪纳（人名）"
+      ]
+    },
+    {
+      "word": "dining",
+      "pos": "n.",
+      "meanings": [
+        "吃饭，进餐（常作定语构成 dining room、dining table 等就餐相关复合词）",
+        "进餐，吃饭（dine 的现在分词，用于进行时或动名词结构）"
+      ]
+    },
+    {
+      "word": "choked",
+      "pos": "adj.",
+      "meanings": [
+        "堵塞的，阻塞的",
+        "哽咽的，（声音）因激动或害怕而发不出的",
+        "（英，非正式）生气的，恼怒的，失望的"
+      ]
+    },
+    {
+      "word": "choking",
+      "pos": "adj.",
+      "meanings": [
+        "令人窒息的，透不过气的",
+        "哽咽的（指声音等因激动而发堵）",
+        "choke 的现在分词：使窒息，使哽噎"
+      ]
+    },
+    {
+      "word": "desperately",
+      "pos": "adv.",
+      "meanings": [
+        "绝望地，拼命地，不顾一切地",
+        "非常，极其"
+      ]
+    },
+    {
+      "word": "practicable",
+      "pos": "adj.",
+      "meanings": [
+        "可行的，行得通的",
+        "适用的，有用的"
+      ]
+    },
+    {
+      "word": "practicality",
+      "pos": "n.",
+      "meanings": [
+        "实用性，可行性",
+        "务实，实事求是",
+        "实例，实际情况（practicalities）"
+      ]
+    },
+    {
+      "word": "practically",
+      "pos": "adv.",
+      "meanings": [
+        "几乎，差不多",
+        "实事求是地，实际地"
+      ]
+    },
+    {
+      "word": "practice",
+      "pos": "n.",
+      "meanings": [
+        "实践，实际操作",
+        "通常的做法，惯例",
+        "练习"
+      ]
+    },
+    {
+      "word": "obstruct",
+      "pos": "vi.",
+      "meanings": [
+        "堵塞，阻塞（洞口、通道、道路等）",
+        "遮住，挡住（视线）",
+        "阻碍，妨碍"
+      ]
+    },
+    {
+      "word": "tighten",
+      "pos": "vi.",
+      "meanings": [
+        "（使）变紧，（使）紧固",
+        "旋紧，拧紧",
+        "抓紧，攥紧"
+      ]
+    },
+    {
+      "word": "motif",
+      "pos": "n.",
+      "meanings": [
+        "主题，主旨，意念（文学、艺术作品中反复出现的母题）",
+        "图形，图案，花纹（用作装饰或艺术图案组成部分的反复出现的式样）",
+        "音乐动机，音型（构成乐曲主题的短小旋律或节奏片段）"
+      ]
+    },
+    {
+      "word": "motile",
+      "pos": "adj.",
+      "meanings": [
+        "（生理）能动的，能自主运动的",
+        "（心理学）运动型者，即以自身运动感觉或动作表象为主要心理表象的人"
+      ]
+    },
+    {
+      "word": "motility",
+      "pos": "n.",
+      "meanings": [
+        "运动性，能动性，自动力",
+        "（医学）运动，动力（尤指胃肠蠕动）"
+      ]
+    },
+    {
+      "word": "motionless",
+      "pos": "adj.",
+      "meanings": [
+        "静止的，不运动的，一动不动的"
+      ]
+    },
+    {
+      "word": "just",
+      "pos": "adv.",
+      "meanings": [
+        "正好，恰好",
+        "正当……时",
+        "不少于，同样"
+      ]
+    },
+    {
+      "word": "justifiable",
+      "pos": "adj.",
+      "meanings": [
+        "情有可原的，无可非议的"
+      ]
+    },
+    {
+      "word": "justification",
+      "pos": "n.",
+      "meanings": [
+        "正当理由，合理解释",
+        "证明为正当，辩护",
+        "齐行，整版"
+      ]
+    },
+    {
+      "word": "justified",
+      "pos": "adj.",
+      "meanings": [
+        "有正当理由的，有合理解释的",
+        "（页面文字）右侧/左侧对齐的",
+        "（在上帝的眼中）称义的，使有义的"
+      ]
+    },
+    {
+      "word": "manually",
+      "pos": "adv.",
+      "meanings": [
+        "手动地",
+        "用手"
+      ]
+    },
+    {
+      "word": "fog",
+      "pos": "n.",
+      "meanings": [
+        "雾",
+        "烟雾，尘雾",
+        "困惑，迷惘"
+      ]
+    },
+    {
+      "word": "fogged",
+      "pos": "adj.",
+      "meanings": [
+        "被雾或水汽遮蔽而模糊不清的，雾蒙蒙的",
+        "（摄影）有灰雾的，已跑光的",
+        "（用于 be fogged in）被浓雾封锁的，因大雾受阻的"
+      ]
+    },
+    {
+      "word": "member",
+      "pos": "n.",
+      "meanings": [
+        "成员，一分子",
+        "会员",
+        "议员"
+      ]
+    }
+  ]
+}

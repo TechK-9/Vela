@@ -1,0 +1,877 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "severely",
+      "pos": "adv.",
+      "meanings": [
+        "非常严重地",
+        "严厉地，严肃地",
+        "朴素地，朴实无华地"
+      ]
+    },
+    {
+      "word": "severity",
+      "pos": "n.",
+      "meanings": [
+        "严重，严重性",
+        "严肃，严厉（的态度）",
+        "严厉（的程度）"
+      ]
+    },
+    {
+      "word": "dehydrate",
+      "pos": "vt.",
+      "meanings": [
+        "使脱水",
+        "使极其口渴",
+        "使丧失力量和兴趣等"
+      ]
+    },
+    {
+      "word": "dehydrated",
+      "pos": "adj.",
+      "meanings": [
+        "脱水的，缺水的",
+        "干燥的",
+        "dehydrate 的过去式和过去分词"
+      ]
+    },
+    {
+      "word": "frustrate",
+      "pos": "adj.",
+      "meanings": [
+        "使懊恼，使沮丧",
+        "挫败，阻挠",
+        "受挫"
+      ]
+    },
+    {
+      "word": "frustration",
+      "pos": "n.",
+      "meanings": [
+        "懊恼，沮丧",
+        "受阻，挫败",
+        "令人懊丧（或懊恼、沮丧）的事物"
+      ]
+    },
+    {
+      "word": "contradict",
+      "pos": "vi.",
+      "meanings": [
+        "反驳，否认",
+        "相抵触，相矛盾",
+        "发生矛盾"
+      ]
+    },
+    {
+      "word": "contradiction",
+      "pos": "n.",
+      "meanings": [
+        "矛盾，不一致",
+        "反驳，驳斥"
+      ]
+    },
+    {
+      "word": "infected",
+      "pos": "adj.",
+      "meanings": [
+        "（人或动物、身体部位、伤口等）受感染的，被传染的",
+        "（食品、水等）受细菌污染的",
+        "（计算机、磁盘等）受病毒感染的"
+      ]
+    },
+    {
+      "word": "infectious",
+      "pos": "adj.",
+      "meanings": [
+        "传染的，传染性的",
+        "有感染力的，有影响力的"
+      ]
+    },
+    {
+      "word": "subscriber",
+      "pos": "n.",
+      "meanings": [
+        "订购者，订阅人，订户",
+        "消费者，用户",
+        "（慈善机构、活动的）定期捐款者，定期捐助者"
+      ]
+    },
+    {
+      "word": "subscription",
+      "pos": "n.",
+      "meanings": [
+        "（杂志等的）订阅费，（服务的）用户费",
+        "订阅，订购",
+        "（组织或俱乐部的）会费，捐赠款"
+      ]
+    },
+    {
+      "word": "multiplicative",
+      "pos": "adj.",
+      "meanings": [
+        "（数学）乘法的",
+        "增加的",
+        "（语法）倍数词"
+      ]
+    },
+    {
+      "word": "multiplicity",
+      "pos": "n.",
+      "meanings": [
+        "多样性，多种多样",
+        "大量，许多（a multiplicity of）",
+        "（数学）重数"
+      ]
+    },
+    {
+      "word": "multiply",
+      "pos": "adj.",
+      "meanings": [
+        "大大增加，倍增",
+        "乘，乘以",
+        "繁殖，滋生"
+      ]
+    },
+    {
+      "word": "suspected",
+      "pos": "adj.",
+      "meanings": [
+        "有嫌疑的，涉嫌的，疑似的",
+        "怀疑",
+        "疑有，察觉"
+      ]
+    },
+    {
+      "word": "blamed",
+      "pos": "adj.",
+      "meanings": [
+        "blame 的过去式和过去分词：责备，谴责",
+        "归咎于",
+        "混蛋的，该死的（damned 的委婉说法，非正式）"
+      ]
+    },
+    {
+      "word": "blameless",
+      "pos": "adj.",
+      "meanings": [
+        "清白的，无可责备的，无过失的"
+      ]
+    },
+    {
+      "word": "blameworthy",
+      "pos": "adj.",
+      "meanings": [
+        "应受谴责的，该受责备的"
+      ]
+    },
+    {
+      "word": "handled",
+      "pos": "adj.",
+      "meanings": [
+        "有把手的，有把柄的",
+        "处理，应付",
+        "操作，使用，控制（设备、工具、车辆等）"
+      ]
+    },
+    {
+      "word": "handling",
+      "pos": "n.",
+      "meanings": [
+        "处理，应对，对待",
+        "（货物、物料等的）搬运，装卸，操作",
+        "（车辆、机械等的）操纵性能，操控性"
+      ]
+    },
+    {
+      "word": "linkage",
+      "pos": "n.",
+      "meanings": [
+        "联系",
+        "（国与国之间达成的）互换约定",
+        "连接，接合"
+      ]
+    },
+    {
+      "word": "linked",
+      "pos": "adj.",
+      "meanings": [
+        "link 的过去式和过去分词：连接，把……连接起来",
+        "使相联系，与……相关联，与……挂钩（常用于 be linked to/with）",
+        "说明（两者间）有联系，认为……与……有关"
+      ]
+    },
+    {
+      "word": "purified",
+      "pos": "adj.",
+      "meanings": [
+        "使纯净（去除杂质），提纯，精炼（purify 的过去式和过去分词）",
+        "净化（心灵）",
+        "净化的，纯净的，提纯的"
+      ]
+    },
+    {
+      "word": "purify",
+      "pos": "vi.",
+      "meanings": [
+        "使（某物）洁净，净化",
+        "变纯净",
+        "洗涤（思想），净化（心灵）"
+      ]
+    },
+    {
+      "word": "purifying",
+      "pos": "n.",
+      "meanings": [
+        "净化，精制，提纯",
+        "使纯净，净化，精炼（purify 的 ing 形式）",
+        "净化的，起净化作用的，使纯净的"
+      ]
+    },
+    {
+      "word": "purity",
+      "pos": "n.",
+      "meanings": [
+        "洁净，纯净",
+        "纯洁，清白",
+        "（声音、文章、音乐等的）清晰"
+      ]
+    },
+    {
+      "word": "substantially",
+      "pos": "adv.",
+      "meanings": [
+        "大量地，可观地",
+        "大体上，基本上",
+        "很坚固地"
+      ]
+    },
+    {
+      "word": "substantiated",
+      "pos": "adj.",
+      "meanings": [
+        "证明，证实",
+        "使具体化（substantiate 的过去式和过去分词）",
+        "经证实的"
+      ]
+    },
+    {
+      "word": "substantive",
+      "pos": "adj.",
+      "meanings": [
+        "有实质的，实质性的",
+        "重要的，重大的",
+        "大量的，可观的"
+      ]
+    },
+    {
+      "word": "decreasing",
+      "pos": "adj.",
+      "meanings": [
+        "逐渐减少的，递减的",
+        "（使）减少，（使）降低（decrease 的现在分词）"
+      ]
+    },
+    {
+      "word": "statistical",
+      "pos": "adj.",
+      "meanings": [
+        "统计的，统计学的"
+      ]
+    },
+    {
+      "word": "statistically",
+      "pos": "adv.",
+      "meanings": [
+        "在统计上，从统计学角度看，统计地"
+      ]
+    },
+    {
+      "word": "statistician",
+      "pos": "n.",
+      "meanings": [
+        "统计学家",
+        "统计员"
+      ]
+    },
+    {
+      "word": "statistics",
+      "pos": "n.",
+      "meanings": [
+        "统计学",
+        "统计数字（statistic 的复数形式）"
+      ]
+    },
+    {
+      "word": "transformation",
+      "pos": "n.",
+      "meanings": [
+        "（彻底或重大的）改观，变化，转变",
+        "（用于南非）民主改革",
+        "舞台场景的突变"
+      ]
+    },
+    {
+      "word": "transformer",
+      "pos": "n.",
+      "meanings": [
+        "变压器",
+        "促使改变的人（或物）",
+        "（计算机）转换器"
+      ]
+    },
+    {
+      "word": "epidemic",
+      "pos": "n.",
+      "meanings": [
+        "流行病，传染病",
+        "（迅速的）盛行，蔓延",
+        "盛行的，泛滥的"
+      ]
+    },
+    {
+      "word": "epidemiologist",
+      "pos": "n.",
+      "meanings": [
+        "研究疾病在人群中的分布、传播与控制的医学科学家，流行病学家"
+      ]
+    },
+    {
+      "word": "microscopic",
+      "pos": "adj.",
+      "meanings": [
+        "极小的，微小的",
+        "显微镜的，用显微镜的",
+        "非常仔细的，一丝不苟的"
+      ]
+    },
+    {
+      "word": "think",
+      "pos": "adj.",
+      "meanings": [
+        "认为，以为",
+        "明白（用于问句表气愤、吃惊）",
+        "觉得"
+      ]
+    },
+    {
+      "word": "thinker",
+      "pos": "n.",
+      "meanings": [
+        "思想家",
+        "思考者，思想者"
+      ]
+    },
+    {
+      "word": "thought",
+      "pos": "n.",
+      "meanings": [
+        "想法，看法，主意",
+        "考虑，深思",
+        "关心，顾虑"
+      ]
+    },
+    {
+      "word": "thoughtful",
+      "pos": "adj.",
+      "meanings": [
+        "体贴入微的，考虑周到的",
+        "沉思的，思考的",
+        "缜密思考过的，深思熟虑的"
+      ]
+    },
+    {
+      "word": "find",
+      "pos": "n.",
+      "meanings": [
+        "找到，找回",
+        "发现，发觉",
+        "（经过研究）找出，查明"
+      ]
+    },
+    {
+      "word": "initially",
+      "pos": "adv.",
+      "meanings": [
+        "开始，最初"
+      ]
+    },
+    {
+      "word": "vaccinate",
+      "pos": "n.",
+      "meanings": [
+        "给……接种疫苗",
+        "接种疫苗"
+      ]
+    },
+    {
+      "word": "vaccination",
+      "pos": "n.",
+      "meanings": [
+        "接种疫苗，种痘"
+      ]
+    },
+    {
+      "word": "solidarity",
+      "pos": "n.",
+      "meanings": [
+        "团结一致",
+        "（波兰的）团结工会（Solidarity）"
+      ]
+    },
+    {
+      "word": "solidified",
+      "pos": "adj.",
+      "meanings": [
+        "凝固的，固化的，变硬的",
+        "凝固",
+        "巩固，使坚定，使团结（solidify 的过去式和过去分词形式）"
+      ]
+    },
+    {
+      "word": "solidify",
+      "pos": "vi.",
+      "meanings": [
+        "（使）凝固，变硬",
+        "（使）变可靠，（使）变稳固"
+      ]
+    },
+    {
+      "word": "solidifying",
+      "pos": "n.",
+      "meanings": [
+        "solidify 的现在分词/动名词：使凝固",
+        "凝固",
+        "变硬"
+      ]
+    },
+    {
+      "word": "solidity",
+      "pos": "n.",
+      "meanings": [
+        "坚固，坚硬",
+        "稳固，可靠（性）",
+        "体积"
+      ]
+    },
+    {
+      "word": "casting",
+      "pos": "n.",
+      "meanings": [
+        "角色分配，演员挑选",
+        "铸件，铸造物",
+        "投射（光，影）"
+      ]
+    },
+    {
+      "word": "shadowed",
+      "pos": "adj.",
+      "meanings": [
+        "有阴影的，被阴影笼罩的",
+        "shadow 的过去式和过去分词：遮蔽，使阴暗",
+        "尾随，跟踪"
+      ]
+    },
+    {
+      "word": "shadowy",
+      "pos": "adj.",
+      "meanings": [
+        "幽暗的，多阴影的",
+        "昏暗的，朦胧的，模糊的",
+        "鲜为人知的，神秘莫测的"
+      ]
+    },
+    {
+      "word": "concretely",
+      "pos": "adv.",
+      "meanings": [
+        "具体地"
+      ]
+    },
+    {
+      "word": "patriot",
+      "pos": "n.",
+      "meanings": [
+        "爱国者"
+      ]
+    },
+    {
+      "word": "patriotism",
+      "pos": "n.",
+      "meanings": [
+        "爱国主义，爱国精神"
+      ]
+    },
+    {
+      "word": "mechanics",
+      "pos": "n.",
+      "meanings": [
+        "机械学，力学",
+        "机制，运作方式",
+        "机械部件，运转部件"
+      ]
+    },
+    {
+      "word": "mechanisation",
+      "pos": "n.",
+      "meanings": [
+        "机械化（mechanization 的英式拼写）"
+      ]
+    },
+    {
+      "word": "mechanise",
+      "pos": "vt.",
+      "meanings": [
+        "使机械化（英式拼写，等于 mechanize），使改用机械操作",
+        "（军事）使（部队等）装备坦克、装甲车等机动车辆",
+        "（引申）使自动化、例行化，使变得机械刻板"
+      ]
+    },
+    {
+      "word": "mechanism",
+      "pos": "n.",
+      "meanings": [
+        "机械装置，机件",
+        "途径，方法",
+        "（生物体内的）机制，构造"
+      ]
+    },
+    {
+      "word": "mechanization",
+      "pos": "n.",
+      "meanings": [
+        "机械化（=mechanisation）"
+      ]
+    },
+    {
+      "word": "mechanize",
+      "pos": "vt.",
+      "meanings": [
+        "使机械化，用机械装备",
+        "使变得像机械"
+      ]
+    },
+    {
+      "word": "mechanized",
+      "pos": "adj.",
+      "meanings": [
+        "机械化的，用机械操作的",
+        "呆板的，刻板的",
+        "使机械化"
+      ]
+    },
+    {
+      "word": "defendant",
+      "pos": "n.",
+      "meanings": [
+        "被告，被告人"
+      ]
+    },
+    {
+      "word": "defender",
+      "pos": "n.",
+      "meanings": [
+        "防守队员，后卫",
+        "保护者，捍卫者",
+        "（桥牌）守方"
+      ]
+    },
+    {
+      "word": "defending",
+      "pos": "adj.",
+      "meanings": [
+        "防御中的，防守型的，防守的",
+        "防护，防卫",
+        "为……辩护"
+      ]
+    },
+    {
+      "word": "defense",
+      "pos": "n.",
+      "meanings": [
+        "防御，保卫",
+        "防御物，防御能力",
+        "国防机构，国防体系"
+      ]
+    },
+    {
+      "word": "defenseless",
+      "pos": "adj.",
+      "meanings": [
+        "无防备的，缺乏保护或支持的",
+        "没有武器或自卫手段的，无力自卫的"
+      ]
+    },
+    {
+      "word": "defensive",
+      "pos": "adj.",
+      "meanings": [
+        "防御的，戒备的",
+        "生气的，发怒的",
+        "（比赛中）防守的，防御的"
+      ]
+    },
+    {
+      "word": "jetting",
+      "pos": "n.",
+      "meanings": [
+        "喷射",
+        "注射",
+        "喷射，喷出（jet 的 ing 形式）"
+      ]
+    },
+    {
+      "word": "lead",
+      "pos": "adj.",
+      "meanings": [
+        "引领，带路",
+        "通向，通往",
+        "（与……）相连，相通"
+      ]
+    },
+    {
+      "word": "leaded",
+      "pos": "adj.",
+      "meanings": [
+        "（汽油、油漆、金属等）含铅的，加铅的",
+        "（窗户、玻璃）用铅条固定的，铅条镶嵌的",
+        "lead（给…加铅、用铅条镶嵌或固定）的过去式和过去分词"
+      ]
+    },
+    {
+      "word": "leader",
+      "pos": "n.",
+      "meanings": [
+        "领导者，首领",
+        "领先者，佼佼者",
+        "首席小提琴手"
+      ]
+    },
+    {
+      "word": "leading",
+      "pos": "adj.",
+      "meanings": [
+        "主要的，最重要的",
+        "在（比赛或行列中）首位的，居前的",
+        "行距"
+      ]
+    },
+    {
+      "word": "traceable",
+      "pos": "adj.",
+      "meanings": [
+        "可追踪的，可查出的",
+        "可追溯的，源于…的（常与 to 连用）",
+        "可描绘的"
+      ]
+    },
+    {
+      "word": "traced",
+      "pos": "adj.",
+      "meanings": [
+        "追溯（trace 的过去式和过去分词）",
+        "追查，找到，跟踪",
+        "勾画，描摹，摹写"
+      ]
+    },
+    {
+      "word": "tracing",
+      "pos": "n.",
+      "meanings": [
+        "找到",
+        "追溯",
+        "追踪"
+      ]
+    },
+    {
+      "word": "gift",
+      "pos": "n.",
+      "meanings": [
+        "礼物，赠品",
+        "恩赐，授予",
+        "轻而易举的事，绝对不会错失的机会"
+      ]
+    },
+    {
+      "word": "abstracted",
+      "pos": "adj.",
+      "meanings": [
+        "心不在焉的，出神的",
+        "分离出来的，抽出的"
+      ]
+    },
+    {
+      "word": "abstraction",
+      "pos": "n.",
+      "meanings": [
+        "抽象，抽象化",
+        "抽象概念",
+        "（计算机科学）抽象化"
+      ]
+    },
+    {
+      "word": "abstractly",
+      "pos": "adv.",
+      "meanings": [
+        "抽象地",
+        "在理论上"
+      ]
+    },
+    {
+      "word": "steadfast",
+      "pos": "adj.",
+      "meanings": [
+        "忠诚的，坚定的"
+      ]
+    },
+    {
+      "word": "steadily",
+      "pos": "adv.",
+      "meanings": [
+        "逐渐地，稳步地",
+        "不变地，稳定地",
+        "冷静地，镇定地"
+      ]
+    },
+    {
+      "word": "steadiness",
+      "pos": "n.",
+      "meanings": [
+        "坚定，沉着，稳健",
+        "稳定，稳固",
+        "不变，持续均匀"
+      ]
+    },
+    {
+      "word": "conception",
+      "pos": "n.",
+      "meanings": [
+        "概念，观念",
+        "想出，构想",
+        "受孕，怀孕"
+      ]
+    },
+    {
+      "word": "conceptual",
+      "pos": "adj.",
+      "meanings": [
+        "概念的，观念的"
+      ]
+    },
+    {
+      "word": "conceptualization",
+      "pos": "n.",
+      "meanings": [
+        "概念化，形成概念，化为概念",
+        "（哲学、认知科学等）形成的概念，概念模型"
+      ]
+    },
+    {
+      "word": "conceptually",
+      "pos": "adv.",
+      "meanings": [
+        "概念上，从概念上讲"
+      ]
+    },
+    {
+      "word": "astronomical",
+      "pos": "adj.",
+      "meanings": [
+        "天文（学）的，天体的",
+        "（数量、价格或收费）天文数字的，极其巨大的"
+      ]
+    },
+    {
+      "word": "telescoped",
+      "pos": "adj.",
+      "meanings": [
+        "窜边的，错开的",
+        "缩短，压缩（telescope 的过去分词形式）"
+      ]
+    },
+    {
+      "word": "telescopic",
+      "pos": "adj.",
+      "meanings": [
+        "望远镜的，（镜头、仪器）能望远的",
+        "用望远镜观看的",
+        "可伸缩的，套叠式的"
+      ]
+    },
+    {
+      "word": "brilliance",
+      "pos": "n.",
+      "meanings": [
+        "才华，聪慧",
+        "光亮，光辉"
+      ]
+    },
+    {
+      "word": "faultfinder",
+      "pos": "n.",
+      "meanings": [
+        "挑剔",
+        "吹毛求疵的人"
+      ]
+    },
+    {
+      "word": "faulting",
+      "pos": "n.",
+      "meanings": [
+        "[地质]断层作用",
+        "断层错动",
+        "故障"
+      ]
+    },
+    {
+      "word": "faultless",
+      "pos": "adj.",
+      "meanings": [
+        "完美的，无缺点的，无可挑剔的"
+      ]
+    },
+    {
+      "word": "faulty",
+      "pos": "adj.",
+      "meanings": [
+        "有故障的，有缺陷的",
+        "（思维方法）有错误的"
+      ]
+    },
+    {
+      "word": "shifting",
+      "pos": "adj.",
+      "meanings": [
+        "不断移动的，不断变化的",
+        "移动，转移，挪动",
+        "快速移动"
+      ]
+    },
+    {
+      "word": "shifty",
+      "pos": "adj.",
+      "meanings": [
+        "〈非正式〉诡诈的，狡猾的，不可靠的，躲闪的",
+        "变化不定的，移动的，方向不定的",
+        "〈旧〉机智的，善于应变的"
+      ]
+    },
+    {
+      "word": "vividly",
+      "pos": "adv.",
+      "meanings": [
+        "生动地",
+        "强烈地"
+      ]
+    },
+    {
+      "word": "vivify",
+      "pos": "vt.",
+      "meanings": [
+        "使有生气，使活跃",
+        "使生动，使鲜明"
+      ]
+    }
+  ]
+}

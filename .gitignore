@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 打包产物
+build/
+dist/
+
+# 个人练习数据（不纳入版本库）
+settings.json
+wrong_book.json
+backups/
+exports/
+
+# 本地生成的高考拓展数据（由 build_extensions.py 生成）
+word_extensions.json
+
+# Flet 运行时缓存
+.web_runtime/
+
+# 本地工具与编辑器
+.workbuddy/
+.screenshots/
+.vscode/
+.idea/
+.DS_Store

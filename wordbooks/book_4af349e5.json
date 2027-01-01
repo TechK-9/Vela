@@ -1,0 +1,722 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "plasticity",
+      "pos": "n.",
+      "meanings": [
+        "塑性，可塑性",
+        "适应性",
+        "柔软性"
+      ]
+    },
+    {
+      "word": "apologetic",
+      "pos": "adj.",
+      "meanings": [
+        "道歉的，愧疚的",
+        "（为理论或宗教教义）辩护的，辩解的"
+      ]
+    },
+    {
+      "word": "apologize",
+      "pos": "vi.",
+      "meanings": [
+        "道歉，谢罪"
+      ]
+    },
+    {
+      "word": "apology",
+      "pos": "n.",
+      "meanings": [
+        "道歉",
+        "（因不能赴会的）道歉信",
+        "辩护，辩解"
+      ]
+    },
+    {
+      "word": "ignorance",
+      "pos": "n.",
+      "meanings": [
+        "无知，愚昧"
+      ]
+    },
+    {
+      "word": "ignored",
+      "pos": "adj.",
+      "meanings": [
+        "忽略，不顾，不理会（ignore 的过去式和过去分词）",
+        "被忽视的，被忽略的，未被理会的"
+      ]
+    },
+    {
+      "word": "judgement",
+      "pos": "n.",
+      "meanings": [
+        "意见，判断，评价（同 judgment）",
+        "判断力，辨别力",
+        "审判"
+      ]
+    },
+    {
+      "word": "judging",
+      "pos": "vt.",
+      "meanings": [
+        "判断",
+        "审判（judge 的现在分词）",
+        "判断（judge 的现在分词）"
+      ]
+    },
+    {
+      "word": "judgment",
+      "pos": "n.",
+      "meanings": [
+        "判断，看法",
+        "判断力，识别力",
+        "判决，裁决"
+      ]
+    },
+    {
+      "word": "judgmental",
+      "pos": "adj.",
+      "meanings": [
+        "（含贬义）好对人或事评头论足的，动辄妄加评判的，吹毛求疵的",
+        "（较正式或专业）判断的，基于判断的"
+      ]
+    },
+    {
+      "word": "judicature",
+      "pos": "n.",
+      "meanings": [
+        "司法",
+        "司法系统，法院系统",
+        "法官（总称）"
+      ]
+    },
+    {
+      "word": "judicial",
+      "pos": "adj.",
+      "meanings": [
+        "法庭的，司法的",
+        "公正的，明断的"
+      ]
+    },
+    {
+      "word": "narrate",
+      "pos": "vi.",
+      "meanings": [
+        "讲（故事），叙述",
+        "给（电影、广播或音乐等）配解说词"
+      ]
+    },
+    {
+      "word": "narrative",
+      "pos": "n.",
+      "meanings": [
+        "记叙文，叙述",
+        "叙事技巧",
+        "叙述的"
+      ]
+    },
+    {
+      "word": "better",
+      "pos": "adj.",
+      "meanings": [
+        "较好的，更好的",
+        "能力更强的，更熟练的",
+        "（健康状况）好转的，康复的"
+      ]
+    },
+    {
+      "word": "betting",
+      "pos": "n.",
+      "meanings": [
+        "打赌，赌博，下注",
+        "（the betting）某事发生的可能性",
+        "赛马赌注登记人提供的投注赔率"
+      ]
+    },
+    {
+      "word": "sailing",
+      "pos": "n.",
+      "meanings": [
+        "帆船运动，乘帆船航行",
+        "水运航班",
+        "起航"
+      ]
+    },
+    {
+      "word": "sailor",
+      "pos": "n.",
+      "meanings": [
+        "水手，船员",
+        "驾船人，帆船驾驶者",
+        "喜好航海的人（尤指富有经验者）"
+      ]
+    },
+    {
+      "word": "spotted",
+      "pos": "adj.",
+      "meanings": [
+        "有斑点的，有圆点装饰的",
+        "满是污渍的",
+        "看见，注意到"
+      ]
+    },
+    {
+      "word": "spotting",
+      "pos": "n.",
+      "meanings": [
+        "弄脏某物的行为",
+        "发现",
+        "赏识"
+      ]
+    },
+    {
+      "word": "consul",
+      "pos": "n.",
+      "meanings": [
+        "领事",
+        "（古罗马的）两执政官之一",
+        "【名】 （Consul）（法）孔叙尔（人名）"
+      ]
+    },
+    {
+      "word": "daring",
+      "pos": "adj.",
+      "meanings": [
+        "勇于冒险的，勇于创新的",
+        "大胆的，无畏的",
+        "勇气，胆量"
+      ]
+    },
+    {
+      "word": "sorted",
+      "pos": "adj.",
+      "meanings": [
+        "（非正式）组织好的",
+        "（人）有毒品的",
+        "（人）自信的"
+      ]
+    },
+    {
+      "word": "sorting",
+      "pos": "n.",
+      "meanings": [
+        "整理，分类拣选，分拣",
+        "（计）排序",
+        "sort 的现在分词／动名词，表示分类、整理、排序等动作"
+      ]
+    },
+    {
+      "word": "patient",
+      "pos": "adj.",
+      "meanings": [
+        "能忍耐的，有耐心的",
+        "病人，患者",
+        "（语言学）受动者，承受者"
+      ]
+    },
+    {
+      "word": "indicant",
+      "pos": "n.",
+      "meanings": [
+        "指示物，标志"
+      ]
+    },
+    {
+      "word": "indication",
+      "pos": "n.",
+      "meanings": [
+        "指示，标示",
+        "象征，暗示，迹象"
+      ]
+    },
+    {
+      "word": "indicative",
+      "pos": "adj.",
+      "meanings": [
+        "指示的，表明的，象征的",
+        "陈述（语气）的",
+        "陈述语气的动词形式，陈述语气"
+      ]
+    },
+    {
+      "word": "indicator",
+      "pos": "n.",
+      "meanings": [
+        "标志，迹象",
+        "方向灯，转向指示灯",
+        "指示器，显示器"
+      ]
+    },
+    {
+      "word": "postponement",
+      "pos": "n.",
+      "meanings": [
+        "推迟，延缓"
+      ]
+    },
+    {
+      "word": "oddity",
+      "pos": "n.",
+      "meanings": [
+        "古怪反常的人（或事物），怪现象",
+        "怪异，反常",
+        "怪癖"
+      ]
+    },
+    {
+      "word": "oddly",
+      "pos": "adv.",
+      "meanings": [
+        "奇怪地，古怪地，奇妙地",
+        "（句子副词）奇怪的是，说来也奇怪（常作 oddly enough）"
+      ]
+    },
+    {
+      "word": "obligate",
+      "pos": "adj.",
+      "meanings": [
+        "（使）负有法律（或道义）责任，使……有义务（做某事）",
+        "以（资产）为担保",
+        "（生）专性的，固性的"
+      ]
+    },
+    {
+      "word": "obligated",
+      "pos": "adj.",
+      "meanings": [
+        "有义务的，责无旁贷的",
+        "使负义务",
+        "强使，强迫（obligate 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "obligatory",
+      "pos": "adj.",
+      "meanings": [
+        "有义务的，强制性的",
+        "惯常的，赶时髦的",
+        "（规定，裁决）有约束力的"
+      ]
+    },
+    {
+      "word": "oblige",
+      "pos": "vi.",
+      "meanings": [
+        "迫使，责成",
+        "施恩惠于，帮……的忙",
+        "使（某人）遵守誓约（或承诺、约定）"
+      ]
+    },
+    {
+      "word": "obliged",
+      "pos": "adj.",
+      "meanings": [
+        "感激，感谢",
+        "被迫做某事，必须做某事",
+        "（以法律、义务等）强迫，迫使"
+      ]
+    },
+    {
+      "word": "music",
+      "pos": "n.",
+      "meanings": [
+        "音乐，乐曲",
+        "乐谱",
+        "悦耳的声音"
+      ]
+    },
+    {
+      "word": "musically",
+      "pos": "adv.",
+      "meanings": [
+        "音乐上，在音乐方面，就音乐而言",
+        "悦耳地，音乐般地，富有音乐美感地",
+        "有音乐技能，在音乐才能方面（常与 gifted、talented 等连用）"
+      ]
+    },
+    {
+      "word": "musician",
+      "pos": "n.",
+      "meanings": [
+        "音乐家，乐师，作曲家"
+      ]
+    },
+    {
+      "word": "musicologist",
+      "pos": "n.",
+      "meanings": [
+        "音乐学者，音乐理论家"
+      ]
+    },
+    {
+      "word": "hugging",
+      "pos": "adj.",
+      "meanings": [
+        "拥抱",
+        "抱紧，抱住",
+        "紧贴"
+      ]
+    },
+    {
+      "word": "pursuing",
+      "pos": "n.",
+      "meanings": [
+        "pursue 的现在分词：追求",
+        "追赶，追逐",
+        "从事"
+      ]
+    },
+    {
+      "word": "pursuit",
+      "pos": "n.",
+      "meanings": [
+        "追求，寻找",
+        "继续",
+        "追逐，追捕"
+      ]
+    },
+    {
+      "word": "hesitance",
+      "pos": "n.",
+      "meanings": [
+        "踌躇，犹豫"
+      ]
+    },
+    {
+      "word": "hesitant",
+      "pos": "adj.",
+      "meanings": [
+        "犹豫的，不愿的"
+      ]
+    },
+    {
+      "word": "hesitating",
+      "pos": "adj.",
+      "meanings": [
+        "犹豫，迟疑，踌躇",
+        "停顿",
+        "结结巴巴地说（hesitate 的现在分词）"
+      ]
+    },
+    {
+      "word": "hesitation",
+      "pos": "n.",
+      "meanings": [
+        "犹豫，不情愿"
+      ]
+    },
+    {
+      "word": "sequent",
+      "pos": "adj.",
+      "meanings": [
+        "按顺序的，连续的，相继的",
+        "作为结果而产生的，随之而来的",
+        "结果，后果"
+      ]
+    },
+    {
+      "word": "sequential",
+      "pos": "adj.",
+      "meanings": [
+        "连续的，按顺序的",
+        "依次发生的，相继发生的",
+        "（主计算机）顺序的"
+      ]
+    },
+    {
+      "word": "tailored",
+      "pos": "adj.",
+      "meanings": [
+        "（衣服）定做的，合身的",
+        "特制的，专门的",
+        "（衣服）时尚的"
+      ]
+    },
+    {
+      "word": "tailoring",
+      "pos": "n.",
+      "meanings": [
+        "剪裁",
+        "裁缝业",
+        "专门制作"
+      ]
+    },
+    {
+      "word": "clerical",
+      "pos": "adj.",
+      "meanings": [
+        "文书的，办事员的",
+        "牧师的，神职人员的",
+        "牧师"
+      ]
+    },
+    {
+      "word": "clerking",
+      "pos": "n.",
+      "meanings": [
+        "当职员，做文书工作（clerk 的现在分词）"
+      ]
+    },
+    {
+      "word": "mannered",
+      "pos": "adj.",
+      "meanings": [
+        "矫揉造作的，矫饰的，做作的",
+        "有礼貌的，讲究礼节的，守规矩的"
+      ]
+    },
+    {
+      "word": "mannerism",
+      "pos": "n.",
+      "meanings": [
+        "（说话或动作特有的）习性，特殊习惯，怪癖",
+        "矫揉造作，做作",
+        "（艺术史，通常大写）16 世纪欧洲介于文艺复兴与巴洛克之间的艺术风格，即样式主义，矫饰主义，手法主义"
+      ]
+    },
+    {
+      "word": "stairway",
+      "pos": "n.",
+      "meanings": [
+        "楼梯，阶梯"
+      ]
+    },
+    {
+      "word": "opt",
+      "pos": "vi.",
+      "meanings": [
+        "选择，作出抉择"
+      ]
+    },
+    {
+      "word": "optional",
+      "pos": "adj.",
+      "meanings": [
+        "可选择的，选修的"
+      ]
+    },
+    {
+      "word": "breadth",
+      "pos": "n.",
+      "meanings": [
+        "宽度，幅度",
+        "广度，广泛性"
+      ]
+    },
+    {
+      "word": "broaden",
+      "pos": "vi.",
+      "meanings": [
+        "增长（经验、知识等）",
+        "变宽，变阔",
+        "（使）扩大影响"
+      ]
+    },
+    {
+      "word": "broadly",
+      "pos": "adv.",
+      "meanings": [
+        "广泛地，普遍地",
+        "大体上",
+        "（笑容）开怀地"
+      ]
+    },
+    {
+      "word": "norm",
+      "pos": "n.",
+      "meanings": [
+        "社会准则，行为规范",
+        "标准，平均水平",
+        "常态，平常事物"
+      ]
+    },
+    {
+      "word": "normalise",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）正常化",
+        "（使）恢复友好状态（常与 relations 等词搭配）",
+        "使标准化，使规范化"
+      ]
+    },
+    {
+      "word": "normalization",
+      "pos": "n.",
+      "meanings": [
+        "正常化，标准化"
+      ]
+    },
+    {
+      "word": "normalize",
+      "pos": "vt.",
+      "meanings": [
+        "正常化，正规化",
+        "（浮点表示法）使用标准格式表示"
+      ]
+    },
+    {
+      "word": "normally",
+      "pos": "adv.",
+      "meanings": [
+        "通常，平常",
+        "正常地",
+        "正交地"
+      ]
+    },
+    {
+      "word": "will",
+      "pos": "n.",
+      "meanings": [
+        "将，将要",
+        "请（请求某人做某事）",
+        "总是，惯于"
+      ]
+    },
+    {
+      "word": "willful",
+      "pos": "adj.",
+      "meanings": [
+        "有意的，故意的，蓄意的",
+        "任性的，固执的，倔强的"
+      ]
+    },
+    {
+      "word": "willingly",
+      "pos": "adv.",
+      "meanings": [
+        "欣然地，愿意地，乐意地"
+      ]
+    },
+    {
+      "word": "willingness",
+      "pos": "n.",
+      "meanings": [
+        "乐意，意愿"
+      ]
+    },
+    {
+      "word": "willpower",
+      "pos": "n.",
+      "meanings": [
+        "意志力，毅力"
+      ]
+    },
+    {
+      "word": "elemental",
+      "pos": "adj.",
+      "meanings": [
+        "基本的，根本的，主要的",
+        "（化学）元素的，单质的",
+        "自然力的"
+      ]
+    },
+    {
+      "word": "elementary",
+      "pos": "adj.",
+      "meanings": [
+        "简单的，基本的",
+        "基础的，初级的",
+        "小学的"
+      ]
+    },
+    {
+      "word": "plotted",
+      "pos": "adj.",
+      "meanings": [
+        "plot 的过去式和过去分词：策划，密谋",
+        "标绘，绘制（图表、地图等）",
+        "划分（土地）"
+      ]
+    },
+    {
+      "word": "uppermost",
+      "pos": "adj.",
+      "meanings": [
+        "最高的，最上面的",
+        "最重要的",
+        "最突出的，最先想到的"
+      ]
+    },
+    {
+      "word": "maintenance",
+      "pos": "n.",
+      "meanings": [
+        "维护，保养",
+        "保持，维持",
+        "（依法应负担的）生活费，抚养费"
+      ]
+    },
+    {
+      "word": "permissible",
+      "pos": "adj.",
+      "meanings": [
+        "允许的，许可的"
+      ]
+    },
+    {
+      "word": "permissive",
+      "pos": "adj.",
+      "meanings": [
+        "放任的，纵容的",
+        "允许而非强制的，可选择的",
+        "（生）允许的，许可的"
+      ]
+    },
+    {
+      "word": "said",
+      "pos": "adj.",
+      "meanings": [
+        "上述的，该……",
+        "说，讲",
+        "宣称，说明"
+      ]
+    },
+    {
+      "word": "say",
+      "pos": "vt.",
+      "meanings": [
+        "说，讲",
+        "宣称，说明",
+        "认为，据说"
+      ]
+    },
+    {
+      "word": "exterior",
+      "pos": "adj.",
+      "meanings": [
+        "外部的，外面的",
+        "外表的，表面的",
+        "（电影场景）外部拍摄的"
+      ]
+    },
+    {
+      "word": "externality",
+      "pos": "n.",
+      "meanings": [
+        "（经济学）外部性，外部效应",
+        "外在性，外部的性质或状态",
+        "（较少见）外形"
+      ]
+    },
+    {
+      "word": "externalize",
+      "pos": "vt.",
+      "meanings": [
+        "给……以外形，使具体化，使客观化",
+        "表露（思想、情感等）",
+        "（心理学）向外归因，将（过错、情绪等）归因于外部"
+      ]
+    },
+    {
+      "word": "externally",
+      "pos": "adv.",
+      "meanings": [
+        "外部地，在外部，从外部",
+        "外表上，外形上"
+      ]
+    }
+  ]
+}

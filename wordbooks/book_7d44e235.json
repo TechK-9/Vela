@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "mercantile",
+      "pos": "adj.",
+      "meanings": [
+        "（正式）贸易的，商业的，商人的",
+        "重商主义的",
+        "营利主义的"
+      ]
+    },
+    {
+      "word": "extendable",
+      "pos": "adj.",
+      "meanings": [
+        "可延长的，可展开的，可伸缩的",
+        "可延期的",
+        "可扩展的，可扩张的"
+      ]
+    },
+    {
+      "word": "extended",
+      "pos": "adj.",
+      "meanings": [
+        "延长了的，扩展了的",
+        "详尽的",
+        "扩大，延长"
+      ]
+    },
+    {
+      "word": "extensive",
+      "pos": "adj.",
+      "meanings": [
+        "广阔的",
+        "广泛的",
+        "巨大的，大量的"
+      ]
+    },
+    {
+      "word": "extensively",
+      "pos": "adv.",
+      "meanings": [
+        "广阔地",
+        "广泛地",
+        "巨大地"
+      ]
+    },
+    {
+      "word": "negotiable",
+      "pos": "adj.",
+      "meanings": [
+        "可协商的，可讨论的",
+        "流通的，可兑现的，可转让的",
+        "可通行的"
+      ]
+    },
+    {
+      "word": "negotiation",
+      "pos": "n.",
+      "meanings": [
+        "谈判，协商",
+        "转让"
+      ]
+    },
+    {
+      "word": "fleeting",
+      "pos": "adj.",
+      "meanings": [
+        "短暂的，飞逝的",
+        "疾驰，飞逝",
+        "使（时间）飞快地过去"
+      ]
+    },
+    {
+      "word": "beholder",
+      "pos": "n.",
+      "meanings": [
+        "旁观者",
+        "观看者"
+      ]
+    },
+    {
+      "word": "royalist",
+      "pos": "n.",
+      "meanings": [
+        "保皇主义者",
+        "保皇党人",
+        "君主主义者"
+      ]
+    },
+    {
+      "word": "withdrawal",
+      "pos": "n.",
+      "meanings": [
+        "收回，撤回，停止",
+        "（对所说人的话的）收回，撤回",
+        "撤军，撤退"
+      ]
+    },
+    {
+      "word": "withdrawn",
+      "pos": "adj.",
+      "meanings": [
+        "（使）撤离",
+        "撤销",
+        "取款"
+      ]
+    },
+    {
+      "word": "bonded",
+      "pos": "adj.",
+      "meanings": [
+        "黏合的，粘接的，有粘结的",
+        "（感情上）亲密的，结为一体的",
+        "受（法律）约束的，有义务的"
+      ]
+    },
+    {
+      "word": "bonding",
+      "pos": "n.",
+      "meanings": [
+        "（人与人之间的）情感联结，亲密关系，纽带关系",
+        "键合",
+        "粘合，接合"
+      ]
+    },
+    {
+      "word": "politicize",
+      "pos": "vt.",
+      "meanings": [
+        "使政治化，使具有政治性",
+        "参与政治"
+      ]
+    },
+    {
+      "word": "mix",
+      "pos": "n.",
+      "meanings": [
+        "（使）混合，（使）调和",
+        "使结合，组合",
+        "调制，配制"
+      ]
+    },
+    {
+      "word": "mixed",
+      "pos": "adj.",
+      "meanings": [
+        "（感情）矛盾的，复杂的",
+        "（人）混合的，形形色色的",
+        "不同种族（或宗教）混合的"
+      ]
+    },
+    {
+      "word": "mixer",
+      "pos": "n.",
+      "meanings": [
+        "搅拌机",
+        "调酒用的饮料",
+        "（善于）交际的人"
+      ]
+    },
+    {
+      "word": "mixing",
+      "pos": "n.",
+      "meanings": [
+        "mix 的现在分词：（使）混合",
+        "（使）相结合",
+        "搅拌"
+      ]
+    },
+    {
+      "word": "cover",
+      "pos": "n.",
+      "meanings": [
+        "覆盖，遮盖",
+        "包括，涉及",
+        "报道"
+      ]
+    },
+    {
+      "word": "covering",
+      "pos": "n.",
+      "meanings": [
+        "遮盖物，覆盖层",
+        "遮盖，覆盖（cover 的现在分词）",
+        "（与 for 连用）顶替，代班"
+      ]
+    },
+    {
+      "word": "taxation",
+      "pos": "n.",
+      "meanings": [
+        "征税，税制",
+        "税款"
+      ]
+    },
+    {
+      "word": "taxing",
+      "pos": "adj.",
+      "meanings": [
+        "费力的，繁重的",
+        "征税，课税（tax 的 ing 形式）",
+        "使负重担，使消耗大量精力（tax 的 ing 形式）"
+      ]
+    },
+    {
+      "word": "man",
+      "pos": "n.",
+      "meanings": [
+        "成年男子，男人",
+        "人类",
+        "（不论性别的）人"
+      ]
+    },
+    {
+      "word": "manipulate",
+      "pos": "vt.",
+      "meanings": [
+        "操纵，摆布",
+        "操作，使用",
+        "正骨，推拿"
+      ]
+    },
+    {
+      "word": "manipulation",
+      "pos": "n.",
+      "meanings": [
+        "操纵",
+        "推拿",
+        "（熟练的）控制，使用"
+      ]
+    },
+    {
+      "word": "manipulative",
+      "pos": "adj.",
+      "meanings": [
+        "操纵的，善于摆布（他人）的",
+        "熟练操作的，有操作能力的",
+        "推拿的"
+      ]
+    },
+    {
+      "word": "submarine",
+      "pos": "n.",
+      "meanings": [
+        "潜艇，潜水艇",
+        "潜艇三明治，长卷三明治",
+        "海底生物"
+      ]
+    },
+    {
+      "word": "submerge",
+      "pos": "vi.",
+      "meanings": [
+        "（使）潜入水中，（使）没入水中，浸没",
+        "湮没，掩盖（思想、感情等）",
+        "使（自己）集中精力于，使（自己）沉浸于"
+      ]
+    },
+    {
+      "word": "submerged",
+      "pos": "adj.",
+      "meanings": [
+        "水下的，在水中的",
+        "被水淹没的",
+        "submerge 的过去式和过去分词：淹没，浸没，使浸入水中"
+      ]
+    },
+    {
+      "word": "submersion",
+      "pos": "n.",
+      "meanings": [
+        "淹没，浸没"
+      ]
+    },
+    {
+      "word": "migrant",
+      "pos": "n.",
+      "meanings": [
+        "（为工作）移居者，移民",
+        "候鸟，迁徙动物",
+        "移民的，有迁徙习性的"
+      ]
+    },
+    {
+      "word": "migrate",
+      "pos": "vi.",
+      "meanings": [
+        "（候鸟或动物）迁徙",
+        "（尤指为找工作）移居，迁移",
+        "转移（从一个部位移到另一部位）"
+      ]
+    },
+    {
+      "word": "migratory",
+      "pos": "adj.",
+      "meanings": [
+        "迁移的，迁徙的（多指鸟、鱼等动物随季节迁移）",
+        "流浪的，移居的，流动的（指人按季节或经常移居）"
+      ]
+    },
+    {
+      "word": "direct",
+      "pos": "adj.",
+      "meanings": [
+        "径直的，笔直的",
+        "坦率的",
+        "直射的"
+      ]
+    },
+    {
+      "word": "directed",
+      "pos": "adj.",
+      "meanings": [
+        "（数学、计算机等）定向的，有向的",
+        "针对…的，指向…的",
+        "受指导的，被管理的，被控制的"
+      ]
+    },
+    {
+      "word": "direction",
+      "pos": "n.",
+      "meanings": [
+        "方向，方位",
+        "趋势，动向",
+        "指示，说明"
+      ]
+    },
+    {
+      "word": "directive",
+      "pos": "n.",
+      "meanings": [
+        "指令，指示",
+        "（计算机）编译指令、预处理指令",
+        "（欧盟法律）指令"
+      ]
+    },
+    {
+      "word": "director",
+      "pos": "n.",
+      "meanings": [
+        "导演",
+        "管理者，负责人",
+        "董事，理事"
+      ]
+    },
+    {
+      "word": "exploitation",
+      "pos": "n.",
+      "meanings": [
+        "剥削，压榨",
+        "开发，开采",
+        "（出于私利、不公正的）利用"
+      ]
+    },
+    {
+      "word": "exploitative",
+      "pos": "adj.",
+      "meanings": [
+        "剥削的",
+        "利用的",
+        "开发资源的"
+      ]
+    },
+    {
+      "word": "murderous",
+      "pos": "adj.",
+      "meanings": [
+        "蓄意谋杀的，凶残的",
+        "暴怒的",
+        "严酷的，剧烈的"
+      ]
+    },
+    {
+      "word": "merciful",
+      "pos": "adj.",
+      "meanings": [
+        "宽大的，仁慈的",
+        "带来幸运的，给人解脱的"
+      ]
+    },
+    {
+      "word": "possessive",
+      "pos": "adj.",
+      "meanings": [
+        "占有欲强的，有控制欲的",
+        "不愿与人分享的，自私的",
+        "（语法中的）所有格的"
+      ]
+    },
+    {
+      "word": "possessor",
+      "pos": "n.",
+      "meanings": [
+        "（较正式）拥有者，持有人，所有人",
+        "（法律）占有人"
+      ]
+    },
+    {
+      "word": "logging",
+      "pos": "n.",
+      "meanings": [
+        "（林业）伐木，木材采运作业",
+        "（计算机/信息处理）日志记录，数据记录",
+        "（石油/地质）测井"
+      ]
+    },
+    {
+      "word": "mariner",
+      "pos": "n.",
+      "meanings": [
+        "水手，船员，海员（较正式或文学用语）",
+        "（Mariner）水手号探测器（美国宇航局20世纪60至70年代发射的行星际探测器系列）",
+        "（Mariner）人名"
+      ]
+    },
+    {
+      "word": "arresting",
+      "pos": "adj.",
+      "meanings": [
+        "醒目的，引人注意的，显著的",
+        "逮捕，拘留",
+        "扣留（船只）"
+      ]
+    }
+  ]
+}

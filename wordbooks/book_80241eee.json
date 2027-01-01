@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "tobacco",
+      "pos": "n.",
+      "meanings": [
+        "烟草、烟叶"
+      ]
+    },
+    {
+      "word": "alcohol",
+      "pos": "n.",
+      "meanings": [
+        "酒",
+        "酒精"
+      ]
+    },
+    {
+      "word": "abuse",
+      "pos": "n./vt.",
+      "meanings": [
+        "滥用、虐待、辱骂"
+      ]
+    },
+    {
+      "word": "physical",
+      "pos": "adj.",
+      "meanings": [
+        "身体的",
+        "客观存在的",
+        "物理学的"
+      ]
+    },
+    {
+      "word": "dominate",
+      "pos": "vt./vi.",
+      "meanings": [
+        "支配、控制",
+        "占有优势"
+      ]
+    },
+    {
+      "word": "repeatedly",
+      "pos": "adv.",
+      "meanings": [
+        "重复地"
+      ]
+    },
+    {
+      "word": "psychology",
+      "pos": "n.",
+      "meanings": [
+        "心理学、心理",
+        "心理影响"
+      ]
+    },
+    {
+      "word": "cue",
+      "pos": "n./vt.",
+      "meanings": [
+        "提示、暗示",
+        "信号",
+        "给（某人）暗示（或提示）"
+      ]
+    },
+    {
+      "word": "in response to",
+      "pos": "phr.",
+      "meanings": [
+        "回答、答复"
+      ]
+    },
+    {
+      "word": "reward",
+      "pos": "n./vt.",
+      "meanings": [
+        "回报",
+        "奖励、报酬、奖赏",
+        "给以报酬"
+      ]
+    },
+    {
+      "word": "rely",
+      "pos": "vi.",
+      "meanings": [
+        "依赖、依靠、信赖"
+      ]
+    },
+    {
+      "word": "rely on",
+      "pos": "phr.",
+      "meanings": [
+        "依赖、依靠、信赖"
+      ]
+    },
+    {
+      "word": "facilitate",
+      "pos": "vt.",
+      "meanings": [
+        "促进、促使",
+        "使便利"
+      ]
+    },
+    {
+      "word": "examine",
+      "pos": "vt.",
+      "meanings": [
+        "（仔细）检查、审查",
+        "测验"
+      ]
+    },
+    {
+      "word": "negative",
+      "pos": "adj.",
+      "meanings": [
+        "消极的、有害的",
+        "否定的"
+      ]
+    },
+    {
+      "word": "escalator",
+      "pos": "n.",
+      "meanings": [
+        "自动扶梯、滚梯"
+      ]
+    },
+    {
+      "word": "straight away",
+      "pos": "phr.",
+      "meanings": [
+        "立即",
+        "马上"
+      ]
+    },
+    {
+      "word": "pessimistic",
+      "pos": "adj.",
+      "meanings": [
+        "悲观的、悲观主义的"
+      ]
+    },
+    {
+      "word": "discipline",
+      "pos": "n./vt.",
+      "meanings": [
+        "自制力",
+        "纪律",
+        "学科",
+        "自我控制",
+        "管教、处罚"
+      ]
+    },
+    {
+      "word": "pill",
+      "pos": "n.",
+      "meanings": [
+        "药丸、药片"
+      ]
+    },
+    {
+      "word": "delete",
+      "pos": "phr.",
+      "meanings": [
+        "删去、删除"
+      ]
+    },
+    {
+      "word": "decide on",
+      "pos": "phr.",
+      "meanings": [
+        "决定",
+        "选定"
+      ]
+    },
+    {
+      "word": "make up one's mind",
+      "pos": "phr.",
+      "meanings": [
+        "下定决心"
+      ]
+    },
+    {
+      "word": "compose",
+      "pos": "vt./vi.",
+      "meanings": [
+        "组成",
+        "作曲",
+        "撰写"
+      ]
+    },
+    {
+      "word": "be composed of",
+      "pos": "phr.",
+      "meanings": [
+        "由……组成（或构成）的"
+      ]
+    },
+    {
+      "word": "surgeon",
+      "pos": "n.",
+      "meanings": [
+        "外科医生"
+      ]
+    },
+    {
+      "word": "surgery",
+      "pos": "n.",
+      "meanings": [
+        "外科手术",
+        "外科学"
+      ]
+    },
+    {
+      "word": "liberation",
+      "pos": "n.",
+      "meanings": [
+        "解放、摆脱"
+      ]
+    },
+    {
+      "word": "shave",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "剃（须发）、刮脸"
+      ]
+    },
+    {
+      "word": "shave off",
+      "pos": "phr.",
+      "meanings": [
+        "剃掉",
+        "刮去"
+      ]
+    },
+    {
+      "word": "beard",
+      "pos": "n.",
+      "meanings": [
+        "胡须、络腮胡子"
+      ]
+    },
+    {
+      "word": "disturb",
+      "pos": "vt.",
+      "meanings": [
+        "打扰、搅乱",
+        "使烦恼"
+      ]
+    },
+    {
+      "word": "cigarette",
+      "pos": "n.",
+      "meanings": [
+        "香烟、卷烟"
+      ]
+    },
+    {
+      "word": "specialist",
+      "pos": "n.",
+      "meanings": [
+        "专科医生",
+        "专家"
+      ]
+    },
+    {
+      "word": "consultant",
+      "pos": "n.",
+      "meanings": [
+        "顾问",
+        "高级顾问医师"
+      ]
+    },
+    {
+      "word": "drug",
+      "pos": "n.",
+      "meanings": [
+        "毒品",
+        "药物"
+      ]
+    },
+    {
+      "word": "skip",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "跳过",
+        "不参加",
+        "悄悄溜走",
+        "蹦蹦跳跳地走",
+        "跳绳",
+        "蹦跳"
+      ]
+    },
+    {
+      "word": "dizzy",
+      "pos": "adj.",
+      "meanings": [
+        "头晕目眩的"
+      ]
+    },
+    {
+      "word": "flu",
+      "pos": "n.",
+      "meanings": [
+        "流感"
+      ]
+    },
+    {
+      "word": "stimulate",
+      "pos": "vt.",
+      "meanings": [
+        "激发",
+        "促进、刺激"
+      ]
+    },
+    {
+      "word": "dentist",
+      "pos": "n.",
+      "meanings": [
+        "牙科医生"
+      ]
+    },
+    {
+      "word": "sugary",
+      "pos": "adj.",
+      "meanings": [
+        "含糖的、甜的"
+      ]
+    },
+    {
+      "word": "nut",
+      "pos": "n.",
+      "meanings": [
+        "坚果"
+      ]
+    },
+    {
+      "word": "skateboard",
+      "pos": "n./vi.",
+      "meanings": [
+        "滑板",
+        "滑滑板"
+      ]
+    },
+    {
+      "word": "dynamic",
+      "pos": "adj.",
+      "meanings": [
+        "充满活力的、精力充沛的",
+        "动态的"
+      ]
+    },
+    {
+      "word": "stressed out",
+      "pos": "phr.",
+      "meanings": [
+        "焦虑不安",
+        "疲惫不堪"
+      ]
+    },
+    {
+      "word": "worn out",
+      "pos": "phr.",
+      "meanings": [
+        "筋疲力尽的、心力交瘁"
+      ]
+    },
+    {
+      "word": "bowling",
+      "pos": "n.",
+      "meanings": [
+        "保龄球运动"
+      ]
+    },
+    {
+      "word": "comedy",
+      "pos": "n.",
+      "meanings": [
+        "喜剧、喜剧片",
+        "滑稽节目"
+      ]
+    },
+    {
+      "word": "monthly",
+      "pos": "adv./adj./n.",
+      "meanings": [
+        "每月、每月一次的",
+        "月刊"
+      ]
+    },
+    {
+      "word": "enhance",
+      "pos": "vt.",
+      "meanings": [
+        "提高、增强、増进"
+      ]
+    },
+    {
+      "word": "refresh",
+      "pos": "vt.",
+      "meanings": [
+        "使恢复精力",
+        "使凉爽",
+        "刷新"
+      ]
+    },
+    {
+      "word": "absorb",
+      "pos": "vt.",
+      "meanings": [
+        "吸引全部注意力",
+        "吸收"
+      ]
+    }
+  ]
+}

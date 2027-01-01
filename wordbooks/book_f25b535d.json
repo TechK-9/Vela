@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "fiction",
+      "pos": "n.",
+      "meanings": [
+        "小说",
+        "虚构的事"
+      ]
+    },
+    {
+      "word": "science fiction",
+      "pos": "phr.",
+      "meanings": [
+        "科幻小说（或影片等）"
+      ]
+    },
+    {
+      "word": "test out",
+      "pos": "phr.",
+      "meanings": [
+        "检验、测试"
+      ]
+    },
+    {
+      "word": "bonus",
+      "pos": "n.",
+      "meanings": [
+        "意外收获",
+        "奖金、红利"
+      ]
+    },
+    {
+      "word": "more like",
+      "pos": "phr.",
+      "meanings": [
+        "更像是、更接近"
+      ]
+    },
+    {
+      "word": "ridiculous",
+      "pos": "adj.",
+      "meanings": [
+        "愚蠢的",
+        "荒谬的、荒唐的"
+      ]
+    },
+    {
+      "word": "integrity",
+      "pos": "n.",
+      "meanings": [
+        "诚实正直",
+        "完整、完好"
+      ]
+    },
+    {
+      "word": "dignity",
+      "pos": "n.",
+      "meanings": [
+        "庄重、庄严",
+        "尊严"
+      ]
+    },
+    {
+      "word": "salary",
+      "pos": "n.",
+      "meanings": [
+        "薪水、薪金"
+      ]
+    },
+    {
+      "word": "absurd",
+      "pos": "adj.",
+      "meanings": [
+        "荒谬的、荒唐的"
+      ]
+    },
+    {
+      "word": "appointment",
+      "pos": "n.",
+      "meanings": [
+        "预约、约会",
+        "委任"
+      ]
+    },
+    {
+      "word": "nail",
+      "pos": "n./vt.",
+      "meanings": [
+        "指甲、趾甲",
+        "钉子",
+        "（用钉子）钉牢、固定"
+      ]
+    },
+    {
+      "word": "saleswoman",
+      "pos": "n.",
+      "meanings": [
+        "女售货员、女推销员"
+      ]
+    },
+    {
+      "word": "guilty",
+      "pos": "adj.",
+      "meanings": [
+        "内疚的",
+        "有罪的、有过失的"
+      ]
+    },
+    {
+      "word": "suspend",
+      "pos": "vt.",
+      "meanings": [
+        "悬、挂",
+        "暂停、暂缓"
+      ]
+    },
+    {
+      "word": "ladder",
+      "pos": "n.",
+      "meanings": [
+        "梯子",
+        "阶梯"
+      ]
+    },
+    {
+      "word": "dismiss",
+      "pos": "vt.",
+      "meanings": [
+        "让（某人）离开",
+        "解散",
+        "解雇",
+        "消除"
+      ]
+    },
+    {
+      "word": "declare",
+      "pos": "vt.",
+      "meanings": [
+        "表明",
+        "宣称",
+        "公布"
+      ]
+    },
+    {
+      "word": "whereas",
+      "pos": "conj.",
+      "meanings": [
+        "然而、但是",
+        "尽管"
+      ]
+    },
+    {
+      "word": "rumour",
+      "pos": "n.",
+      "meanings": [
+        "谣言、传闻"
+      ]
+    },
+    {
+      "word": "presume",
+      "pos": "vt./vi.",
+      "meanings": [
+        "假设、假定"
+      ]
+    },
+    {
+      "word": "fare",
+      "pos": "n.",
+      "meanings": [
+        "车费、船费、飞机票价"
+      ]
+    },
+    {
+      "word": "weekly",
+      "pos": "adj./n.",
+      "meanings": [
+        "每周的",
+        "周刊"
+      ]
+    },
+    {
+      "word": "on a basis",
+      "pos": "phr.",
+      "meanings": [
+        "根据",
+        "以……的方式（基准）"
+      ]
+    },
+    {
+      "word": "calculate",
+      "pos": "vt.",
+      "meanings": [
+        "计算、核算",
+        "预测"
+      ]
+    },
+    {
+      "word": "chairwoman",
+      "pos": "n.",
+      "meanings": [
+        "女主席、女董事长、女委员长"
+      ]
+    },
+    {
+      "word": "gramme/ɡram",
+      "pos": "n.",
+      "meanings": [
+        "克（重量单位）"
+      ]
+    },
+    {
+      "word": "flour",
+      "pos": "n.",
+      "meanings": [
+        "面粉",
+        "（谷物磨成的）粉"
+      ]
+    },
+    {
+      "word": "venue",
+      "pos": "n.",
+      "meanings": [
+        "活动场地（如音乐厅、会场等）"
+      ]
+    },
+    {
+      "word": "salesman",
+      "pos": "n.",
+      "meanings": [
+        "售货员、推销员"
+      ]
+    },
+    {
+      "word": "alien",
+      "pos": "n./adj.",
+      "meanings": [
+        "外星人（生物）",
+        "外国人",
+        "陌生的",
+        "外星的",
+        "外国的"
+      ]
+    },
+    {
+      "word": "pros and cons",
+      "pos": "phr.",
+      "meanings": [
+        "事物的利与弊、支持与反对"
+      ]
+    },
+    {
+      "word": "blurred",
+      "pos": "adj.",
+      "meanings": [
+        "模糊不清的、难以区分的"
+      ]
+    },
+    {
+      "word": "superior",
+      "pos": "adj.",
+      "meanings": [
+        "更好的",
+        "占优势的",
+        "（在级别或重要性上）更高的"
+      ]
+    },
+    {
+      "word": "superior to",
+      "pos": "phr.",
+      "meanings": [
+        "比……更好、更胜一筹"
+      ]
+    },
+    {
+      "word": "take over",
+      "pos": "phr.",
+      "meanings": [
+        "占上风、取而代之",
+        "接管、接手"
+      ]
+    },
+    {
+      "word": "inaction",
+      "pos": "n.",
+      "meanings": [
+        "无行动、不采取措施"
+      ]
+    },
+    {
+      "word": "conflict with",
+      "pos": "phr.",
+      "meanings": [
+        "与……冲突或抵触"
+      ]
+    },
+    {
+      "word": "labour",
+      "pos": "n./vi.",
+      "meanings": [
+        "劳动（者）、体力劳动",
+        "奋斗、努力工作"
+      ]
+    },
+    {
+      "word": "leather",
+      "pos": "n.",
+      "meanings": [
+        "皮革",
+        "皮衣、皮外套"
+      ]
+    },
+    {
+      "word": "lever",
+      "pos": "n.",
+      "meanings": [
+        "操纵杆",
+        "杠杆"
+      ]
+    },
+    {
+      "word": "panel",
+      "pos": "n.",
+      "meanings": [
+        "控制板、仪表盘",
+        "专家咨询组"
+      ]
+    },
+    {
+      "word": "inch",
+      "pos": "n.",
+      "meanings": [
+        "英寸（长度单位，等于2.54厘米）"
+      ]
+    },
+    {
+      "word": "backwards",
+      "pos": "adv.",
+      "meanings": [
+        "向后、倒着、往回"
+      ]
+    },
+    {
+      "word": "grip",
+      "pos": "vt./vi.",
+      "meanings": [
+        "紧握、抓紧"
+      ]
+    },
+    {
+      "word": "hazy",
+      "pos": "adj.",
+      "meanings": [
+        "模糊的、朦胧的",
+        "困惑的"
+      ]
+    },
+    {
+      "word": "niece",
+      "pos": "n.",
+      "meanings": [
+        "侄女、外甥女"
+      ]
+    },
+    {
+      "word": "fetch",
+      "pos": "vt.",
+      "meanings": [
+        "（去）拿来",
+        "（去）请来"
+      ]
+    },
+    {
+      "word": "handkerchief",
+      "pos": "n.",
+      "meanings": [
+        "手帕",
+        "纸巾"
+      ]
+    },
+    {
+      "word": "lamp",
+      "pos": "n.",
+      "meanings": [
+        "灯、台灯"
+      ]
+    },
+    {
+      "word": "turn out",
+      "pos": "phr.",
+      "meanings": [
+        "关掉、熄灭",
+        "在场",
+        "使朝外",
+        "结果是"
+      ]
+    },
+    {
+      "word": "pace",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "速度、步伐、节奏",
+        "确定速度、调整节奏"
+      ]
+    },
+    {
+      "word": "fall away",
+      "pos": "phr.",
+      "meanings": [
+        "（逐渐）减少、消失"
+      ]
+    },
+    {
+      "word": "division",
+      "pos": "n.",
+      "meanings": [
+        "分开、分隔",
+        "差异",
+        "除（法）"
+      ]
+    },
+    {
+      "word": "puff",
+      "pos": "n.",
+      "meanings": [
+        "（烟、气等的）一缕",
+        "少量",
+        "喘息"
+      ]
+    },
+    {
+      "word": "urge",
+      "pos": "n./vt.",
+      "meanings": [
+        "强烈的欲望、冲动",
+        "催促、力劝",
+        "大力推荐"
+      ]
+    },
+    {
+      "word": "have an urge to do",
+      "pos": "phr.",
+      "meanings": [
+        "有强烈的欲望做某事"
+      ]
+    },
+    {
+      "word": "random",
+      "pos": "adj.",
+      "meanings": [
+        "随机的",
+        "不可思议的"
+      ]
+    },
+    {
+      "word": "maximum",
+      "pos": "adj./n.",
+      "meanings": [
+        "最大极限的",
+        "最大量、最大限度"
+      ]
+    },
+    {
+      "word": "explode",
+      "pos": "vi./vt.",
+      "meanings": [
+        "爆炸、爆破"
+      ]
+    },
+    {
+      "word": "jolt",
+      "pos": "vt./vi.",
+      "meanings": [
+        "震动、摇晃、颠簸",
+        "（使）震动、摇晃"
+      ]
+    },
+    {
+      "word": "flip",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）快速翻转",
+        "（用手指）轻抛"
+      ]
+    },
+    {
+      "word": "stun",
+      "pos": "vt.",
+      "meanings": [
+        "使震惊",
+        "使昏迷"
+      ]
+    },
+    {
+      "word": "mud",
+      "pos": "n.",
+      "meanings": [
+        "泥、泥浆"
+      ]
+    },
+    {
+      "word": "overstatement",
+      "pos": "n.",
+      "meanings": [
+        "夸大、夸张"
+      ]
+    }
+  ]
+}

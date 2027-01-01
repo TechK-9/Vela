@@ -1,0 +1,543 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "phrase",
+      "pos": "n.",
+      "meanings": [
+        "短语、词组"
+      ]
+    },
+    {
+      "word": "persuade",
+      "pos": "vt.",
+      "meanings": [
+        "劝说、说服"
+      ]
+    },
+    {
+      "word": "switch",
+      "pos": "n.",
+      "meanings": [
+        "转换、交换",
+        "（使）改变、转变",
+        "开关、转换器、改变"
+      ]
+    },
+    {
+      "word": "switch off/on",
+      "pos": "phr.",
+      "meanings": [
+        "关/开（电灯、机器等）"
+      ]
+    },
+    {
+      "word": "distant",
+      "pos": "adj.",
+      "meanings": [
+        "遥远的、远处的",
+        "疏远的",
+        "心不在焉的"
+      ]
+    },
+    {
+      "word": "secure",
+      "pos": "vt.",
+      "meanings": [
+        "安全的、安心的、可靠的、牢固的",
+        "获得、拴牢、保护"
+      ]
+    },
+    {
+      "word": "knob",
+      "pos": "n.",
+      "meanings": [
+        "旋钮、球形把手"
+      ]
+    },
+    {
+      "word": "appliance",
+      "pos": "n.",
+      "meanings": [
+        "电器、器具"
+      ]
+    },
+    {
+      "word": "remote",
+      "pos": "adj.",
+      "meanings": [
+        "远程的、偏远的"
+      ]
+    },
+    {
+      "word": "remote control",
+      "pos": "phr.",
+      "meanings": [
+        "遥控器、遥控"
+      ]
+    },
+    {
+      "word": "air conditioner",
+      "pos": "phr.",
+      "meanings": [
+        "空调机、空调设备"
+      ]
+    },
+    {
+      "word": "automatic",
+      "pos": "adj.",
+      "meanings": [
+        "自动的"
+      ]
+    },
+    {
+      "word": "integrated",
+      "pos": "adj.",
+      "meanings": [
+        "各部分密切协调的、综合的"
+      ]
+    },
+    {
+      "word": "integrate",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（使）合并、成为一体"
+      ]
+    },
+    {
+      "word": "sensor",
+      "pos": "n.",
+      "meanings": [
+        "传感器、敏感元件"
+      ]
+    },
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "meanings": [
+        "效率高的、有功效的"
+      ]
+    },
+    {
+      "word": "mode",
+      "pos": "n.",
+      "meanings": [
+        "模式、方式、风格"
+      ]
+    },
+    {
+      "word": "routine",
+      "pos": "adj.",
+      "meanings": [
+        "常规、正常顺序",
+        "常规的、日常的"
+      ]
+    },
+    {
+      "word": "daily routine",
+      "pos": "phr.",
+      "meanings": [
+        "日常生活"
+      ]
+    },
+    {
+      "word": "preference",
+      "pos": "n.",
+      "meanings": [
+        "爱好、偏爱"
+      ]
+    },
+    {
+      "word": "instant",
+      "pos": "adj.",
+      "meanings": [
+        "瞬间、片刻",
+        "立即的、速食的、速溶的"
+      ]
+    },
+    {
+      "word": "command",
+      "pos": "vt.",
+      "meanings": [
+        "指令、命令、控制",
+        "命令、控制"
+      ]
+    },
+    {
+      "word": "obey",
+      "pos": "vi./vt.",
+      "meanings": [
+        "服从、遵守"
+      ]
+    },
+    {
+      "word": "warning",
+      "pos": "n.",
+      "meanings": [
+        "警告、警示、先兆"
+      ]
+    },
+    {
+      "word": "constant",
+      "pos": "n.",
+      "meanings": [
+        "不断的、重复的、不变的",
+        "常数、常量"
+      ]
+    },
+    {
+      "word": "early on",
+      "pos": "phr.",
+      "meanings": [
+        "在初期、早先"
+      ]
+    },
+    {
+      "word": "abnormal",
+      "pos": "adj.",
+      "meanings": [
+        "不正常的、反常的"
+      ]
+    },
+    {
+      "word": "critical",
+      "pos": "adj.",
+      "meanings": [
+        "严重的、关键的",
+        "批判性的"
+      ]
+    },
+    {
+      "word": "cancer",
+      "pos": "n.",
+      "meanings": [
+        "癌、癌症、毒瘤"
+      ]
+    },
+    {
+      "word": "potentially",
+      "pos": "adv.",
+      "meanings": [
+        "潜在地、可能地"
+      ]
+    },
+    {
+      "word": "potential",
+      "pos": "n.",
+      "meanings": [
+        "可能的、潜在的",
+        "潜力、可能性"
+      ]
+    },
+    {
+      "word": "leak",
+      "pos": "n.",
+      "meanings": [
+        "漏、渗漏、透露",
+        "漏洞、裂缝、透露"
+      ]
+    },
+    {
+      "word": "electrical",
+      "pos": "adj.",
+      "meanings": [
+        "电的、用电的"
+      ]
+    },
+    {
+      "word": "wiring",
+      "pos": "n.",
+      "meanings": [
+        "电线线路、线路系统"
+      ]
+    },
+    {
+      "word": "wire",
+      "pos": "vt.",
+      "meanings": [
+        "电线、金属丝（或线）",
+        "接通电源、将……连接到"
+      ]
+    },
+    {
+      "word": "detect",
+      "pos": "vt.",
+      "meanings": [
+        "发现、查明"
+      ]
+    },
+    {
+      "word": "relevant",
+      "pos": "adj.",
+      "meanings": [
+        "有关的、有意义的"
+      ]
+    },
+    {
+      "word": "catch fire",
+      "pos": "phr.",
+      "meanings": [
+        "着火"
+      ]
+    },
+    {
+      "word": "fantasy",
+      "pos": "n.",
+      "meanings": [
+        "幻想、想象"
+      ]
+    },
+    {
+      "word": "innovation",
+      "pos": "n.",
+      "meanings": [
+        "创新、创造"
+      ]
+    },
+    {
+      "word": "available",
+      "pos": "adj.",
+      "meanings": [
+        "可获得的、可购得的",
+        "（人）有空的"
+      ]
+    },
+    {
+      "word": "in this sense",
+      "pos": "phr.",
+      "meanings": [
+        "从这种（某种）意义上来讲"
+      ]
+    },
+    {
+      "word": "nevertheless",
+      "pos": "adv.",
+      "meanings": [
+        "尽管如此、不过、然而"
+      ]
+    },
+    {
+      "word": "structure",
+      "pos": "vt.",
+      "meanings": [
+        "结构、体系",
+        "系统安排、精心组织"
+      ]
+    },
+    {
+      "word": "security",
+      "pos": "n.",
+      "meanings": [
+        "保护措施、安全工作"
+      ]
+    },
+    {
+      "word": "crime",
+      "pos": "n.",
+      "meanings": [
+        "犯罪活动、不法行为"
+      ]
+    },
+    {
+      "word": "combine",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）结合、混合"
+      ]
+    },
+    {
+      "word": "nanobot",
+      "pos": "n.",
+      "meanings": [
+        "纳米机器人"
+      ]
+    },
+    {
+      "word": "artificial",
+      "pos": "adj.",
+      "meanings": [
+        "人工的、人造的、假的"
+      ]
+    },
+    {
+      "word": "artificial intelligence",
+      "pos": "phr.",
+      "meanings": [
+        "（AI）人工智能"
+      ]
+    },
+    {
+      "word": "clone",
+      "pos": "n.",
+      "meanings": [
+        "克隆、以无性繁殖技术复制",
+        "克隆动物（或植物）"
+      ]
+    },
+    {
+      "word": "predict",
+      "pos": "vt.",
+      "meanings": [
+        "预测、预言、预料"
+      ]
+    },
+    {
+      "word": "prediction",
+      "pos": "n.",
+      "meanings": [
+        "预测、预言"
+      ]
+    },
+    {
+      "word": "forecast",
+      "pos": "vt./n.",
+      "meanings": [
+        "预测、预报"
+      ]
+    },
+    {
+      "word": "occupation",
+      "pos": "n.",
+      "meanings": [
+        "职业",
+        "占领"
+      ]
+    },
+    {
+      "word": "oppose",
+      "pos": "vt.",
+      "meanings": [
+        "反对、抵制、阻挠"
+      ]
+    },
+    {
+      "word": "hence",
+      "pos": "adv.",
+      "meanings": [
+        "因此、由此"
+      ]
+    },
+    {
+      "word": "cease",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（使）停止、终止"
+      ]
+    },
+    {
+      "word": "deceased",
+      "pos": "adj.",
+      "meanings": [
+        "已死的、亡故的"
+      ]
+    },
+    {
+      "word": "absence",
+      "pos": "n.",
+      "meanings": [
+        "不存在、缺乏、缺席"
+      ]
+    },
+    {
+      "word": "rural",
+      "pos": "adj.",
+      "meanings": [
+        "乡村的、农村的"
+      ]
+    },
+    {
+      "word": "advocate",
+      "pos": "n.",
+      "meanings": [
+        "提倡、支持、拥护",
+        "提倡者、支持者、拥护者"
+      ]
+    },
+    {
+      "word": "emphasis",
+      "pos": "n.",
+      "meanings": [
+        "强调、重视",
+        "重要性"
+      ]
+    },
+    {
+      "word": "luxury",
+      "pos": "n.",
+      "meanings": [
+        "奢华"
+      ]
+    },
+    {
+      "word": "keep in touch with...",
+      "pos": "phr.",
+      "meanings": [
+        "与……保持联系",
+        "了解（某课题或领域的情况）"
+      ]
+    },
+    {
+      "word": "career",
+      "pos": "n.",
+      "meanings": [
+        "职业、事业"
+      ]
+    },
+    {
+      "word": "prospect",
+      "pos": "n.",
+      "meanings": [
+        "可能性、前景"
+      ]
+    },
+    {
+      "word": "resist",
+      "pos": "vi./vt.",
+      "meanings": [
+        "抵制、反抗、抵挡"
+      ]
+    },
+    {
+      "word": "resistance",
+      "pos": "n.",
+      "meanings": [
+        "抵制、反对、抗拒"
+      ]
+    },
+    {
+      "word": "paragraph",
+      "pos": "n.",
+      "meanings": [
+        "段、段落"
+      ]
+    },
+    {
+      "word": "signpost",
+      "pos": "n.",
+      "meanings": [
+        "路标"
+      ]
+    },
+    {
+      "word": "essay",
+      "pos": "n.",
+      "meanings": [
+        "文章"
+      ]
+    },
+    {
+      "word": "accurate",
+      "pos": "adj.",
+      "meanings": [
+        "精确的、准确的"
+      ]
+    },
+    {
+      "word": "librarian",
+      "pos": "n.",
+      "meanings": [
+        "图书管理员、图书馆馆长"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "diverse",
+      "pos": "adj.",
+      "meanings": [
+        "不同的、多种多样的"
+      ]
+    },
+    {
+      "word": "diversity",
+      "pos": "n.",
+      "meanings": [
+        "差异（性）、不同（点）、多样性"
+      ]
+    },
+    {
+      "word": "fortune",
+      "pos": "n.",
+      "meanings": [
+        "机会、运气"
+      ]
+    },
+    {
+      "word": "fortune cookie",
+      "pos": "phr.",
+      "meanings": [
+        "幸运曲奇"
+      ]
+    },
+    {
+      "word": "gumbo",
+      "pos": "n.",
+      "meanings": [
+        "秋葵汤（用秋葵荚做的浓鸡汤或海鲜汤）"
+      ]
+    },
+    {
+      "word": "nachos",
+      "pos": "n.",
+      "meanings": [
+        "墨西哥玉米片"
+      ]
+    },
+    {
+      "word": "chip",
+      "pos": "n.",
+      "meanings": [
+        "（英）炸土豆条、（美）炸薯片",
+        "芯片",
+        "碎片"
+      ]
+    },
+    {
+      "word": "cheese",
+      "pos": "n.",
+      "meanings": [
+        "干酪、奶酪"
+      ]
+    },
+    {
+      "word": "spicy",
+      "pos": "adj.",
+      "meanings": [
+        "加有香料的、辛辣的"
+      ]
+    },
+    {
+      "word": "ethnic",
+      "pos": "adj.",
+      "meanings": [
+        "具有民族特色的、异国风味的",
+        "民族的、种族的"
+      ]
+    },
+    {
+      "word": "admit",
+      "pos": "vi./vt.",
+      "meanings": [
+        "承认",
+        "准许进入（或加入）"
+      ]
+    },
+    {
+      "word": "definitely",
+      "pos": "adv.",
+      "meanings": [
+        "肯定、确实"
+      ]
+    },
+    {
+      "word": "occur",
+      "pos": "vi.",
+      "meanings": [
+        "发生、出现"
+      ]
+    },
+    {
+      "word": "downtown",
+      "pos": "adv.",
+      "meanings": [
+        "在市中心、往市中心"
+      ]
+    },
+    {
+      "word": "mission",
+      "pos": "n.",
+      "meanings": [
+        "传教（区）",
+        "重要任务、使命"
+      ]
+    },
+    {
+      "word": "district",
+      "pos": "n.",
+      "meanings": [
+        "地区、区域"
+      ]
+    },
+    {
+      "word": "graffiti",
+      "pos": "n.",
+      "meanings": [
+        "涂鸦、胡写乱画"
+      ]
+    },
+    {
+      "word": "comic",
+      "pos": "n./adj.",
+      "meanings": [
+        "连环画杂志、漫画杂志",
+        "喜剧演员",
+        "滑稽的、使人发笑的"
+      ]
+    },
+    {
+      "word": "afterwards",
+      "pos": "adv.",
+      "meanings": [
+        "以后、后来"
+      ]
+    },
+    {
+      "word": "head to",
+      "pos": "phr.",
+      "meanings": [
+        "（朝……）前进、（向……）去"
+      ]
+    },
+    {
+      "word": "historical",
+      "pos": "adj.",
+      "meanings": [
+        "（有关）历史的"
+      ]
+    },
+    {
+      "word": "seek",
+      "pos": "vt./vi.",
+      "meanings": [
+        "寻找、寻求",
+        "争取",
+        "（向人）请求"
+      ]
+    },
+    {
+      "word": "seek one's fortune",
+      "pos": "phr.",
+      "meanings": [
+        "寻找成功致富之路、闯世界"
+      ]
+    },
+    {
+      "word": "earn",
+      "pos": "vt./vi.",
+      "meanings": [
+        "挣得、赚得",
+        "赢得、博得"
+      ]
+    },
+    {
+      "word": "earn a living",
+      "pos": "phr.",
+      "meanings": [
+        "谋生"
+      ]
+    },
+    {
+      "word": "immigrant",
+      "pos": "n.",
+      "meanings": [
+        "（外来）移民、外侨"
+      ]
+    },
+    {
+      "word": "select",
+      "pos": "vt.",
+      "meanings": [
+        "选择、挑选",
+        "选拔"
+      ]
+    },
+    {
+      "word": "china",
+      "pos": "n.",
+      "meanings": [
+        "瓷、瓷器"
+      ]
+    },
+    {
+      "word": "jazz",
+      "pos": "n.",
+      "meanings": [
+        "爵士乐"
+      ]
+    },
+    {
+      "word": "bar",
+      "pos": "n.",
+      "meanings": [
+        "酒吧、小吃店、小馆子"
+      ]
+    },
+    {
+      "word": "diagram",
+      "pos": "n.",
+      "meanings": [
+        "简图、图解、图表、示意图"
+      ]
+    },
+    {
+      "word": "journal",
+      "pos": "n.",
+      "meanings": [
+        "日志、日记",
+        "报纸、刊物"
+      ]
+    },
+    {
+      "word": "claim",
+      "pos": "vt./n.",
+      "meanings": [
+        "夺取（生命）",
+        "宣称、断言"
+      ]
+    },
+    {
+      "word": "series",
+      "pos": "n.",
+      "meanings": [
+        "一系列、连续、接连"
+      ]
+    },
+    {
+      "word": "series of",
+      "pos": "phr.",
+      "meanings": [
+        "一系列或一连串（事件）"
+      ]
+    },
+    {
+      "word": "apart from",
+      "pos": "phr.",
+      "meanings": [
+        "除了……外（还）",
+        "此外"
+      ]
+    },
+    {
+      "word": "minority",
+      "pos": "n.",
+      "meanings": [
+        "少数民族",
+        "少数派、少数人"
+      ]
+    },
+    {
+      "word": "escape",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "逃走、逃脱、避开",
+        "逃跑、解脱"
+      ]
+    },
+    {
+      "word": "bring about",
+      "pos": "phr.",
+      "meanings": [
+        "导致、引起"
+      ]
+    },
+    {
+      "word": "financial",
+      "pos": "adj.",
+      "meanings": [
+        "财政的、财务的、金融的"
+      ]
+    },
+    {
+      "word": "poetry",
+      "pos": "n.",
+      "meanings": [
+        "诗集",
+        "诗歌、诗作"
+      ]
+    },
+    {
+      "word": "jeans",
+      "pos": "n.",
+      "meanings": [
+        "牛仔裤"
+      ]
+    },
+    {
+      "word": "boot",
+      "pos": "n.",
+      "meanings": [
+        "靴子"
+      ]
+    },
+    {
+      "word": "mushroom",
+      "pos": "n.",
+      "meanings": [
+        "蘑菇"
+      ]
+    },
+    {
+      "word": "poisonous",
+      "pos": "adj.",
+      "meanings": [
+        "引起中毒的、有毒的、分泌毒素的"
+      ]
+    },
+    {
+      "word": "poison",
+      "pos": "n./vt.",
+      "meanings": [
+        "毒物、毒药、毒素",
+        "毒死、毒害"
+      ]
+    },
+    {
+      "word": "fold",
+      "pos": "vt./vi.",
+      "meanings": [
+        "包、裹",
+        "折叠",
+        "（可）折小、（可）叠平"
+      ]
+    },
+    {
+      "word": "super",
+      "pos": "adv./adj.",
+      "meanings": [
+        "特别、格外",
+        "顶好的、超级的"
+      ]
+    },
+    {
+      "word": "collection",
+      "pos": "n.",
+      "meanings": [
+        "作品集",
+        "收集物、收藏品"
+      ]
+    },
+    {
+      "word": "accessory",
+      "pos": "n.",
+      "meanings": [
+        "配饰、附件、配件"
+      ]
+    },
+    {
+      "word": "souvenir",
+      "pos": "n.",
+      "meanings": [
+        "纪念物、纪念品"
+      ]
+    },
+    {
+      "word": "percentage",
+      "pos": "n.",
+      "meanings": [
+        "百分率、百分比"
+      ]
+    },
+    {
+      "word": "climate",
+      "pos": "n.",
+      "meanings": [
+        "气候"
+      ]
+    },
+    {
+      "word": "mild",
+      "pos": "phr.",
+      "meanings": [
+        "温和的、和善的",
+        "轻微的"
+      ]
+    },
+    {
+      "word": "settle",
+      "pos": "vt./vi.",
+      "meanings": [
+        "定居",
+        "结束（争论）、解决（纠纷）"
+      ]
+    },
+    {
+      "word": "construction",
+      "pos": "n.",
+      "meanings": [
+        "建筑、建造、建造物",
+        "（句子、短语等的）结构"
+      ]
+    },
+    {
+      "word": "material",
+      "pos": "n./adj.",
+      "meanings": [
+        "材料、布料、素材",
+        "物质的、实际的"
+      ]
+    },
+    {
+      "word": "to name but a few",
+      "pos": "phr.",
+      "meanings": [
+        "仅举几例"
+      ]
+    },
+    {
+      "word": "tai chi",
+      "pos": "n.",
+      "meanings": [
+        "太极拳"
+      ]
+    },
+    {
+      "word": "clothing",
+      "pos": "n.",
+      "meanings": [
+        "衣服、服装"
+      ]
+    },
+    {
+      "word": "herbal",
+      "pos": "adj.",
+      "meanings": [
+        "药草的、香草的"
+      ]
+    },
+    {
+      "word": "suit",
+      "pos": "vt./n.",
+      "meanings": [
+        "适合、合身",
+        "满足……需要",
+        "相配",
+        "西服、套装"
+      ]
+    },
+    {
+      "word": "first hand",
+      "pos": "phr.",
+      "meanings": [
+        "第一手、亲自"
+      ]
+    },
+    {
+      "word": "item",
+      "pos": "n.",
+      "meanings": [
+        "项目",
+        "一件商品（或物品）",
+        "一条（新闻）"
+      ]
+    },
+    {
+      "word": "contain",
+      "pos": "vt.",
+      "meanings": [
+        "包含、含有、容纳"
+      ]
+    },
+    {
+      "word": "neat adj",
+      "pos": "phr.",
+      "meanings": [
+        "极好的",
+        "整洁的、整齐的"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "graph",
+      "pos": "n.",
+      "meanings": [
+        "图、图表",
+        "曲线图"
+      ]
+    },
+    {
+      "word": "emission",
+      "pos": "n.",
+      "meanings": [
+        "排放物、散发物",
+        "排放"
+      ]
+    },
+    {
+      "word": "melt",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（使）融化、熔化",
+        "软化"
+      ]
+    },
+    {
+      "word": "starve",
+      "pos": "vi./vt.",
+      "meanings": [
+        "（使）挨饿、饿死"
+      ]
+    },
+    {
+      "word": "seal",
+      "pos": "n.",
+      "meanings": [
+        "海豹"
+      ]
+    },
+    {
+      "word": "ecology",
+      "pos": "n.",
+      "meanings": [
+        "生态",
+        "生态学"
+      ]
+    },
+    {
+      "word": "release",
+      "pos": "vt./n.",
+      "meanings": [
+        "排放、释放",
+        "发布"
+      ]
+    },
+    {
+      "word": "methane",
+      "pos": "n.",
+      "meanings": [
+        "甲烷、沼气"
+      ]
+    },
+    {
+      "word": "carbon",
+      "pos": "n.",
+      "meanings": [
+        "碳"
+      ]
+    },
+    {
+      "word": "dioxide",
+      "pos": "n.",
+      "meanings": [
+        "二氧化物"
+      ]
+    },
+    {
+      "word": "carbon dioxide",
+      "pos": "phr.",
+      "meanings": [
+        "二氧化碳"
+      ]
+    },
+    {
+      "word": "habitable",
+      "pos": "adj.",
+      "meanings": [
+        "适合居住的"
+      ]
+    },
+    {
+      "word": "sustain",
+      "pos": "vt.",
+      "meanings": [
+        "维持",
+        "遭受",
+        "承受住"
+      ]
+    },
+    {
+      "word": "sustainable",
+      "pos": "adj.",
+      "meanings": [
+        "可持续的",
+        "合理利用的"
+      ]
+    },
+    {
+      "word": "fossil",
+      "pos": "n.",
+      "meanings": [
+        "化石"
+      ]
+    },
+    {
+      "word": "fuel",
+      "pos": "n.",
+      "meanings": [
+        "燃料",
+        "刺激性言行"
+      ]
+    },
+    {
+      "word": "fossil fuel",
+      "pos": "phr.",
+      "meanings": [
+        "化石燃料（如煤或石油）"
+      ]
+    },
+    {
+      "word": "comprehensive",
+      "pos": "adj.",
+      "meanings": [
+        "全部的、所有的",
+        "详尽的"
+      ]
+    },
+    {
+      "word": "worldwide",
+      "pos": "adv./adj.",
+      "meanings": [
+        "遍及全球地",
+        "世界各地的、影响全世界的"
+      ]
+    },
+    {
+      "word": "trend",
+      "pos": "n.",
+      "meanings": [
+        "趋势、趋向、动向"
+      ]
+    },
+    {
+      "word": "frequently",
+      "pos": "adv.",
+      "meanings": [
+        "频繁地、经常"
+      ]
+    },
+    {
+      "word": "broadcast",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "播送、广播",
+        "传播",
+        "广播节目、电视节目"
+      ]
+    },
+    {
+      "word": "policy",
+      "pos": "n.",
+      "meanings": [
+        "政策、方针",
+        "原则"
+      ]
+    },
+    {
+      "word": "footprint",
+      "pos": "n.",
+      "meanings": [
+        "足迹",
+        "（某物所占的）空间量、面积"
+      ]
+    },
+    {
+      "word": "restrict",
+      "pos": "vt.",
+      "meanings": [
+        "限制、限定",
+        "束缚"
+      ]
+    },
+    {
+      "word": "restriction",
+      "pos": "n.",
+      "meanings": [
+        "限制规定、限制法规",
+        "约束"
+      ]
+    },
+    {
+      "word": "seize",
+      "pos": "vt.",
+      "meanings": [
+        "抓住、夺取",
+        "控制"
+      ]
+    },
+    {
+      "word": "basin",
+      "pos": "n.",
+      "meanings": [
+        "流域、盆地",
+        "盆"
+      ]
+    },
+    {
+      "word": "penguin",
+      "pos": "n.",
+      "meanings": [
+        "企鹅"
+      ]
+    },
+    {
+      "word": "reform",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "改革",
+        "（使）改正、改造",
+        "改革、变革、改良"
+      ]
+    },
+    {
+      "word": "undergo",
+      "pos": "vt.",
+      "meanings": [
+        "经历、经受（变化、不快等）"
+      ]
+    },
+    {
+      "word": "implement",
+      "pos": "vt.",
+      "meanings": [
+        "使生效",
+        "贯彻、执行"
+      ]
+    },
+    {
+      "word": "harmonious",
+      "pos": "adj.",
+      "meanings": [
+        "和谐的"
+      ]
+    },
+    {
+      "word": "moderate",
+      "pos": "adj./vi./vt.",
+      "meanings": [
+        "适度的、中等的",
+        "温和的",
+        "缓和、使适中"
+      ]
+    },
+    {
+      "word": "submit",
+      "pos": "vt./vi.",
+      "meanings": [
+        "提交、呈递",
+        "屈服"
+      ]
+    },
+    {
+      "word": "annual",
+      "pos": "adj./n.",
+      "meanings": [
+        "每年的、一年的",
+        "年刊、年鉴"
+      ]
+    },
+    {
+      "word": "tropical",
+      "pos": "adj.",
+      "meanings": [
+        "热带的、来自热带的"
+      ]
+    },
+    {
+      "word": "chaos",
+      "pos": "n.",
+      "meanings": [
+        "混乱、杂乱、紊乱"
+      ]
+    },
+    {
+      "word": "on behalf",
+      "pos": "phr.",
+      "meanings": [
+        "代表（代替）某人"
+      ]
+    },
+    {
+      "word": "nuclear",
+      "pos": "adj.",
+      "meanings": [
+        "原子能的、核能的",
+        "原子核的"
+      ]
+    },
+    {
+      "word": "sensitive",
+      "pos": "adj.",
+      "meanings": [
+        "敏感的",
+        "善解人意的",
+        "灵敏的"
+      ]
+    },
+    {
+      "word": "jungle",
+      "pos": "n.",
+      "meanings": [
+        "（热带）丛林、密林"
+      ]
+    },
+    {
+      "word": "smog",
+      "pos": "n.",
+      "meanings": [
+        "烟雾（烟与雾混合的空气污染物）"
+      ]
+    },
+    {
+      "word": "originate",
+      "pos": "vi./vt.",
+      "meanings": [
+        "起源、发源",
+        "创立"
+      ]
+    },
+    {
+      "word": "volume",
+      "pos": "n.",
+      "meanings": [
+        "量、体积",
+        "（成套书籍中的）一卷"
+      ]
+    },
+    {
+      "word": "garbage",
+      "pos": "n.",
+      "meanings": [
+        "垃圾、废物"
+      ]
+    },
+    {
+      "word": "enterprise",
+      "pos": "n.",
+      "meanings": [
+        "公司、企业",
+        "事业"
+      ]
+    },
+    {
+      "word": "restore",
+      "pos": "vt.",
+      "meanings": [
+        "恢复、使复原",
+        "修复"
+      ]
+    },
+    {
+      "word": "conservation",
+      "pos": "n.",
+      "meanings": [
+        "对（环境、文物等）保护",
+        "保持"
+      ]
+    },
+    {
+      "word": "dozen",
+      "pos": "n.",
+      "meanings": [
+        "（一）打、十二个"
+      ]
+    },
+    {
+      "word": "dozens of",
+      "pos": "phr.",
+      "meanings": [
+        "许多",
+        "很多"
+      ]
+    },
+    {
+      "word": "regulation",
+      "pos": "n.",
+      "meanings": [
+        "章程、规章制度"
+      ]
+    },
+    {
+      "word": "disposal",
+      "pos": "n.",
+      "meanings": [
+        "去掉、清除",
+        "处理"
+      ]
+    },
+    {
+      "word": "inspection",
+      "pos": "n.",
+      "meanings": [
+        "检查、查看、视察"
+      ]
+    },
+    {
+      "word": "fine",
+      "pos": "vt.",
+      "meanings": [
+        "对……处以罚款"
+      ]
+    },
+    {
+      "word": "campaign",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "运动",
+        "战役",
+        "参加运动、领导运动"
+      ]
+    },
+    {
+      "word": "waterway",
+      "pos": "n.",
+      "meanings": [
+        "水道、航道"
+      ]
+    },
+    {
+      "word": "tolerate",
+      "pos": "vt.",
+      "meanings": [
+        "忍受",
+        "包容、容许"
+      ]
+    },
+    {
+      "word": "agenda",
+      "pos": "n.",
+      "meanings": [
+        "议程表、议事日程"
+      ]
+    }
+  ]
+}

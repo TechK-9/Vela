@@ -1,0 +1,474 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "blog",
+      "pos": "n./vt.",
+      "meanings": [
+        "博客",
+        "写博客"
+      ]
+    },
+    {
+      "word": "blog post",
+      "pos": "phr.",
+      "meanings": [
+        "博文、博客帖子"
+      ]
+    },
+    {
+      "word": "blogger",
+      "pos": "n.",
+      "meanings": [
+        "博客作者、博主"
+      ]
+    },
+    {
+      "word": "engine",
+      "pos": "n.",
+      "meanings": [
+        "引擎、发动机",
+        "火车头"
+      ]
+    },
+    {
+      "word": "search engine",
+      "pos": "phr.",
+      "meanings": [
+        "（互联网上的）搜索引擎"
+      ]
+    },
+    {
+      "word": "chat",
+      "pos": "vi.",
+      "meanings": [
+        "聊天、闲聊"
+      ]
+    },
+    {
+      "word": "stream",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "流播（不用下载直接在互联网上播放音视频）",
+        "流出、流动",
+        "小河、溪流"
+      ]
+    },
+    {
+      "word": "identity",
+      "pos": "n.",
+      "meanings": [
+        "身份",
+        "个性"
+      ]
+    },
+    {
+      "word": "identity card",
+      "pos": "phr.",
+      "meanings": [
+        "身份证"
+      ]
+    },
+    {
+      "word": "convenient",
+      "pos": "adj.",
+      "meanings": [
+        "方便的、近便的"
+      ]
+    },
+    {
+      "word": "cash",
+      "pos": "n.",
+      "meanings": [
+        "现金、金钱"
+      ]
+    },
+    {
+      "word": "update",
+      "pos": "vi./n.",
+      "meanings": [
+        "更新",
+        "向……提供最新信息",
+        "最新消息"
+      ]
+    },
+    {
+      "word": "database",
+      "pos": "n.",
+      "meanings": [
+        "数据库、资料库"
+      ]
+    },
+    {
+      "word": "software",
+      "pos": "n.",
+      "meanings": [
+        "软件"
+      ]
+    },
+    {
+      "word": "network",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "（互联）网络",
+        "网状系统",
+        "人际网",
+        "将……连接成网络、联播",
+        "建立工作关系"
+      ]
+    },
+    {
+      "word": "stuck",
+      "pos": "adj.",
+      "meanings": [
+        "卡住",
+        "陷（入）、困（于）"
+      ]
+    },
+    {
+      "word": "keep sb company",
+      "pos": "phr.",
+      "meanings": [
+        "陪伴某人"
+      ]
+    },
+    {
+      "word": "surf",
+      "pos": "vt./vi.",
+      "meanings": [
+        "浏览",
+        "冲浪"
+      ]
+    },
+    {
+      "word": "benefit",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "益处",
+        "使受益",
+        "得益于"
+      ]
+    },
+    {
+      "word": "distance",
+      "pos": "n.",
+      "meanings": [
+        "距离"
+      ]
+    },
+    {
+      "word": "inspire",
+      "pos": "vt.",
+      "meanings": [
+        "鼓舞、激励",
+        "启发思考"
+      ]
+    },
+    {
+      "word": "now that",
+      "pos": "phr.",
+      "meanings": [
+        "既然、由于"
+      ]
+    },
+    {
+      "word": "access",
+      "pos": "n./vt.",
+      "meanings": [
+        "通道",
+        "（使用、查阅、接近或面见的）机会",
+        "进入、使用、获取"
+      ]
+    },
+    {
+      "word": "charity",
+      "pos": "n.",
+      "meanings": [
+        "慈善",
+        "慈善机构（或组织）"
+      ]
+    },
+    {
+      "word": "go through",
+      "pos": "phr.",
+      "meanings": [
+        "经历、度过",
+        "通读"
+      ]
+    },
+    {
+      "word": "tough",
+      "pos": "adj.",
+      "meanings": [
+        "艰难的",
+        "严厉的"
+      ]
+    },
+    {
+      "word": "province",
+      "pos": "n.",
+      "meanings": [
+        "省"
+      ]
+    },
+    {
+      "word": "conference",
+      "pos": "n.",
+      "meanings": [
+        "会议、研讨会",
+        "正式会谈"
+      ]
+    },
+    {
+      "word": "resident",
+      "pos": "n./adj.",
+      "meanings": [
+        "居民",
+        "（美国的）住院医生",
+        "（在某地）居住的"
+      ]
+    },
+    {
+      "word": "plus",
+      "pos": "conj./n./prep.",
+      "meanings": [
+        "而且、此外",
+        "加号",
+        "优势",
+        "加、另加"
+      ]
+    },
+    {
+      "word": "function",
+      "pos": "n./vi.",
+      "meanings": [
+        "功能、作用、机能",
+        "起作用",
+        "正常工作、运转"
+      ]
+    },
+    {
+      "word": "battery",
+      "pos": "n.",
+      "meanings": [
+        "电池"
+      ]
+    },
+    {
+      "word": "confirm",
+      "pos": "vt.",
+      "meanings": [
+        "确认",
+        "使确信"
+      ]
+    },
+    {
+      "word": "Wi-Fi",
+      "pos": "n.",
+      "meanings": [
+        "无线保真（用无线电波而非网线在计算机网络传输数据的系统）"
+      ]
+    },
+    {
+      "word": "press",
+      "pos": "vt.",
+      "meanings": [
+        "按、压",
+        "敦促"
+      ]
+    },
+    {
+      "word": "button",
+      "pos": "n.",
+      "meanings": [
+        "按钮",
+        "纽扣"
+      ]
+    },
+    {
+      "word": "file",
+      "pos": "n.",
+      "meanings": [
+        "文件",
+        "文件夹",
+        "档案"
+      ]
+    },
+    {
+      "word": "in shape",
+      "pos": "phr.",
+      "meanings": [
+        "状况良好"
+      ]
+    },
+    {
+      "word": "keep track of",
+      "pos": "phr.",
+      "meanings": [
+        "掌握……的最新消息、了解……的动态"
+      ]
+    },
+    {
+      "word": "discount",
+      "pos": "n./vt.",
+      "meanings": [
+        "折扣",
+        "打折"
+      ]
+    },
+    {
+      "word": "account",
+      "pos": "n.",
+      "meanings": [
+        "账户",
+        "描述"
+      ]
+    },
+    {
+      "word": "click",
+      "pos": "vt./vi.",
+      "meanings": [
+        "点击"
+      ]
+    },
+    {
+      "word": "privacy",
+      "pos": "n.",
+      "meanings": [
+        "隐私、私密"
+      ]
+    },
+    {
+      "word": "theft",
+      "pos": "n.",
+      "meanings": [
+        "偷（窃）",
+        "盗窃罪"
+      ]
+    },
+    {
+      "word": "rude",
+      "pos": "adj.",
+      "meanings": [
+        "粗鲁的、无礼的"
+      ]
+    },
+    {
+      "word": "target",
+      "pos": "n./vt.",
+      "meanings": [
+        "目标、对象",
+        "靶子",
+        "把……作为攻击目标"
+      ]
+    },
+    {
+      "word": "troll",
+      "pos": "n.",
+      "meanings": [
+        "发挑衅帖子的人",
+        "恶意挑衅的帖子"
+      ]
+    },
+    {
+      "word": "cyberbully",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "网霸",
+        "网络欺凌"
+      ]
+    },
+    {
+      "word": "false",
+      "pos": "adj.",
+      "meanings": [
+        "假的、错误的"
+      ]
+    },
+    {
+      "word": "particular",
+      "pos": "adj.",
+      "meanings": [
+        "特定的、特别的",
+        "讲究的"
+      ]
+    },
+    {
+      "word": "embarrassing",
+      "pos": "adj.",
+      "meanings": [
+        "让人难堪（尴尬、害羞）的"
+      ]
+    },
+    {
+      "word": "make fun of",
+      "pos": "phr.",
+      "meanings": [
+        "取笑、戏弄"
+      ]
+    },
+    {
+      "word": "upset",
+      "pos": "adj./vt.",
+      "meanings": [
+        "心烦的、苦恼的、沮丧的",
+        "使烦恼、使生气",
+        "搅乱"
+      ]
+    },
+    {
+      "word": "guideline",
+      "pos": "n.",
+      "meanings": [
+        "准则、指导原则"
+      ]
+    },
+    {
+      "word": "author",
+      "pos": "n.",
+      "meanings": [
+        "作者、作家"
+      ]
+    },
+    {
+      "word": "tip",
+      "pos": "n.",
+      "meanings": [
+        "忠告",
+        "诀窍",
+        "实用的提示"
+      ]
+    },
+    {
+      "word": "familiar",
+      "pos": "adj.",
+      "meanings": [
+        "熟悉、熟知"
+      ]
+    },
+    {
+      "word": "keep in mind",
+      "pos": "phr.",
+      "meanings": [
+        "牢记"
+      ]
+    },
+    {
+      "word": "define",
+      "pos": "vt.",
+      "meanings": [
+        "给……下定义",
+        "界定、解释"
+      ]
+    },
+    {
+      "word": "case",
+      "pos": "n.",
+      "meanings": [
+        "盒、箱",
+        "情况",
+        "案件"
+      ]
+    }
+  ]
+}

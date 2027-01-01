@@ -1,0 +1,646 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "moral",
+      "pos": "adj./n.",
+      "meanings": [
+        "道德的、道义上的",
+        "品行",
+        "道德",
+        "寓意"
+      ]
+    },
+    {
+      "word": "virtue",
+      "pos": "n.",
+      "meanings": [
+        "高尚的道德、美德、优秀品质"
+      ]
+    },
+    {
+      "word": "dilemma",
+      "pos": "n.",
+      "meanings": [
+        "进退两难的境地、困境"
+      ]
+    },
+    {
+      "word": "moral dilemma",
+      "pos": "phr.",
+      "meanings": [
+        "道德困境"
+      ]
+    },
+    {
+      "word": "faint",
+      "pos": "vi./adj.",
+      "meanings": [
+        "昏倒、晕厥",
+        "不清楚的、微弱的"
+      ]
+    },
+    {
+      "word": "illustrate",
+      "pos": "vt.",
+      "meanings": [
+        "（举例）说明、阐明",
+        "给（书或文章）加插图"
+      ]
+    },
+    {
+      "word": "precious",
+      "pos": "adj.",
+      "meanings": [
+        "珍稀的、宝贵的"
+      ]
+    },
+    {
+      "word": "entrust",
+      "pos": "vt.",
+      "meanings": [
+        "委托、交付"
+      ]
+    },
+    {
+      "word": "carry sb through sth",
+      "pos": "phr.",
+      "meanings": [
+        "帮助某人渡过难关"
+      ]
+    },
+    {
+      "word": "marriage",
+      "pos": "n.",
+      "meanings": [
+        "结婚、婚姻"
+      ]
+    },
+    {
+      "word": "majority",
+      "pos": "n.",
+      "meanings": [
+        "大部分、大多数"
+      ]
+    },
+    {
+      "word": "complain",
+      "pos": "vi./vt.",
+      "meanings": [
+        "抱怨、发牢骚"
+      ]
+    },
+    {
+      "word": "tuition",
+      "pos": "n.",
+      "meanings": [
+        "（小组）教学、讲课"
+      ]
+    },
+    {
+      "word": "fee",
+      "pos": "n.",
+      "meanings": [
+        "专业服务费、报酬"
+      ]
+    },
+    {
+      "word": "tuition fees",
+      "pos": "phr.",
+      "meanings": [
+        "学费"
+      ]
+    },
+    {
+      "word": "respond",
+      "pos": "vt./vi.",
+      "meanings": [
+        "回答、回复",
+        "做出反应、回应"
+      ]
+    },
+    {
+      "word": "response",
+      "pos": "n.",
+      "meanings": [
+        "反应",
+        "回答、回复"
+      ]
+    },
+    {
+      "word": "union",
+      "pos": "n.",
+      "meanings": [
+        "协会、联合会、工会"
+      ]
+    },
+    {
+      "word": "scholarship",
+      "pos": "n.",
+      "meanings": [
+        "奖学金"
+      ]
+    },
+    {
+      "word": "hire",
+      "pos": "vt./n.",
+      "meanings": [
+        "聘任、雇用",
+        "租用、租借"
+      ]
+    },
+    {
+      "word": "physician",
+      "pos": "n.",
+      "meanings": [
+        "医师、（尤指）内科医生"
+      ]
+    },
+    {
+      "word": "resident physician",
+      "pos": "phr.",
+      "meanings": [
+        "住院医师"
+      ]
+    },
+    {
+      "word": "colleague",
+      "pos": "n.",
+      "meanings": [
+        "同事、同僚"
+      ]
+    },
+    {
+      "word": "reject",
+      "pos": "vt.",
+      "meanings": [
+        "拒绝接受",
+        "不录用"
+      ]
+    },
+    {
+      "word": "rejection",
+      "pos": "n.",
+      "meanings": [
+        "拒绝接受",
+        "否决"
+      ]
+    },
+    {
+      "word": "appoint",
+      "pos": "vt.",
+      "meanings": [
+        "任命、委派"
+      ]
+    },
+    {
+      "word": "clinic",
+      "pos": "n.",
+      "meanings": [
+        "诊所、门诊部"
+      ]
+    },
+    {
+      "word": "faraway",
+      "pos": "adj.",
+      "meanings": [
+        "遥远的"
+      ]
+    },
+    {
+      "word": "elect",
+      "pos": "vt.",
+      "meanings": [
+        "选举、推选"
+      ]
+    },
+    {
+      "word": "election",
+      "pos": "n.",
+      "meanings": [
+        "选举、推选、当选"
+      ]
+    },
+    {
+      "word": "decade",
+      "pos": "n.",
+      "meanings": [
+        "十年、十年期"
+      ]
+    },
+    {
+      "word": "elsewhere",
+      "pos": "adv.",
+      "meanings": [
+        "在别处、去别处"
+      ]
+    },
+    {
+      "word": "tend",
+      "pos": "vt./vi.",
+      "meanings": [
+        "照顾、照料",
+        "倾向、趋于"
+      ]
+    },
+    {
+      "word": "tend to do sth",
+      "pos": "phr.",
+      "meanings": [
+        "易于做某事、往往会发生某事"
+      ]
+    },
+    {
+      "word": "publish",
+      "pos": "vt.",
+      "meanings": [
+        "发表（作品）、出版"
+      ]
+    },
+    {
+      "word": "staff",
+      "pos": "n.",
+      "meanings": [
+        "员工、全体职员"
+      ]
+    },
+    {
+      "word": "retire",
+      "pos": "vi./vt.",
+      "meanings": [
+        "退休、退职",
+        "退出"
+      ]
+    },
+    {
+      "word": "saving",
+      "pos": "n.",
+      "meanings": [
+        "节省物",
+        "节省、节约",
+        "储蓄金、存款"
+      ]
+    },
+    {
+      "word": "kindergarten",
+      "pos": "n.",
+      "meanings": [
+        "学前班、幼儿园"
+      ]
+    },
+    {
+      "word": "principle",
+      "pos": "n.",
+      "meanings": [
+        "道德原则",
+        "法则、原则"
+      ]
+    },
+    {
+      "word": "passive",
+      "pos": "adj.",
+      "meanings": [
+        "被动的、顺从的"
+      ]
+    },
+    {
+      "word": "scared",
+      "pos": "adj.",
+      "meanings": [
+        "害怕的、对……感到惊慌或恐惧的"
+      ]
+    },
+    {
+      "word": "scare",
+      "pos": "vt./vi.",
+      "meanings": [
+        "惊吓、使害怕、受惊吓"
+      ]
+    },
+    {
+      "word": "sharp",
+      "pos": "adj.",
+      "meanings": [
+        "（增长、下跌等）急剧的",
+        "锋利的",
+        "明显的"
+      ]
+    },
+    {
+      "word": "insurance",
+      "pos": "n.",
+      "meanings": [
+        "保险、保险业"
+      ]
+    },
+    {
+      "word": "energetic",
+      "pos": "adj.",
+      "meanings": [
+        "精力充沛的、充满活力的"
+      ]
+    },
+    {
+      "word": "replace",
+      "pos": "vt.",
+      "meanings": [
+        "接替、取代、更换"
+      ]
+    },
+    {
+      "word": "accident",
+      "pos": "n.",
+      "meanings": [
+        "事故、车祸、失事"
+      ]
+    },
+    {
+      "word": "operation",
+      "pos": "n.",
+      "meanings": [
+        "手术",
+        "企业、经营"
+      ]
+    },
+    {
+      "word": "whisper",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "悄声说、耳语、低语",
+        "耳语（声）、低语（声）",
+        "传言、谣传"
+      ]
+    },
+    {
+      "word": "midnight",
+      "pos": "n.",
+      "meanings": [
+        "子夜、午夜"
+      ]
+    },
+    {
+      "word": "import",
+      "pos": "n./vt.",
+      "meanings": [
+        "进口、输入、引进",
+        "进口商品"
+      ]
+    },
+    {
+      "word": "export",
+      "pos": "n./vt.",
+      "meanings": [
+        "出口、输出、传播",
+        "出口商品"
+      ]
+    },
+    {
+      "word": "pole",
+      "pos": "n.",
+      "meanings": [
+        "（行星的）极、地极"
+      ]
+    },
+    {
+      "word": "lap",
+      "pos": "n.",
+      "meanings": [
+        "（坐着时的）大腿部",
+        "（跑道等的）一圈"
+      ]
+    },
+    {
+      "word": "bite",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "咬、叮、蜇",
+        "（咬下的）一口",
+        "咬伤"
+      ]
+    },
+    {
+      "word": "lip",
+      "pos": "n.",
+      "meanings": [
+        "嘴唇"
+      ]
+    },
+    {
+      "word": "assist",
+      "pos": "vt.",
+      "meanings": [
+        "帮助、援助"
+      ]
+    },
+    {
+      "word": "first aid",
+      "pos": "phr.",
+      "meanings": [
+        "急救"
+      ]
+    },
+    {
+      "word": "pass away",
+      "pos": "phr.",
+      "meanings": [
+        "去世"
+      ]
+    },
+    {
+      "word": "chairman",
+      "pos": "n.",
+      "meanings": [
+        "主席、主持人、董事长"
+      ]
+    },
+    {
+      "word": "memory",
+      "pos": "n.",
+      "meanings": [
+        "记忆力",
+        "回忆"
+      ]
+    },
+    {
+      "word": "in memory of",
+      "pos": "phr.",
+      "meanings": [
+        "作为对……的纪念"
+      ]
+    },
+    {
+      "word": "chain",
+      "pos": "n.",
+      "meanings": [
+        "一连串（人或事）",
+        "链子、链条"
+      ]
+    },
+    {
+      "word": "cafe",
+      "pos": "n.",
+      "meanings": [
+        "咖啡馆、小餐馆"
+      ]
+    },
+    {
+      "word": "waitress",
+      "pos": "n.",
+      "meanings": [
+        "（餐馆的）女服务员、女侍者"
+      ]
+    },
+    {
+      "word": "pregnant",
+      "pos": "adj.",
+      "meanings": [
+        "怀孕的、妊娠的"
+      ]
+    },
+    {
+      "word": "disguise",
+      "pos": "vt./n.",
+      "meanings": [
+        "装扮、假扮、掩盖",
+        "伪装、化装用具"
+      ]
+    },
+    {
+      "word": "maple",
+      "pos": "n.",
+      "meanings": [
+        "枫树、槭树"
+      ]
+    },
+    {
+      "word": "cart",
+      "pos": "n.",
+      "meanings": [
+        "手推车",
+        "运货马车"
+      ]
+    },
+    {
+      "word": "spill",
+      "pos": "vt./vi.",
+      "meanings": [
+        "（使）洒出、（使）溢出"
+      ]
+    },
+    {
+      "word": "trip over",
+      "pos": "phr.",
+      "meanings": [
+        "被……绊倒"
+      ]
+    },
+    {
+      "word": "limp",
+      "pos": "vt.",
+      "meanings": [
+        "跛行、一瘸一拐地走"
+      ]
+    },
+    {
+      "word": "tear",
+      "pos": "n.",
+      "meanings": [
+        "眼泪、泪水"
+      ]
+    },
+    {
+      "word": "in tears",
+      "pos": "phr.",
+      "meanings": [
+        "流着泪、含着泪"
+      ]
+    },
+    {
+      "word": "harm",
+      "pos": "n./vt.",
+      "meanings": [
+        "伤害、损害"
+      ]
+    },
+    {
+      "word": "despair",
+      "pos": "n./vt.",
+      "meanings": [
+        "绝望",
+        "感到无望"
+      ]
+    },
+    {
+      "word": "in despair",
+      "pos": "phr.",
+      "meanings": [
+        "处于绝望中"
+      ]
+    },
+    {
+      "word": "might",
+      "pos": "n.",
+      "meanings": [
+        "力量、威力"
+      ]
+    },
+    {
+      "word": "a great deal",
+      "pos": "phr.",
+      "meanings": [
+        "大量"
+      ]
+    },
+    {
+      "word": "fable",
+      "pos": "n.",
+      "meanings": [
+        "寓言、寓言故事"
+      ]
+    },
+    {
+      "word": "court",
+      "pos": "n.",
+      "meanings": [
+        "（网球等的）球场",
+        "法院、法庭"
+      ]
+    },
+    {
+      "word": "flexible",
+      "pos": "adj.",
+      "meanings": [
+        "灵活的、可变通的"
+      ]
+    },
+    {
+      "word": "income",
+      "pos": "n.",
+      "meanings": [
+        "收入、收益"
+      ]
+    },
+    {
+      "word": "per",
+      "pos": "prep.",
+      "meanings": [
+        "每、每一"
+      ]
+    },
+    {
+      "word": "therefore",
+      "pos": "adv.",
+      "meanings": [
+        "因此、所以"
+      ]
+    },
+    {
+      "word": "tension",
+      "pos": "n.",
+      "meanings": [
+        "紧张关系、紧张",
+        "焦虑"
+      ]
+    }
+  ]
+}

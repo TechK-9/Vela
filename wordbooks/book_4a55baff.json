@@ -1,0 +1,413 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "castle",
+      "pos": "n.",
+      "meanings": [
+        "城堡、堡垒"
+      ]
+    },
+    {
+      "word": "apply",
+      "pos": "vi./vt.",
+      "meanings": [
+        "申请、请求",
+        "应用",
+        "涂（油漆、乳剂）"
+      ]
+    },
+    {
+      "word": "apply for",
+      "pos": "phr.",
+      "meanings": [
+        "申请"
+      ]
+    },
+    {
+      "word": "visa",
+      "pos": "n.",
+      "meanings": [
+        "签证"
+      ]
+    },
+    {
+      "word": "rent",
+      "pos": "vt./vi./n.",
+      "meanings": [
+        "租用、出租",
+        "租金为",
+        "租金"
+      ]
+    },
+    {
+      "word": "pack",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "收拾（行李）",
+        "包装",
+        "（商品的）纸包、纸袋、大包"
+      ]
+    },
+    {
+      "word": "amazing",
+      "pos": "adj.",
+      "meanings": [
+        "令人惊奇的、令人惊喜的"
+      ]
+    },
+    {
+      "word": "amazed",
+      "pos": "adj.",
+      "meanings": [
+        "惊奇的、惊喜的"
+      ]
+    },
+    {
+      "word": "arrangement",
+      "pos": "n.",
+      "meanings": [
+        "安排、筹备"
+      ]
+    },
+    {
+      "word": "extremely",
+      "pos": "adv.",
+      "meanings": [
+        "极其、非常"
+      ]
+    },
+    {
+      "word": "source",
+      "pos": "n.",
+      "meanings": [
+        "来源、出处"
+      ]
+    },
+    {
+      "word": "narrow",
+      "pos": "adj./vi./vt.",
+      "meanings": [
+        "狭窄的",
+        "（使）变窄"
+      ]
+    },
+    {
+      "word": "flat",
+      "pos": "adj./n.",
+      "meanings": [
+        "平坦的、扁平的",
+        "公寓、单元房"
+      ]
+    },
+    {
+      "word": "powerful",
+      "pos": "adj.",
+      "meanings": [
+        "强有力的",
+        "有权势的",
+        "有影响力的"
+      ]
+    },
+    {
+      "word": "empire",
+      "pos": "n.",
+      "meanings": [
+        "帝国"
+      ]
+    },
+    {
+      "word": "emperor",
+      "pos": "n.",
+      "meanings": [
+        "皇帝"
+      ]
+    },
+    {
+      "word": "site",
+      "pos": "n.",
+      "meanings": [
+        "地点、位置",
+        "现场"
+      ]
+    },
+    {
+      "word": "take control of",
+      "pos": "phr.",
+      "meanings": [
+        "控制、接管"
+      ]
+    },
+    {
+      "word": "official",
+      "pos": "adj./n.",
+      "meanings": [
+        "官方的、正式的",
+        "公务的",
+        "官员、要员"
+      ]
+    },
+    {
+      "word": "recognise",
+      "pos": "vt.",
+      "meanings": [
+        "辨别出",
+        "承认、认可"
+      ]
+    },
+    {
+      "word": "type",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "类型、种类",
+        "打字"
+      ]
+    },
+    {
+      "word": "flight",
+      "pos": "n.",
+      "meanings": [
+        "空中航行",
+        "航班、航程"
+      ]
+    },
+    {
+      "word": "accommodation",
+      "pos": "n.",
+      "meanings": [
+        "住处、停留处",
+        "膳宿"
+      ]
+    },
+    {
+      "word": "unique",
+      "pos": "adj.",
+      "meanings": [
+        "唯一的",
+        "独特的、特有的"
+      ]
+    },
+    {
+      "word": "path",
+      "pos": "n.",
+      "meanings": [
+        "小路",
+        "路线、道路"
+      ]
+    },
+    {
+      "word": "destination",
+      "pos": "n.",
+      "meanings": [
+        "目的地、终点"
+      ]
+    },
+    {
+      "word": "other than",
+      "pos": "phr.",
+      "meanings": [
+        "除……以外"
+      ]
+    },
+    {
+      "word": "admire",
+      "pos": "vt.",
+      "meanings": [
+        "钦佩、赞赏"
+      ]
+    },
+    {
+      "word": "architecture",
+      "pos": "n.",
+      "meanings": [
+        "建筑设计",
+        "建筑学"
+      ]
+    },
+    {
+      "word": "architect",
+      "pos": "n.",
+      "meanings": [
+        "建筑设计师"
+      ]
+    },
+    {
+      "word": "brochure",
+      "pos": "n.",
+      "meanings": [
+        "资料（或广告）手册"
+      ]
+    },
+    {
+      "word": "package",
+      "pos": "n./vt.",
+      "meanings": [
+        "包裹",
+        "包装盒",
+        "将……包装好"
+      ]
+    },
+    {
+      "word": "package tour",
+      "pos": "phr.",
+      "meanings": [
+        "包价旅游"
+      ]
+    },
+    {
+      "word": "contact",
+      "pos": "vt./n.",
+      "meanings": [
+        "联络、联系",
+        "接触"
+      ]
+    },
+    {
+      "word": "civilisation",
+      "pos": "n.",
+      "meanings": [
+        "文明",
+        "闻名世界"
+      ]
+    },
+    {
+      "word": "make up",
+      "pos": "phr.",
+      "meanings": [
+        "构成、形成"
+      ]
+    },
+    {
+      "word": "soldier",
+      "pos": "n.",
+      "meanings": [
+        "士兵、军人"
+      ]
+    },
+    {
+      "word": "transport",
+      "pos": "n./vt.",
+      "meanings": [
+        "交通运输系统",
+        "运输、运送"
+      ]
+    },
+    {
+      "word": "hike",
+      "pos": "vi./vt./n.",
+      "meanings": [
+        "徒步旅行",
+        "去…远足",
+        "远足"
+      ]
+    },
+    {
+      "word": "economy",
+      "pos": "n.",
+      "meanings": [
+        "经济",
+        "节约"
+      ]
+    },
+    {
+      "word": "economic",
+      "pos": "adj.",
+      "meanings": [
+        "经济（上）的、经济学的"
+      ]
+    },
+    {
+      "word": "credit",
+      "pos": "n.",
+      "meanings": [
+        "借款",
+        "信用",
+        "称赞",
+        "学分"
+      ]
+    },
+    {
+      "word": "credit card",
+      "pos": "phr.",
+      "meanings": [
+        "信用卡"
+      ]
+    },
+    {
+      "word": "detail",
+      "pos": "n.",
+      "meanings": [
+        "细节、详情",
+        "细微之处"
+      ]
+    },
+    {
+      "word": "check in",
+      "pos": "phr.",
+      "meanings": [
+        "（在旅馆、机场等）登记"
+      ]
+    },
+    {
+      "word": "check out",
+      "pos": "phr.",
+      "meanings": [
+        "结账离开（旅馆等）"
+      ]
+    },
+    {
+      "word": "request",
+      "pos": "n./vt.",
+      "meanings": [
+        "（正式或礼貌的）要求、请求"
+      ]
+    },
+    {
+      "word": "view",
+      "pos": "n.",
+      "meanings": [
+        "视野",
+        "景色",
+        "看法"
+      ]
+    },
+    {
+      "word": "sight",
+      "pos": "n.",
+      "meanings": [
+        "景象",
+        "视野",
+        "视力"
+      ]
+    },
+    {
+      "word": "statue",
+      "pos": "n.",
+      "meanings": [
+        "雕塑、雕像"
+      ]
+    },
+    {
+      "word": "tomb",
+      "pos": "n.",
+      "meanings": [
+        "坟墓"
+      ]
+    },
+    {
+      "word": "unearth",
+      "pos": "vt.",
+      "meanings": [
+        "挖掘、发掘"
+      ]
+    },
+    {
+      "word": "comment",
+      "pos": "n./vi./vt.",
+      "meanings": [
+        "议论、评论",
+        "发表意见"
+      ]
+    }
+  ]
+}

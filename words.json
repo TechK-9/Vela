@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "possess",
+      "pos": "vt.",
+      "meanings": [
+        "拥有",
+        "具有"
+      ]
+    },
+    {
+      "word": "provide",
+      "pos": "vt.",
+      "meanings": [
+        "提供",
+        "供应"
+      ]
+    },
+    {
+      "word": "account for",
+      "pos": "phr.",
+      "meanings": [
+        "解释",
+        "占……比例"
+      ]
+    },
+    {
+      "word": "emphasize",
+      "pos": "vt.",
+      "meanings": [
+        "强调",
+        "着重"
+      ]
+    },
+    {
+      "word": "encourage",
+      "pos": "vt.",
+      "meanings": [
+        "鼓励",
+        "鼓舞"
+      ]
+    },
+    {
+      "word": "frequent",
+      "pos": "adj.",
+      "meanings": [
+        "频繁的",
+        "经常的"
+      ]
+    },
+    {
+      "word": "recognize",
+      "pos": "vt.",
+      "meanings": [
+        "认出",
+        "承认"
+      ]
+    },
+    {
+      "word": "remain",
+      "pos": "vi.",
+      "meanings": [
+        "保持",
+        "剩下"
+      ]
+    },
+    {
+      "word": "require",
+      "pos": "vt.",
+      "meanings": [
+        "需要",
+        "规定"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "cholera",
+      "pos": "n.",
+      "meanings": [
+        "霍乱"
+      ]
+    },
+    {
+      "word": "severe",
+      "pos": "adj.",
+      "meanings": [
+        "极为恶劣的、十分严重的",
+        "严厉的"
+      ]
+    },
+    {
+      "word": "diarrhoea",
+      "pos": "n.",
+      "meanings": [
+        "腹泻"
+      ]
+    },
+    {
+      "word": "dehydration",
+      "pos": "n.",
+      "meanings": [
+        "脱水"
+      ]
+    },
+    {
+      "word": "frustrated",
+      "pos": "adj.",
+      "meanings": [
+        "懊恼的、沮丧的、失意的"
+      ]
+    },
+    {
+      "word": "once and for all",
+      "pos": "phr.",
+      "meanings": [
+        "最终地、彻底地"
+      ]
+    },
+    {
+      "word": "contradictory",
+      "pos": "adj.",
+      "meanings": [
+        "相互矛盾的、对立的、不一致的"
+      ]
+    },
+    {
+      "word": "infection",
+      "pos": "n.",
+      "meanings": [
+        "感染、传染"
+      ]
+    },
+    {
+      "word": "infect",
+      "pos": "vt.",
+      "meanings": [
+        "使感染、传染"
+      ]
+    },
+    {
+      "word": "germ",
+      "pos": "n.",
+      "meanings": [
+        "微生物、细菌、病菌"
+      ]
+    },
+    {
+      "word": "subscribe",
+      "pos": "vi.",
+      "meanings": [
+        "认购（股份）",
+        "定期订购",
+        "定期交纳（会费）"
+      ]
+    },
+    {
+      "word": "subscribe to",
+      "pos": "phr.",
+      "meanings": [
+        "同意、赞同"
+      ]
+    },
+    {
+      "word": "proof",
+      "pos": "n.",
+      "meanings": [
+        "证据、证明",
+        "检验"
+      ]
+    },
+    {
+      "word": "multiple",
+      "pos": "adj.",
+      "meanings": [
+        "数量多的、多种多样的"
+      ]
+    },
+    {
+      "word": "pump",
+      "pos": "n.",
+      "meanings": [
+        "泵、抽水机、打气筒"
+      ]
+    },
+    {
+      "word": "water pump",
+      "pos": "phr.",
+      "meanings": [
+        "水泵"
+      ]
+    },
+    {
+      "word": "household",
+      "pos": "n.",
+      "meanings": [
+        "一家人、家庭、同住一所（套）房子的人"
+      ]
+    },
+    {
+      "word": "suspect",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "怀疑、疑有、不信任",
+        "犯罪嫌疑人、可疑对象"
+      ]
+    },
+    {
+      "word": "blame",
+      "pos": "n./vt.",
+      "meanings": [
+        "把……归咎于",
+        "责怪、指责、责备"
+      ]
+    },
+    {
+      "word": "handle",
+      "pos": "n./vt.",
+      "meanings": [
+        "把手、拉手、柄",
+        "处理",
+        "搬动",
+        "操纵（车辆、动物、工具等）"
+      ]
+    },
+    {
+      "word": "intervention",
+      "pos": "n.",
+      "meanings": [
+        "介入、出面、干涉"
+      ]
+    },
+    {
+      "word": "link",
+      "pos": "n./vt.",
+      "meanings": [
+        "联系、纽带",
+        "把……连接起来、相关联"
+      ]
+    },
+    {
+      "word": "raw",
+      "pos": "adj.",
+      "meanings": [
+        "未煮的、生的",
+        "未经处理的、原始的"
+      ]
+    },
+    {
+      "word": "pure",
+      "pos": "adj.",
+      "meanings": [
+        "干净的、纯的、纯粹的"
+      ]
+    },
+    {
+      "word": "substantial",
+      "pos": "adj.",
+      "meanings": [
+        "大量的",
+        "价值巨大的、重大的"
+      ]
+    },
+    {
+      "word": "decrease",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "（使大小、数量等）减少、降低、减小",
+        "减少量"
+      ]
+    },
+    {
+      "word": "thanks to",
+      "pos": "phr.",
+      "meanings": [
+        "幸亏、由于"
+      ]
+    },
+    {
+      "word": "statistic",
+      "pos": "n.",
+      "meanings": [
+        "统计数字、统计资料",
+        "统计学"
+      ]
+    },
+    {
+      "word": "transform",
+      "pos": "vt./vi.",
+      "meanings": [
+        "使改观、使改变形态、改变、转变"
+      ]
+    },
+    {
+      "word": "epidemiology",
+      "pos": "n.",
+      "meanings": [
+        "流行病学"
+      ]
+    },
+    {
+      "word": "microscope",
+      "pos": "n.",
+      "meanings": [
+        "显微镜"
+      ]
+    },
+    {
+      "word": "thinking",
+      "pos": "n.",
+      "meanings": [
+        "思想、思维",
+        "见解"
+      ]
+    },
+    {
+      "word": "protein",
+      "pos": "n.",
+      "meanings": [
+        "蛋白质"
+      ]
+    },
+    {
+      "word": "cell",
+      "pos": "n.",
+      "meanings": [
+        "细胞",
+        "小房间、单间牢房"
+      ]
+    },
+    {
+      "word": "virus",
+      "pos": "n.",
+      "meanings": [
+        "病毒"
+      ]
+    },
+    {
+      "word": "finding",
+      "pos": "n.",
+      "meanings": [
+        "发现、调查结果",
+        "（法律）判决"
+      ]
+    },
+    {
+      "word": "initial",
+      "pos": "adj.",
+      "meanings": [
+        "最初的、开始的、第一的"
+      ]
+    },
+    {
+      "word": "vaccine",
+      "pos": "n.",
+      "meanings": [
+        "疫苗"
+      ]
+    },
+    {
+      "word": "framework",
+      "pos": "n.",
+      "meanings": [
+        "框架、结构"
+      ]
+    },
+    {
+      "word": "theoretical framework",
+      "pos": "phr.",
+      "meanings": [
+        "理论框架"
+      ]
+    },
+    {
+      "word": "solid",
+      "pos": "n./adj.",
+      "meanings": [
+        "可靠的",
+        "坚实的、固体的",
+        "固体"
+      ]
+    },
+    {
+      "word": "cast",
+      "pos": "vt.",
+      "meanings": [
+        "投射、向……投以（视线、笑容等）、投掷"
+      ]
+    },
+    {
+      "word": "shadow",
+      "pos": "n.",
+      "meanings": [
+        "阴影、影子",
+        "背光处"
+      ]
+    },
+    {
+      "word": "rainbow",
+      "pos": "n.",
+      "meanings": [
+        "彩虹"
+      ]
+    },
+    {
+      "word": "pour",
+      "pos": "vt./vi.",
+      "meanings": [
+        "倒出、斟（饮料）",
+        "倾泻"
+      ]
+    },
+    {
+      "word": "concrete",
+      "pos": "n./adj.",
+      "meanings": [
+        "混凝土",
+        "混凝土制的",
+        "确实的、具体的"
+      ]
+    },
+    {
+      "word": "plasma",
+      "pos": "n.",
+      "meanings": [
+        "血浆"
+      ]
+    },
+    {
+      "word": "aerospace",
+      "pos": "n.",
+      "meanings": [
+        "航空航天工业"
+      ]
+    },
+    {
+      "word": "patriotic",
+      "pos": "adj.",
+      "meanings": [
+        "爱国的"
+      ]
+    },
+    {
+      "word": "mechanical",
+      "pos": "adj.",
+      "meanings": [
+        "机械的、发动机的、机器的"
+      ]
+    },
+    {
+      "word": "mechanic",
+      "pos": "n.",
+      "meanings": [
+        "机械师、机械修理工"
+      ]
+    },
+    {
+      "word": "break out",
+      "pos": "phr.",
+      "meanings": [
+        "（战争、打斗等不愉快的事情）突然开始、爆发"
+      ]
+    },
+    {
+      "word": "aviation",
+      "pos": "n.",
+      "meanings": [
+        "航空制造业、航空、飞行"
+      ]
+    },
+    {
+      "word": "defend",
+      "pos": "vt./vi.",
+      "meanings": [
+        "保卫、防守",
+        "辩解"
+      ]
+    },
+    {
+      "word": "jet",
+      "pos": "n.",
+      "meanings": [
+        "喷气式飞机"
+      ]
+    },
+    {
+      "word": "assistant",
+      "pos": "n.",
+      "meanings": [
+        "助理、助手"
+      ]
+    },
+    {
+      "word": "in charge of",
+      "pos": "phr.",
+      "meanings": [
+        "主管、掌管"
+      ]
+    },
+    {
+      "word": "missile",
+      "pos": "n.",
+      "meanings": [
+        "导弹"
+      ]
+    },
+    {
+      "word": "leadership",
+      "pos": "n.",
+      "meanings": [
+        "领导、领导地位",
+        "领导才能"
+      ]
+    },
+    {
+      "word": "trace",
+      "pos": "n./vt.",
+      "meanings": [
+        "追溯、追踪、查出",
+        "痕迹、遗迹、踪迹"
+      ]
+    },
+    {
+      "word": "outstanding",
+      "pos": "adj.",
+      "meanings": [
+        "优秀的、杰出的",
+        "明显的"
+      ]
+    },
+    {
+      "word": "gifted",
+      "pos": "adj.",
+      "meanings": [
+        "有天赋的、有天才的、天资聪慧的"
+      ]
+    },
+    {
+      "word": "come down",
+      "pos": "phr.",
+      "meanings": [
+        "患（病）、染上（小病）"
+      ]
+    },
+    {
+      "word": "abstract",
+      "pos": "n./adj.",
+      "meanings": [
+        "抽象的、理性的",
+        "（文献等的）摘要"
+      ]
+    },
+    {
+      "word": "steady",
+      "pos": "adj.",
+      "meanings": [
+        "稳定的、平稳的、稳步的"
+      ]
+    },
+    {
+      "word": "concept",
+      "pos": "n.",
+      "meanings": [
+        "概念、观念"
+      ]
+    },
+    {
+      "word": "astronomer",
+      "pos": "n.",
+      "meanings": [
+        "天文学家"
+      ]
+    },
+    {
+      "word": "astronomy",
+      "pos": "n.",
+      "meanings": [
+        "天文学"
+      ]
+    },
+    {
+      "word": "telescope",
+      "pos": "n.",
+      "meanings": [
+        "望远镜"
+      ]
+    },
+    {
+      "word": "besides",
+      "pos": "adv./prep.",
+      "meanings": [
+        "除……之外（还）",
+        "而且、此外"
+      ]
+    },
+    {
+      "word": "brilliant",
+      "pos": "adj.",
+      "meanings": [
+        "聪颖的",
+        "绝妙的",
+        "明亮的"
+      ]
+    },
+    {
+      "word": "furthermore",
+      "pos": "adv.",
+      "meanings": [
+        "此外、再者"
+      ]
+    },
+    {
+      "word": "above all",
+      "pos": "phr.",
+      "meanings": [
+        "最重要的是、尤其是"
+      ]
+    },
+    {
+      "word": "fault",
+      "pos": "n.",
+      "meanings": [
+        "弱点",
+        "过错"
+      ]
+    },
+    {
+      "word": "shift",
+      "pos": "n./vt./vi.",
+      "meanings": [
+        "改变、转换、转移、挪动、转向",
+        "轮班"
+      ]
+    },
+    {
+      "word": "vivid",
+      "pos": "adj.",
+      "meanings": [
+        "生动的、鲜明的、丰富的"
+      ]
+    }
+  ]
+}

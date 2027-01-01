@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "asteroid",
+      "pos": "n.",
+      "meanings": [
+        "小行星",
+        "海星",
+        "星状的"
+      ]
+    },
+    {
+      "word": "astrology",
+      "pos": "n.",
+      "meanings": [
+        "占星术",
+        "占星学（通过观察和解释行星、太阳、月亮及恒星的位置与运行来推断人间事务、性格或命运的一种学说，常被视为伪科学或非科学体系）"
+      ]
+    },
+    {
+      "word": "dried",
+      "pos": "adj.",
+      "meanings": [
+        "（食物、花等）干的，脱水的，经干燥处理以便保存的",
+        "使变干",
+        "变干（dry 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "dry",
+      "pos": "adj.",
+      "meanings": [
+        "干的",
+        "干旱的，少雨的",
+        "（头发或皮肤）干燥的，干性的"
+      ]
+    },
+    {
+      "word": "dryer",
+      "pos": "n.",
+      "meanings": [
+        "烘干机",
+        "干燥剂，催干剂",
+        "【名】 （Dryer）（英）德赖尔（人名）"
+      ]
+    },
+    {
+      "word": "dryness",
+      "pos": "n.",
+      "meanings": [
+        "干燥",
+        "冷淡",
+        "枯燥无味"
+      ]
+    },
+    {
+      "word": "sliding",
+      "pos": "adj.",
+      "meanings": [
+        "滑行的，滑动的",
+        "（常与 scale 连用）变化的，浮动的，按比例增减的",
+        "（指价格、运势等）下滑的，下降的"
+      ]
+    },
+    {
+      "word": "flooding",
+      "pos": "n.",
+      "meanings": [
+        "洪水泛滥",
+        "（医学）子宫大量出血，尤指产后出血",
+        "（心理学）满灌疗法，冲击疗法"
+      ]
+    },
+    {
+      "word": "magnificent",
+      "pos": "adj.",
+      "meanings": [
+        "宏伟的，壮丽的",
+        "令人印象深刻的，出色的",
+        "高尚的，高贵的"
+      ]
+    },
+    {
+      "word": "magnified",
+      "pos": "adj.",
+      "meanings": [
+        "放大的，扩大的",
+        "放大",
+        "增大，增强"
+      ]
+    },
+    {
+      "word": "damaged",
+      "pos": "adj.",
+      "meanings": [
+        "被损坏的",
+        "损害",
+        "伤害"
+      ]
+    },
+    {
+      "word": "damaging",
+      "pos": "adj.",
+      "meanings": [
+        "有破坏性的，损害的，有害的",
+        "诽谤的",
+        "破坏或损害（damage 的现在分词/动名词形式）"
+      ]
+    },
+    {
+      "word": "evacuated",
+      "pos": "adj.",
+      "meanings": [
+        "疏散的，已撤离的",
+        "排空的，抽成真空的",
+        "撤退者的"
+      ]
+    },
+    {
+      "word": "evacuation",
+      "pos": "n.",
+      "meanings": [
+        "撤离，疏散",
+        "（粪便等的）排泄",
+        "排空，清除"
+      ]
+    },
+    {
+      "word": "dead",
+      "pos": "adj.",
+      "meanings": [
+        "死的，去世的",
+        "不再使用的，用尽的",
+        "（因无电力）不工作的"
+      ]
+    },
+    {
+      "word": "deaden",
+      "pos": "vt.",
+      "meanings": [
+        "使（疼痛、声音、感情等）减弱",
+        "使（声音）隔阻",
+        "使麻木，使失去感觉"
+      ]
+    },
+    {
+      "word": "deadly",
+      "pos": "adj.",
+      "meanings": [
+        "致命的",
+        "极度的",
+        "乏味枯燥的"
+      ]
+    },
+    {
+      "word": "die",
+      "pos": "n.",
+      "meanings": [
+        "死亡",
+        "消失，灭亡",
+        "停止运转"
+      ]
+    },
+    {
+      "word": "dying",
+      "pos": "adj.",
+      "meanings": [
+        "临终的，垂死的",
+        "消亡的，没落的",
+        "最后的，快要结束的"
+      ]
+    },
+    {
+      "word": "affectation",
+      "pos": "n.",
+      "meanings": [
+        "做作，矫揉造作",
+        "假装，装模作样，故作姿态"
+      ]
+    },
+    {
+      "word": "affected",
+      "pos": "adj.",
+      "meanings": [
+        "做作的，不自然的",
+        "被（外界因素）影响的，打动的",
+        "影响"
+      ]
+    },
+    {
+      "word": "affecting",
+      "pos": "adj.",
+      "meanings": [
+        "动人的，感人的",
+        "影响",
+        "（疾病）侵袭，感染"
+      ]
+    },
+    {
+      "word": "affection",
+      "pos": "n.",
+      "meanings": [
+        "喜爱，关爱",
+        "爱恋，爱慕之情",
+        "精神状况，感情"
+      ]
+    },
+    {
+      "word": "affective",
+      "pos": "adj.",
+      "meanings": [
+        "情感的，情绪上的",
+        "表达感情的"
+      ]
+    },
+    {
+      "word": "sheltered",
+      "pos": "adj.",
+      "meanings": [
+        "（地点）避风的，受保护的，掩蔽的",
+        "（人、生活等）受呵护的，缺乏艰难经历的",
+        "（住所或工作）福利性的，为老年人或残障人士提供便利和帮助的"
+      ]
+    },
+    {
+      "word": "cracked",
+      "pos": "adj.",
+      "meanings": [
+        "破裂的，有裂纹的",
+        "（嗓音）嘶哑的",
+        "疯狂的"
+      ]
+    },
+    {
+      "word": "cracker",
+      "pos": "n.",
+      "meanings": [
+        "薄脆饼干",
+        "彩色爆竹",
+        "好东西，有趣的事物"
+      ]
+    },
+    {
+      "word": "cracking",
+      "pos": "n.",
+      "meanings": [
+        "裂纹，裂缝",
+        "爆裂声，噼啪声",
+        "分馏"
+      ]
+    },
+    {
+      "word": "ruined",
+      "pos": "adj.",
+      "meanings": [
+        "毁灭",
+        "破坏",
+        "使破产（ruin 的过去式及过去分词）"
+      ]
+    },
+    {
+      "word": "ruinous",
+      "pos": "adj.",
+      "meanings": [
+        "破坏性的，毁灭性的",
+        "导致破产的，耗资巨大的",
+        "破败不堪的，损毁严重的"
+      ]
+    },
+    {
+      "word": "metallic",
+      "pos": "adj.",
+      "meanings": [
+        "含金属的，金属制的",
+        "（金属碰撞发出的）叮当声的",
+        "（色彩）似金属的，像金属般闪烁的"
+      ]
+    },
+    {
+      "word": "metalloid",
+      "pos": "n.",
+      "meanings": [
+        "（化学、材料科学）类金属，亦作“准金属”：性质介于金属与非金属之间，兼有两者部分特性的元素",
+        "类金属的，准金属的，类似金属性的"
+      ]
+    },
+    {
+      "word": "metalwork",
+      "pos": "n.",
+      "meanings": [
+        "（某物的）金属部件，金属配件",
+        "金属加工",
+        "金属制品"
+      ]
+    },
+    {
+      "word": "shocked",
+      "pos": "adj.",
+      "meanings": [
+        "吃惊的，震惊的",
+        "愤慨的，十分厌恶的",
+        "使震惊，使惊愕"
+      ]
+    },
+    {
+      "word": "shocking",
+      "pos": "adj.",
+      "meanings": [
+        "令人震惊的",
+        "骇人听闻的，令人愤慨的，令人厌恶的",
+        "糟糕的，极坏的"
+      ]
+    },
+    {
+      "word": "trapped",
+      "pos": "adj.",
+      "meanings": [
+        "受困的，受限制的",
+        "诱捕",
+        "使陷入圈套"
+      ]
+    },
+    {
+      "word": "trapping",
+      "pos": "adj.",
+      "meanings": [
+        "设陷阱捕捉（动物），诱捕",
+        "（使）陷入困境，被卡住，把……逼进（狭窄处）",
+        "（使）陷入圈套，诱骗"
+      ]
+    },
+    {
+      "word": "burial",
+      "pos": "n.",
+      "meanings": [
+        "埋葬，葬礼",
+        "葬地，坟墓",
+        "埋葬的"
+      ]
+    },
+    {
+      "word": "buried",
+      "pos": "adj.",
+      "meanings": [
+        "埋葬的",
+        "埋藏的",
+        "（be buried in）埋头于……的，专注于……的"
+      ]
+    },
+    {
+      "word": "burying",
+      "pos": "adj.",
+      "meanings": [
+        "埋，埋葬（bury 的 ing 形式）",
+        "掩藏",
+        "埋，埋葬"
+      ]
+    },
+    {
+      "word": "breathed",
+      "pos": "adj.",
+      "meanings": [
+        "呼吸",
+        "低声说",
+        "松口气"
+      ]
+    },
+    {
+      "word": "revived",
+      "pos": "adj.",
+      "meanings": [
+        "复活的，再生的",
+        "苏醒的，恢复精力的",
+        "（revive 的过去式和过去分词）使复活，使苏醒"
+      ]
+    },
+    {
+      "word": "revivify",
+      "pos": "vt.",
+      "meanings": [
+        "使复活，使再生",
+        "使精神振奋，使恢复活力"
+      ]
+    },
+    {
+      "word": "effortless",
+      "pos": "adj.",
+      "meanings": [
+        "不需费力的，容易的",
+        "（品质）自然的，天生具有的"
+      ]
+    },
+    {
+      "word": "unified",
+      "pos": "adj.",
+      "meanings": [
+        "一致的，统一的",
+        "联合的，一体的",
+        "（使）联合，（使）统一"
+      ]
+    },
+    {
+      "word": "wise",
+      "pos": "adj.",
+      "meanings": [
+        "（行为或决定）明智的，高明的",
+        "有学问的，精通的",
+        "说话粗鲁的"
+      ]
+    },
+    {
+      "word": "contextual",
+      "pos": "adj.",
+      "meanings": [
+        "上下文的，与语境相关的"
+      ]
+    },
+    {
+      "word": "suffering",
+      "pos": "n.",
+      "meanings": [
+        "（内心或肉体的）痛苦，问题",
+        "痛苦的感觉",
+        "遭受"
+      ]
+    },
+    {
+      "word": "volcanic",
+      "pos": "adj.",
+      "meanings": [
+        "火山的，火山引发的",
+        "（感情或情绪）猛烈的，易突然发作的",
+        "火山岩"
+      ]
+    },
+    {
+      "word": "volcanically",
+      "pos": "adv.",
+      "meanings": [
+        "火山似地",
+        "猛烈地"
+      ]
+    },
+    {
+      "word": "volcanism",
+      "pos": "n.",
+      "meanings": [
+        "（地质）火山作用，火山活动（亦作 vulcanism）"
+      ]
+    },
+    {
+      "word": "eruption",
+      "pos": "n.",
+      "meanings": [
+        "喷发",
+        "（战争、怒气等的）爆发",
+        "发疹"
+      ]
+    },
+    {
+      "word": "eruptive",
+      "pos": "adj.",
+      "meanings": [
+        "喷发的，爆发的，火山喷发的",
+        "（医学）发疹性的，出疹的"
+      ]
+    },
+    {
+      "word": "supplementary",
+      "pos": "adj.",
+      "meanings": [
+        "补充的，附加的",
+        "（角）互补的",
+        "补充者，增补物"
+      ]
+    },
+    {
+      "word": "supplier",
+      "pos": "n.",
+      "meanings": [
+        "供应商，供应者"
+      ]
+    },
+    {
+      "word": "supplying",
+      "pos": "n.",
+      "meanings": [
+        "供应，供给，补给（行为或过程）",
+        "供应，供给，提供（supply 的现在分词）",
+        "满足（需求、要求）"
+      ]
+    },
+    {
+      "word": "surviving",
+      "pos": "adj.",
+      "meanings": [
+        "继续存在的，未死的，依然健在的",
+        "生存（survive 的现在分词/动名词）"
+      ]
+    },
+    {
+      "word": "survivor",
+      "pos": "n.",
+      "meanings": [
+        "（灾难性事故中的）幸存者，生还者，幸存物",
+        "能在艰苦环境中生存的人，挺过困难者",
+        "（死者的）尚在世的家人，遗属"
+      ]
+    },
+    {
+      "word": "powered",
+      "pos": "adj.",
+      "meanings": [
+        "有动力装置的",
+        "以……为动力的",
+        "激励"
+      ]
+    },
+    {
+      "word": "powerless",
+      "pos": "adj.",
+      "meanings": [
+        "无力的",
+        "无能力的，无权的（常接不定式或 against、in 等介词短语）",
+        "（机器、飞行器等）无动力的，失去动力的"
+      ]
+    },
+    {
+      "word": "tapped",
+      "pos": "adj.",
+      "meanings": [
+        "抽头的",
+        "分接的",
+        "发接触音的"
+      ]
+    },
+    {
+      "word": "tapping",
+      "pos": "n.",
+      "meanings": [
+        "出钢",
+        "开孔",
+        "出渣"
+      ]
+    },
+    {
+      "word": "piping",
+      "pos": "n.",
+      "meanings": [
+        "管道系统，管路",
+        "尖声，笛声",
+        "吹笛，管乐器演奏"
+      ]
+    },
+    {
+      "word": "whistling",
+      "pos": "n.",
+      "meanings": [
+        "吹口哨，吹哨",
+        "哨声，呼啸声，汽笛声",
+        "吹哨示意，鸣汽笛，鸣笛信号"
+      ]
+    },
+    {
+      "word": "crashing",
+      "pos": "adj.",
+      "meanings": [
+        "（用于强调）完全的，彻底的，极度的",
+        "碰撞，相撞",
+        "（使）猛撞"
+      ]
+    },
+    {
+      "word": "sweeping",
+      "pos": "adj.",
+      "meanings": [
+        "范围广的，影响大的",
+        "过于笼统的",
+        "弧线的，弯曲的"
+      ]
+    },
+    {
+      "word": "swept",
+      "pos": "adj.",
+      "meanings": [
+        "扫除（sweep 的过去式和过去分词）",
+        "扫视",
+        "掠过"
+      ]
+    },
+    {
+      "word": "waver",
+      "pos": "vi.",
+      "meanings": [
+        "踌躇，犹豫不决",
+        "摇摆，摆动，摇曳",
+        "动摇，减弱"
+      ]
+    },
+    {
+      "word": "wavering",
+      "pos": "adj.",
+      "meanings": [
+        "犹豫的，迟疑不决的",
+        "摇摆不定的，不稳定的，波动的",
+        "摇摆"
+      ]
+    },
+    {
+      "word": "waving",
+      "pos": "n.",
+      "meanings": [
+        "挥手，挥手示意",
+        "挥动（旗子、手臂等）",
+        "挥舞"
+      ]
+    },
+    {
+      "word": "wavy",
+      "pos": "adj.",
+      "meanings": [
+        "（头发）鬈曲的",
+        "波纹状的，波浪形的",
+        "（纹章）波形的，波状的"
+      ]
+    },
+    {
+      "word": "struck",
+      "pos": "adj.",
+      "meanings": [
+        "对……印象很好（be struck on sb./sth.）",
+        "受罢工影响的",
+        "打，撞"
+      ]
+    },
+    {
+      "word": "delivery",
+      "pos": "n.",
+      "meanings": [
+        "递送，投递",
+        "递送物",
+        "演讲风格，演说方式"
+      ]
+    },
+    {
+      "word": "lengthen",
+      "pos": "vt.",
+      "meanings": [
+        "使延长，加长",
+        "延长，变长"
+      ]
+    },
+    {
+      "word": "lengthy",
+      "pos": "adj.",
+      "meanings": [
+        "漫长的，长时间的",
+        "（讲话、文章等）冗长的，过于详尽的"
+      ]
+    },
+    {
+      "word": "long",
+      "pos": "adj.",
+      "meanings": [
+        "长的",
+        "长久的，长期的",
+        "漫长的"
+      ]
+    }
+  ]
+}
