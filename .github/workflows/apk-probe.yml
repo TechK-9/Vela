@@ -12,7 +12,7 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   apk:
@@ -88,3 +88,20 @@ jobs:
           name: apk-probe
           path: dist/*.apk
           if-no-files-found: warn
+
+      - name: Publish APK to preview release
+        if: success()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-preview
+          name: Vela 词帆 APK 预览版
+          prerelease: true
+          fail_on_unmatched_files: true
+          files: dist/*.apk
+          body: |
+            Android 预览包，用于在手机上验证界面与功能，属于实验构建，不是正式发布版本。
+
+            - 使用 flet 1.2.3 构建，仓库代码仍锁定 1.0.3
+            - 界面按桌面尺寸设计，手机上可能出现布局溢出
+            - 听音选词依赖桌面系统的语音命令，在 Android 上不可用
+            - 通用 ABI 包，未做裁剪
