@@ -27,27 +27,42 @@ jobs:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
 
-      - name: Install Flet CLI
+      - name: Install build dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install "flet==$env:FLET_VERSION" "flet-cli==$env:FLET_VERSION"
+          python -m pip install "flet[desktop]==$env:FLET_VERSION" "flet-cli==$env:FLET_VERSION" pyinstaller
 
       - name: Generate seed data
         run: python make_seed.py
 
+      - name: Read version
+        shell: pwsh
+        run: |
+          $version = (Select-String -Path pyproject.toml -Pattern '^version = "(.+)"' | Select-Object -First 1).Matches[0].Groups[1].Value
+          "VERSION=$version" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          Write-Host "构建版本: $version"
+
       - name: Build Windows package
-        run: flet build windows --yes
+        run: |
+          flet pack main.py `
+            --name Vela `
+            --icon assets/icon.ico `
+            --product-name "Vela 词帆" `
+            --product-version $env:VERSION `
+            --company-name "Vela" `
+            --copyright "Copyright (c) 2026" `
+            --add-data "assets;assets" `
+            --distpath dist `
+            --yes
 
       - name: Package zip
         shell: pwsh
         run: |
-          $version = (Select-String -Path pyproject.toml -Pattern '^version = "(.+)"' | Select-Object -First 1).Matches[0].Groups[1].Value
-          $exe = Get-ChildItem -Path build/windows -Recurse -Filter "Vela.exe" | Select-Object -First 1
-          if (-not $exe) { throw "未找到 Vela.exe，构建产物路径可能已变化" }
-          $name = "Vela-$version-windows-x64.zip"
-          Compress-Archive -Path "$($exe.Directory.FullName)/*" -DestinationPath $name
+          if (-not (Test-Path "dist/Vela.exe")) { throw "未找到 dist/Vela.exe，打包失败" }
+          $name = "Vela-$env:VERSION-windows-x64.zip"
+          Compress-Archive -Path "dist/*" -DestinationPath $name
           "PACKAGE_NAME=$name" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
-          Get-Item $name | Select-Object Name, Length
+          Get-ChildItem dist | Select-Object Name, Length
 
       - uses: actions/upload-artifact@v4
         with:
@@ -61,45 +76,50 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install system dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends \
-            binutils clang cmake ninja-build pkg-config llvm lld \
-            libgtk-3-dev libsecret-1-0 libsecret-1-dev libunwind-dev \
-            libasound2-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
-            libgstreamer-plugins-bad1.0-dev libmpv-dev mpv
-
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: pip
 
-      - name: Install Flet CLI
+      - name: Install build dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install "flet==${FLET_VERSION}" "flet-cli==${FLET_VERSION}"
+          python -m pip install "flet[desktop]==${FLET_VERSION}" "flet-cli==${FLET_VERSION}" pyinstaller
 
       - name: Generate seed data
         run: python make_seed.py
 
+      - name: Read version
+        id: version
+        run: |
+          version=$(grep -m1 '^version = "' pyproject.toml | cut -d'"' -f2)
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "构建版本: $version"
+
       - name: Build Linux package
-        run: flet build linux --yes
+        run: |
+          flet pack main.py \
+            --name Vela \
+            --icon assets/icon.png \
+            --product-name "Vela 词帆" \
+            --product-version "${VERSION}" \
+            --copyright "Copyright (c) 2026" \
+            --add-data "assets:assets" \
+            --distpath dist \
+            --yes
 
       - name: Package tar.gz
         shell: bash
         run: |
           set -euo pipefail
-          src=$(find build/linux -maxdepth 4 -type d -name bundle | head -n 1 || true)
-          if [ -z "$src" ]; then
-            echo "未找到 bundle 目录，改为打包 build/linux 根目录"
-            src=build/linux
+          if [ ! -f dist/Vela ]; then
+            echo "未找到 dist/Vela，打包失败"
+            exit 1
           fi
-          version=$(grep -m1 '^version = "' pyproject.toml | cut -d'"' -f2)
-          name="Vela-${version}-linux-x64.tar.gz"
-          tar -czf "$name" -C "$src" .
+          name="Vela-${VERSION}-linux-x64.tar.gz"
+          tar -czf "$name" -C dist .
           echo "PACKAGE_NAME=$name" >> "$GITHUB_ENV"
-          ls -lh "$name"
+          ls -lh dist "$name"
 
       - uses: actions/upload-artifact@v4
         with:
