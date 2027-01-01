@@ -53,7 +53,7 @@ English_study/
 ├── app_paths.py         # 数据目录解析：源码用项目目录，打包用用户数据目录
 ├── make_seed.py         # 打包前把词库/句子库生成为内置种子模块
 ├── seed_data.py         # 内置种子数据（make_seed.py 生成，勿手改）
-├── pyproject.toml       # flet build 打包配置（产品名/版本/入口/图标背景色）
+├── pyproject.toml       # 版本号与打包元数据（产品名/入口/图标背景色）
 ├── assets/              # 应用图标（icon.png 1024×1024、icon.ico 多尺寸、favicon.png）
 ├── branding/            # 品牌预览图、SVG 矢量源文件与备选极简图标
 ├── .github/workflows/build.yml  # GitHub Actions：构建 Windows / Linux 包并发布 Release
@@ -714,39 +714,28 @@ python main.py
 
 切换到「词库」查看全部单词，或直接在「错题本」中点击单词及其下方的作答信息区域，都会打开单词详情对话框。
 
-## 打包分发（exe / Linux 可执行包）
+## 打包分发
 
-### 平台限制（重要）
+Windows 与 Linux 安装包由 GitHub Actions 自动构建，本地无需 Flutter 工具链与 Visual Studio。
 
-exe 是 **Windows** 安装包。Flet 底层是 Flutter，**不支持从 Linux / macOS 交叉编译 Windows exe**：
-Windows 包必须在 Windows 上构建（本机、Windows 虚拟机或 GitHub Actions 的 windows runner）。
-本 Linux 机器只能构建 Linux 包（`flet build linux`）。
+- 触发方式：推送 `v*` 标签（如 `v1.0.0`），或在 Actions 页手动运行 `Build packages`
+- 构建配置：`.github/workflows/build.yml`
+- 打包方式：`flet pack`（PyInstaller 路线），Windows 产出 `Vela.exe`，Linux 产出可执行文件 `Vela`
+- 产物命名：`Vela-<版本>-windows-x64.zip`、`Vela-<版本>-linux-x64.tar.gz`；推送标签时自动创建对应 Release
 
-### 路线一：有 Windows 电脑（或虚拟机）
+PyInstaller 不支持交叉编译，因此 Windows 包在 `windows-latest` 上构建、Linux 包在 `ubuntu-22.04` 上构建，两条流水线并行执行。
 
-1. 安装 Python 3.10+ 与 Visual Studio 2022「使用 C++ 的桌面开发」工作负载（Flutter Windows 必需）。
-2. 把整个项目目录拷贝过去，在项目目录执行：
-   ```bash
-   pip install flet==1.0.3 flet-cli==1.0.3
-   python make_seed.py        # 把当前词库/句子库打包进内置种子
-   flet build windows
-   ```
-3. 产物在 `build/windows/`（含 exe 与依赖 dll）。**把整个目录压缩成 zip 发给别人**，解压后双击 exe 即可，对方无需安装 Python。
-
-### 路线二：没有 Windows 电脑 → GitHub Actions 自动构建
-
-仓库已带 `.github/workflows/build-windows.yml`：把项目推到 GitHub 后，在 Actions 页手动运行
-「Build Windows exe」（或打 `v*` tag 触发），完成后下载 artifact `english-study-windows.zip` 即可分发。
-runner 自带 Visual Studio C++ 环境，无需自己装。
-
-### 路线三：本机构建 Linux 包
+本地手动打包（已在 Linux 上验证可运行）：
 
 ```bash
-pip install flet==1.0.3 flet-cli==1.0.3   # 建议放在 venv 中
+python -m venv .venv
+.venv/bin/pip install "flet[desktop]==1.0.3" "flet-cli==1.0.3" pyinstaller
 python make_seed.py
-flet build linux
+.venv/bin/flet pack main.py --name Vela --icon assets/icon.png \
+  --add-data "assets:assets" --yes --distpath dist
 ```
-产物在 `build/linux/`，同样整目录分发。
+
+Windows 本机打包时把图标换成 `assets/icon.ico`，数据分隔符换成分号（`--add-data "assets;assets"`）。
 
 ### 打包后的数据存放
 
@@ -754,36 +743,21 @@ flet build linux
 - 打包运行：程序内部只读，数据改放到**用户数据目录**——
   Windows `%APPDATA%\EnglishStudy`、Linux `~/.local/share/english-study`、
   macOS `~/Library/Application Support/EnglishStudy`。
-- 首次启动自动释放内置种子词库（`seed_data.py`，含当前 6 个词库与 71 句例句）；
+- 首次启动自动释放内置种子词库（`seed_data.py`，含项目内的全部词库与例句）；
   **个人进度（错题本、设置）不会打进安装包**，每人从干净状态开始。
 - 便携版 / 测试可用环境变量 `ENGLISH_STUDY_DATA` 指定数据目录。
-- 更新词库后重新分发：先 `python make_seed.py` 再 `flet build`；老用户已有数据目录不会被覆盖。
+- 更新词库后重新分发：先 `python make_seed.py` 再重新打包；老用户已有数据目录不会被覆盖。
 
-### 其它分发方式（备选，暂未实现）
+### Web 版本（可选）
 
-- **Web 在线版**：Flet 可以 Web 服务运行（`page.web` / `page.session` 可用）。需把 `main()` 改为
-  Web 模式下按会话开独立数据目录（每人进度隔离），再发布为在线链接；对方浏览器即用、零安装，但需联网。
-- **Windows 绿色便携包**：flet-desktop 1.0.3 为平台无关小包，桌面客户端默认首启下载，但优先使用
-  包内 `flet_desktop/app` 预置客户端。故可在 Linux 预下载 Windows 客户端 + Windows 嵌入式 Python +
-  flet 轮子组装「解压双击 bat」目录；免安装、离线可用，包体较大。
-- **Android APK**：Linux 可 `flet build apk` 交叉编译，需 Android SDK/NDK。
-- PyInstaller / Nuitka 仍需 Windows 环境且 Flet 打包坑多；Wine 交叉编译 Flutter Windows 基本失败，均不推荐。
+项目自带 `run_web.py`，可在本机以 Web 方式启动：
 
-### 其它云构建网站（2026-12 核实的免费额度）
+```bash
+python3 run_web.py --port 8000
+```
 
-- **GitHub Actions**：私有库 2000 分钟/月，Windows runner 稳定；配置见 `.github/workflows/build-windows.yml`（首选）。
-- **Azure Pipelines**：微软托管 Windows agent；私有项目免费 1800 分钟/月（组织需关联 Azure 订阅开通免费层）；
-  可直接构建 GitHub 仓库；配置见 `azure-pipelines.yml`，打 `v*` tag 触发，产物在 Artifacts。
-- **GitLab.com / 极狐 GitLab**：Windows 2022 hosted runner（Beta，标签 `saas-windows-medium-amd64`，
-  预装 VS Build Tools 与 Python）；Free 层含 CI 分钟配额；启动约慢 5 分钟、偶有维护；配置见 `.gitlab-ci.yml`，
-  可手动运行或打 tag 触发；极狐（gitlab.cn）国内访问更友好。
-- **AppVeyor**：Windows 原生 CI，**仅公开开源库免费**（1 并发、单次 60 分钟上限、产物保留 1 个月）；
-  配置见 `appveyor.yml`。
-- **Cirrus CI**：开源免费含 Windows 容器/VM 且无月分钟上限；私有 $10/月或安装送 60 compute credits。
-- 不想用 CI：按小时租 Windows 云服务器/云电脑（腾讯云/阿里云按量计费），远程桌面里跑
-  `pip install flet flet-cli && python make_seed.py && flet build windows` 即可。
-- 不适用：Travis/CircleCI 的 Windows 需付费档；Bitrise/Codemagic 只做移动端；Gitee Go/CODING 托管节点仅 Linux。
+浏览器访问 `http://localhost:8000` 即可。数据仍使用本机数据目录，未做多用户隔离。
 
-### 故障排查备注：界面出现纯灰块且无文字
+### 开发备注：界面出现纯灰块且无文字
 
 在 Flet 1.0.3 中，`ButtonStyle` 的状态字典（如 `bgcolor`、`overlay_color`）的值**不能为 `None`**，否则客户端解析颜色时抛出类型异常，导致整块控件变为 ErrorWidget 灰色占位块并连带丢失文字。未激活态需要透明背景时请写 `"#00000000"`（或省略该键），不要写 `else None`。
