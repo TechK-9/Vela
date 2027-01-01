@@ -25,6 +25,7 @@ VALID_PRACTICE_MODES = {
 }
 VALID_QUESTION_TYPES = {
     "meaning",
+    "word",
     "spelling",
     "listening",
     "listening_spelling",
@@ -50,6 +51,7 @@ class SettingsStore:
         self.practice_count = 10
         self.difficulty = "standard"
         self.timed = False
+        self.auto_next = False
         self.show_extensions = True
         self.include_extra_extensions = False
         self.sentence_scope = "all"
@@ -99,6 +101,9 @@ class SettingsStore:
             timed = practice.get("timed")
             if isinstance(timed, bool):
                 self.timed = timed
+            auto_next = practice.get("auto_next")
+            if isinstance(auto_next, bool):
+                self.auto_next = auto_next
             show_ext = practice.get("show_extensions")
             if isinstance(show_ext, bool):
                 self.show_extensions = show_ext
@@ -126,6 +131,7 @@ class SettingsStore:
                 "count": self.practice_count,
                 "difficulty": self.difficulty,
                 "timed": self.timed,
+                "auto_next": self.auto_next,
                 "show_extensions": self.show_extensions,
                 "include_extra_extensions": self.include_extra_extensions,
             },

@@ -732,6 +732,58 @@ def build_question(
     )
 
 
+def build_word_question(
+    target: Word,
+    words: list[Word],
+    rng: random.Random,
+    *,
+    count: int = 3,
+    mode: str = "random",
+    all_words: list[Word] | None = None,
+) -> Question | None:
+    """看义选词：题干给出中文义项，选项是英文单词。"""
+    if len(words) < 2:
+        return None
+    pool = all_words if all_words is not None else words
+    candidates = [
+        word for word in pool
+        if word.word.casefold() != target.word.casefold()
+    ]
+    if not candidates:
+        return None
+    target_pos = {pos for pos, _meaning in _sense_pairs(target)}
+    if mode in ("same_book", "near"):
+        same_pos = [
+            word for word in candidates
+            if any(sense.pos in target_pos for sense in word.sense_list())
+        ]
+        if len(same_pos) >= count:
+            candidates = same_pos
+    rng.shuffle(candidates)
+    picked: list[Word] = []
+    seen = {target.word.casefold()}
+    for word in candidates:
+        if len(picked) >= count:
+            break
+        key = word.word.casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        picked.append(word)
+    if not picked:
+        return None
+    options = [target.word, *[word.word for word in picked]]
+    rng.shuffle(options)
+    pos_map = {target.word: target.pos}
+    pos_map.update({word.word: word.pos for word in picked})
+    return Question(
+        target=target,
+        options=tuple(options),
+        correct=frozenset({target.word}),
+        option_pos=tuple(pos_map[option] for option in options),
+    )
+
+
 # ---------------------------------------------------------------------------
 # 界面
 # ---------------------------------------------------------------------------
@@ -963,6 +1015,8 @@ class EnglishStudyApp:
             "challenge",
             "mastery",
         )
+        # 答题后是否自动进入下一题；关闭时需要手动点「下一题」
+        self.auto_next = self.settings.auto_next
         if self.difficulty == "intro":
             self.question_type = "meaning"
         elif self.question_type == "mixed" and self.difficulty not in (
@@ -1512,6 +1566,7 @@ class EnglishStudyApp:
         self.settings.question_type = self.question_type
         self.settings.difficulty = self.difficulty
         self.settings.timed = self.timed
+        self.settings.auto_next = self.auto_next
         self.settings.show_extensions = self.show_extensions
         self.settings.include_extra_extensions = (
             self.include_extra_extensions
@@ -1725,6 +1780,7 @@ class EnglishStudyApp:
         )
         return {
             "meaning": "词义选择",
+            "word": "看义选词",
             "spelling": "拼写",
             "listening": "听音选词",
             "listening_spelling": "听音拼写",
@@ -1739,6 +1795,7 @@ class EnglishStudyApp:
     def _question_type_description(self) -> str:
         return {
             "meaning": "从选项中选择单词的全部中文意思",
+            "word": "看中文意思，从选项中选出对应的英文单词",
             "spelling": "根据中文意思拼写英文单词",
             "listening": "播放单词读音，从选项中选出对应单词",
             "listening_spelling": "听读音直接拼写英文单词",
@@ -1939,7 +1996,7 @@ class EnglishStudyApp:
 
     def _mixed_type_pool(self, target: Word) -> list[str]:
         """随机混合题型池：挑战/精通混入基础题与可用拓展题。"""
-        pool = ["meaning", "spelling"]
+        pool = ["meaning", "word", "spelling"]
         if self.tts_available:
             pool.append("listening")
         if self.difficulty == "mastery":
@@ -2019,6 +2076,15 @@ class EnglishStudyApp:
                     ),
                 )
         count, mode = self._distractor_spec()
+        if self.current_type == "word":
+            return build_word_question(
+                target,
+                scope_words,
+                self.rng,
+                count=count,
+                mode=mode,
+                all_words=self.words,
+            )
         return build_question(
             target,
             scope_words,
@@ -2192,6 +2258,31 @@ class EnglishStudyApp:
         self.timed = enabled
         self._persist_settings()
         self._reset_session()
+
+    def _set_auto_next(self, enabled: bool) -> None:
+        """切换答题后是否自动进入下一题；随时可改，不影响本轮进度。"""
+        if enabled == self.auto_next:
+            return
+        self.auto_next = enabled
+        self._persist_settings()
+        self.render()
+
+    def _maybe_auto_next(self) -> None:
+        """已作答且开启自动跳题时，停留片刻展示结果后进入下一题。"""
+        if not self.auto_next or not self.answered or self.question is None:
+            return
+        if self.session_total is None or self._session_finished():
+            return
+        current_number = self.question_number
+
+        async def advance() -> None:
+            await asyncio.sleep(1.0)
+            # 期间用户可能手动翻题或重开，用题号确认还是同一题
+            if self.answered and self.question_number == current_number:
+                self._next_question()
+                self.render()
+
+        self.page.run_task(advance)
 
     def _set_question_type(self, question_type: str) -> None:
         """切换题型；题型变化时结束当前轮。"""
@@ -2435,6 +2526,100 @@ class EnglishStudyApp:
             save_count=False,
         )
 
+    def _show_wrong_review(self, _event: Any = None) -> None:
+        """弹出本轮错题回顾，逐条列出单词、词性与义项。"""
+        names = list(self.session_wrong_words)
+        if not names:
+            return
+        lookup = {word.word.casefold(): word for word in self.words}
+        rows: list[ft.Control] = []
+        for index, name in enumerate(names, start=1):
+            word = lookup.get(name.casefold())
+            if word is None:
+                rows.append(
+                    ft.Row(
+                        controls=[_text(f"{index}. {name}", 15, MUTED)],
+                        spacing=8,
+                    )
+                )
+                continue
+            rows.append(
+                ft.Container(
+                    bgcolor=RED_SOFT,
+                    border_radius=ft.BorderRadius.all(10),
+                    padding=ft.Padding.symmetric(horizontal=12, vertical=9),
+                    content=ft.Column(
+                        controls=[
+                            ft.Row(
+                                controls=[
+                                    _text(f"{index}.", 13, MUTED),
+                                    _text(
+                                        word.word,
+                                        16,
+                                        INK,
+                                        weight=ft.FontWeight.BOLD,
+                                    ),
+                                    _pos_badge(word.pos, size=11),
+                                ],
+                                spacing=8,
+                                vertical_alignment=ft.CrossAxisAlignment.CENTER,
+                            ),
+                            _text("、".join(word.meanings), 13, MUTED),
+                        ],
+                        spacing=4,
+                        tight=True,
+                    ),
+                )
+            )
+
+        dialog = ft.AlertDialog(
+            modal=True,
+            title=ft.Text(
+                f"本轮错题回顾（{len(names)} 个）",
+                size=20,
+                color=INK,
+                weight=ft.FontWeight.BOLD,
+            ),
+            content=ft.Container(
+                width=460,
+                content=ft.Column(
+                    controls=rows,
+                    spacing=8,
+                    tight=True,
+                    scroll=ft.ScrollMode.AUTO if len(rows) > 4 else None,
+                ),
+                height=420 if len(rows) > 4 else None,
+            ),
+            actions=[
+                ft.TextButton(
+                    content=ft.Text("关闭", size=16, color=MUTED),
+                    on_click=lambda _event: self.page.pop_dialog(),
+                ),
+                ft.FilledButton(
+                    content=ft.Text(
+                        "只重做这些错题",
+                        size=16,
+                        color=ft.Colors.WHITE,
+                        weight=ft.FontWeight.BOLD,
+                    ),
+                    style=ft.ButtonStyle(animation_duration=90,
+                        bgcolor=PINK,
+                        color=ft.Colors.WHITE,
+                        padding=ft.Padding.symmetric(horizontal=18, vertical=12),
+                        shape=ft.RoundedRectangleBorder(radius=10),
+                    ),
+                    on_click=self._retry_from_review,
+                ),
+            ],
+            actions_alignment=ft.MainAxisAlignment.END,
+        )
+        self.page.show_dialog(dialog)
+
+    def _retry_from_review(self, _event: Any = None) -> None:
+        """关闭回顾弹窗后只重做本轮错题。"""
+        self.page.pop_dialog()
+        self._retry_wrong_words()
+
     def _restart_round(self, _event: Any = None) -> None:
         """按上次设置的题数重新开始普通一轮（重做错题后回到正常设置）。"""
         if self.session_retry_words is not None:
@@ -2472,6 +2657,7 @@ class EnglishStudyApp:
         else:
             self._record_answer(is_correct)
         self.render()
+        self._maybe_auto_next()
 
     def _on_spelling_change(self, event: Any) -> None:
         """记录拼写题的输入内容，不触发整页重绘。"""
@@ -2495,6 +2681,7 @@ class EnglishStudyApp:
         self._stop_timer()
         self._record_answer(is_correct)
         self.render()
+        self._maybe_auto_next()
 
     def _submit_listening(self) -> None:
         """提交听音选词答案。"""
@@ -2513,6 +2700,7 @@ class EnglishStudyApp:
         self._stop_timer()
         self._record_answer(is_correct)
         self.render()
+        self._maybe_auto_next()
 
     def _select_listening_option(self, option: str) -> None:
         """选择听音选词题的一个单词选项。"""
@@ -2591,14 +2779,17 @@ class EnglishStudyApp:
         ):
             self._record_answer(False)
             self.render()
+            self._maybe_auto_next()
             return
         self.selected = set()
         if self.current_type in EXT_QUESTION_TYPES:
             self._record_answer(False)
             self.render()
+            self._maybe_auto_next()
             return
         self._record_answer(False, missed=set(self.question.correct))
         self.render()
+        self._maybe_auto_next()
 
     def _dont_know_row(self, on_click: Any) -> ft.Container:
         """创建词义题和情景题共用的“不知道”行。"""
@@ -4455,6 +4646,7 @@ class EnglishStudyApp:
         else:
             options = [
                 ("词义选择", "meaning"),
+                ("看义选词", "word"),
                 ("拼写", "spelling"),
                 ("听音选词", "listening"),
             ]
@@ -4650,6 +4842,35 @@ class EnglishStudyApp:
             vertical_alignment=ft.CrossAxisAlignment.CENTER,
         )
 
+    def _auto_next_row(self) -> ft.Row:
+        """答题后的跳题方式：手动点下一题，或答完自动进入下一题。"""
+        left = ft.Column(
+            controls=[
+                _text("答题后", 13, INK, weight=ft.FontWeight.W_600),
+                _text(
+                    "自动跳题会先停留约 1 秒展示答案，再进入下一题"
+                    if self.auto_next
+                    else "答完后需要手动点「下一题」继续",
+                    11,
+                    MUTED,
+                ),
+            ],
+            spacing=1,
+            expand=True,
+        )
+        control = self._segmented_control(
+            [("手动下一题", "manual"), ("自动下一题", "auto")],
+            "auto" if self.auto_next else "manual",
+            lambda value: self._set_auto_next(value == "auto"),
+            tooltip="选择答题完成后的跳题方式",
+        )
+        return ft.Row(
+            controls=[left, control],
+            spacing=12,
+            alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
+            vertical_alignment=ft.CrossAxisAlignment.CENTER,
+        )
+
     def _session_setup_card(self) -> ft.Container:
         """创建题数选择卡片。"""
         error_text = ft.Text("", size=14, color=RED, visible=False)
@@ -4815,6 +5036,7 @@ class EnglishStudyApp:
             self._ext_question_type_row(),
             self._ext_display_row(),
             self._timed_row(),
+            self._auto_next_row(),
         ]
 
     def _quiz_top_row(self, question: Question) -> ft.Row:
@@ -4915,19 +5137,38 @@ class EnglishStudyApp:
             return [self._ext_quiz_card(question, top_row)]
 
         # 词义题只显示单词，不显示检测词词性（词性挂在选项上），
-        # 也不提前暴露正确义项数量
+        # 也不提前暴露正确义项数量；看义选词则题干给中文、选项给单词
+        if self.current_type == "word":
+            stem_controls: list[ft.Control] = [
+                _text(
+                    _meaning_pos_text(question.target),
+                    30,
+                    INK,
+                    weight=ft.FontWeight.BOLD,
+                ),
+                _text(
+                    "请从下面选出对应的英文单词",
+                    14,
+                    INK,
+                    weight=ft.FontWeight.BOLD,
+                ),
+            ]
+        else:
+            stem_controls = [
+                _text(question.target.word, 42, INK, weight=ft.FontWeight.BOLD),
+                _text(
+                    "请从下面选出它的全部中文意思",
+                    14,
+                    INK,
+                    weight=ft.FontWeight.BOLD,
+                ),
+            ]
         children: list[ft.Control] = [
             top_row,
-            _text(question.target.word, 42, INK, weight=ft.FontWeight.BOLD),
-            _text(
-                "请从下面选出它的全部中文意思",
-                14,
-                INK,
-                weight=ft.FontWeight.BOLD,
-            ),
+            *stem_controls,
             ft.Container(height=1, bgcolor=BORDER, margin=ft.Margin.symmetric(vertical=8)),
             ft.Column(
-                controls=[self._option_row(meaning) for meaning in question.options],
+                controls=[self._option_row(option) for option in question.options],
                 spacing=10,
             ),
         ]
@@ -5623,26 +5864,30 @@ class EnglishStudyApp:
         else:
             bgcolor, color, icon = RED_SOFT, RED, ft.Icons.ERROR_OUTLINE
             title = f"{type_label}错误"
-        detail = ft.Row(
+        detail = ft.Column(
             controls=[
-                ft.Text(
-                    target.word,
-                    size=15,
-                    color=color,
-                    weight=ft.FontWeight.BOLD,
+                ft.Row(
+                    controls=[
+                        ft.Text(
+                            target.word,
+                            size=15,
+                            color=color,
+                            weight=ft.FontWeight.BOLD,
+                        ),
+                        _pos_badge(target.pos, size=11),
+                    ],
+                    spacing=6,
+                    wrap=True,
+                    vertical_alignment=ft.CrossAxisAlignment.CENTER,
                 ),
-                _pos_badge(target.pos, size=11),
                 ft.Text(
                     "、".join(target.meanings),
                     size=15,
                     color=color,
                     weight=ft.FontWeight.BOLD,
-                    expand=True,
                 ),
             ],
-            spacing=6,
-            wrap=True,
-            vertical_alignment=ft.CrossAxisAlignment.CENTER,
+            spacing=2,
         )
         lines: list[ft.Control] = [
             ft.Text(
@@ -5860,7 +6105,9 @@ class EnglishStudyApp:
                 "本题全对",
             )
             detail = (
-                "选对了该词在句中的义项。"
+                "选对了对应的英文单词。"
+                if self.current_type == "word"
+                else "选对了该词在句中的义项。"
                 if self.question.context_sentence
                 else f"全部 {len(correct)} 个义项都选对了。"
             )
@@ -5872,7 +6119,9 @@ class EnglishStudyApp:
                 "还差一点",
             )
             detail = (
-                f"选对 {selected_correct}/{len(correct)} 个"
+                f"正确单词：{self.question.target.word}"
+                if self.current_type == "word"
+                else f"选对 {selected_correct}/{len(correct)} 个"
                 f" · 漏选 {len(missed_meanings)} 个"
                 f" · 错选 {wrong_selected} 个"
             )
@@ -5897,7 +6146,7 @@ class EnglishStudyApp:
                 weight=ft.FontWeight.BOLD,
             ),
         ]
-        if missed_meanings:
+        if missed_meanings and self.current_type != "word":
             lines.append(
                 ft.Text(
                     "漏选义项：" + "、".join(missed_meanings),
@@ -5944,6 +6193,17 @@ class EnglishStudyApp:
                 finish_actions.append(
                     ft.TextButton(
                         content=ft.Text(
+                            "查看本轮错题",
+                            size=15,
+                            color=PINK_DARK,
+                            weight=ft.FontWeight.W_600,
+                        ),
+                        on_click=self._show_wrong_review,
+                    )
+                )
+                finish_actions.append(
+                    ft.TextButton(
+                        content=ft.Text(
                             "再来一轮",
                             size=15,
                             color=PINK_DARK,
@@ -5986,6 +6246,8 @@ class EnglishStudyApp:
                 hint_text = "输入英文拼写后点击确定（回车也可以提交）"
             elif self.current_type == "listening":
                 hint_text = "播放读音并选择对应单词后点击确定"
+            elif self.current_type == "word":
+                hint_text = "选出对应的英文单词后点击确定"
             elif self.current_type == "sense":
                 hint_text = "选出句中义项后点击确定"
             elif self.current_type in EXT_QUESTION_TYPES:
@@ -6010,6 +6272,11 @@ class EnglishStudyApp:
         elif self.question_type == "listening":
             detail = (
                 "听音选词至少需要 2 个单词才能生成选项。"
+                "可以切换词库、分组、练习模式，或添加更多单词后再试。"
+            )
+        elif self.question_type == "word":
+            detail = (
+                "看义选词至少需要 2 个单词才能生成选项。"
                 "可以切换词库、分组、练习模式，或添加更多单词后再试。"
             )
         elif self.question_type in EXT_QUESTION_TYPES:
