@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "morality",
+      "pos": "n.",
+      "meanings": [
+        "道德，品行",
+        "正当性"
+      ]
+    },
+    {
+      "word": "illustration",
+      "pos": "n.",
+      "meanings": [
+        "插图，图解",
+        "说明，例释",
+        "实例，示例"
+      ]
+    },
+    {
+      "word": "illustrative",
+      "pos": "adj.",
+      "meanings": [
+        "作例证用的，解释性的",
+        "图解的，插图的"
+      ]
+    },
+    {
+      "word": "married",
+      "pos": "adj.",
+      "meanings": [
+        "结婚的，已婚的",
+        "婚姻的，夫妇的",
+        "专心于……的，全神贯注于……的"
+      ]
+    },
+    {
+      "word": "marry",
+      "pos": "vi.",
+      "meanings": [
+        "结婚，嫁，娶",
+        "为……主持婚礼",
+        "把……嫁给，为……娶亲"
+      ]
+    },
+    {
+      "word": "complaining",
+      "pos": "adj.",
+      "meanings": [
+        "抱怨，发牢骚",
+        "投诉",
+        "诉说（病痛）（常接 of）"
+      ]
+    },
+    {
+      "word": "complaint",
+      "pos": "n.",
+      "meanings": [
+        "抱怨，投诉",
+        "不满的缘由，抱怨的问题",
+        "疾病，不适"
+      ]
+    },
+    {
+      "word": "respondent",
+      "pos": "n.",
+      "meanings": [
+        "（调查表、问卷调查的）答卷人，调查对象",
+        "（尤指上诉案或离婚案的）被告",
+        "处于被告地位的"
+      ]
+    },
+    {
+      "word": "responsive",
+      "pos": "adj.",
+      "meanings": [
+        "反应迅速的，积极反应的",
+        "反应热烈的，热情的",
+        "回应的，回答的"
+      ]
+    },
+    {
+      "word": "scholar",
+      "pos": "n.",
+      "meanings": [
+        "学者",
+        "有学问的人",
+        "奖学金获得者"
+      ]
+    },
+    {
+      "word": "scholarly",
+      "pos": "adj.",
+      "meanings": [
+        "学术的，学术性的",
+        "博学的，勤奋好学的"
+      ]
+    },
+    {
+      "word": "appointed",
+      "pos": "adj.",
+      "meanings": [
+        "（appoint 的过去式及过去分词）任命，委派（某人担任某职）",
+        "约定，确定（时间、地点、日期等）",
+        "（旧用或正式）命令，规定"
+      ]
+    },
+    {
+      "word": "clinical",
+      "pos": "adj.",
+      "meanings": [
+        "诊所的，医务室的",
+        "临床的，临床诊断的",
+        "冷静的，无感情的"
+      ]
+    },
+    {
+      "word": "far",
+      "pos": "adv.",
+      "meanings": [
+        "远，遥远地",
+        "久远地",
+        "非常，很大程度上"
+      ]
+    },
+    {
+      "word": "elective",
+      "pos": "adj.",
+      "meanings": [
+        "选举的，由选举产生的",
+        "可选择的",
+        "有选举权的"
+      ]
+    },
+    {
+      "word": "elected",
+      "pos": "adj.",
+      "meanings": [
+        "当选的，由选举产生的",
+        "选举，推选",
+        "决定做……，选择做……（elect 的过去式和过去分词，常接不定式）"
+      ]
+    },
+    {
+      "word": "publication",
+      "pos": "n.",
+      "meanings": [
+        "出版，发行",
+        "出版物，发行物",
+        "（信息的） 刊登，公布"
+      ]
+    },
+    {
+      "word": "publicise",
+      "pos": "vt.",
+      "meanings": [
+        "（英国英语拼写，亦作 publicize）宣传，宣扬",
+        "公布，公开，使公众知晓"
+      ]
+    },
+    {
+      "word": "publicize",
+      "pos": "vt.",
+      "meanings": [
+        "宣传，公布"
+      ]
+    },
+    {
+      "word": "publishing",
+      "pos": "n.",
+      "meanings": [
+        "出版（活动）",
+        "出版业",
+        "publish 的现在分词：出版，发行（书、杂志等）"
+      ]
+    },
+    {
+      "word": "retired",
+      "pos": "adj.",
+      "meanings": [
+        "退休的，退役的",
+        "（生活方式）隐居的，退隐的",
+        "（人）沉默寡言的，不好交际的"
+      ]
+    },
+    {
+      "word": "retirement",
+      "pos": "n.",
+      "meanings": [
+        "退休，退职",
+        "退休生活，退休期间",
+        "（运动员）停止参赛，退役"
+      ]
+    },
+    {
+      "word": "retiring",
+      "pos": "adj.",
+      "meanings": [
+        "不爱与人交往的，腼腆的，孤僻的",
+        "即将退休（或卸任）的，退职的，与退休有关的",
+        "retire 的现在分词：退休"
+      ]
+    },
+    {
+      "word": "save",
+      "pos": "n.",
+      "meanings": [
+        "救助，搭救",
+        "避免，减少",
+        "积攒，储蓄"
+      ]
+    },
+    {
+      "word": "saved",
+      "pos": "adj.",
+      "meanings": [
+        "获救的",
+        "已保存的",
+        "（基督教）得救的"
+      ]
+    },
+    {
+      "word": "principled",
+      "pos": "adj.",
+      "meanings": [
+        "有原则的，有操守的"
+      ]
+    },
+    {
+      "word": "scar",
+      "pos": "n.",
+      "meanings": [
+        "伤疤，疤痕",
+        "（精神上的）创伤",
+        "损伤痕迹，污点"
+      ]
+    },
+    {
+      "word": "scary",
+      "pos": "adj.",
+      "meanings": [
+        "骇人的，恐怖的",
+        "异乎寻常的，令人惊奇的",
+        "胆小的，易受惊吓的"
+      ]
+    },
+    {
+      "word": "sharpen",
+      "pos": "vi.",
+      "meanings": [
+        "（使）变锋利（尖锐，清晰）",
+        "（使）改善，提高",
+        "（使）加剧"
+      ]
+    },
+    {
+      "word": "insure",
+      "pos": "vi.",
+      "meanings": [
+        "为……投保",
+        "为……提供保险",
+        "保证，确保"
+      ]
+    },
+    {
+      "word": "insured",
+      "pos": "adj.",
+      "meanings": [
+        "已投保的，被保险的",
+        "被保险人，受保人（常作 the insured）",
+        "给……保险，投保（insure 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "energetically",
+      "pos": "adv.",
+      "meanings": [
+        "精力充沛地"
+      ]
+    },
+    {
+      "word": "replacement",
+      "pos": "n.",
+      "meanings": [
+        "代替，更换",
+        "取代（或代替）的人（或物）",
+        "补充兵员"
+      ]
+    },
+    {
+      "word": "accidental",
+      "pos": "adj.",
+      "meanings": [
+        "意外的，偶然的",
+        "非主要的，附带的",
+        "（亚里士多德思想中的）非本质属性的"
+      ]
+    },
+    {
+      "word": "accidentally",
+      "pos": "adv.",
+      "meanings": [
+        "意外地，偶然地",
+        "意外失误地"
+      ]
+    },
+    {
+      "word": "operating",
+      "pos": "adj.",
+      "meanings": [
+        "（机器、车辆、装置等）操作的，运作的",
+        "（企业、部门等）经营的，管理的",
+        "操纵，操作（机器或设备）"
+      ]
+    },
+    {
+      "word": "operational",
+      "pos": "adj.",
+      "meanings": [
+        "（机器、设备等）正常运转的，可使用的",
+        "操作的，运营的，业务的",
+        "军事行动的"
+      ]
+    },
+    {
+      "word": "whispered",
+      "pos": "adj.",
+      "meanings": [
+        "低声的，耳语的",
+        "whisper 的过去式和过去分词：低声地说，耳语，窃窃私语"
+      ]
+    },
+    {
+      "word": "whispering",
+      "pos": "n.",
+      "meanings": [
+        "低语，耳语，窃窃私语",
+        "流言，谣传",
+        "飒飒声，沙沙声"
+      ]
+    },
+    {
+      "word": "importance",
+      "pos": "n.",
+      "meanings": [
+        "重要，重要性",
+        "傲慢",
+        "名望"
+      ]
+    },
+    {
+      "word": "important",
+      "pos": "adj.",
+      "meanings": [
+        "重要的，重大的",
+        "（人）影响很大的，权威的",
+        "大量的，许多的"
+      ]
+    },
+    {
+      "word": "importation",
+      "pos": "n.",
+      "meanings": [
+        "进口，引进",
+        "输入品"
+      ]
+    },
+    {
+      "word": "exportation",
+      "pos": "n.",
+      "meanings": [
+        "出口，输出"
+      ]
+    },
+    {
+      "word": "lapping",
+      "pos": "n.",
+      "meanings": [
+        "（水、波浪等的）轻拍（声）",
+        "研磨，精研，抛光",
+        "重叠覆盖，搭接"
+      ]
+    },
+    {
+      "word": "bit",
+      "pos": "n.",
+      "meanings": [
+        "小片，小块",
+        "小部分，片段",
+        "（一组东西中的）一个"
+      ]
+    },
+    {
+      "word": "biting",
+      "pos": "adj.",
+      "meanings": [
+        "（指风、寒冷等）刺骨的，刺痛的",
+        "（指批评、讽刺等）尖刻的，辛辣的",
+        "咬"
+      ]
+    },
+    {
+      "word": "lipped",
+      "pos": "adj.",
+      "meanings": [
+        "有嘴的，具唇的",
+        "常用于复合词表示“…嘴唇的”",
+        "lip 的过去式和过去分词"
+      ]
+    },
+    {
+      "word": "assistance",
+      "pos": "n.",
+      "meanings": [
+        "帮助，援助"
+      ]
+    },
+    {
+      "word": "assisted",
+      "pos": "adj.",
+      "meanings": [
+        "辅助的，受协助的",
+        "协助，援助（assist 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "memorise",
+      "pos": "vt.",
+      "meanings": [
+        "记住，背熟，记忆（memorize 的英式拼写）"
+      ]
+    },
+    {
+      "word": "memorize",
+      "pos": "vt.",
+      "meanings": [
+        "记住，熟记"
+      ]
+    },
+    {
+      "word": "chained",
+      "pos": "adj.",
+      "meanings": [
+        "用链条拴住的，带链的，装链的",
+        "受…束缚的，脱不开身的（常作 be chained to）",
+        "（计算机）链接的，链式连接的"
+      ]
+    },
+    {
+      "word": "waiter",
+      "pos": "n.",
+      "meanings": [
+        "服务员，侍者"
+      ]
+    },
+    {
+      "word": "pregnancy",
+      "pos": "n.",
+      "meanings": [
+        "怀孕（期），妊娠（期）"
+      ]
+    },
+    {
+      "word": "carrier",
+      "pos": "n.",
+      "meanings": [
+        "搬运人，运输工具",
+        "航空公司",
+        "军车，运输舰"
+      ]
+    },
+    {
+      "word": "tearing",
+      "pos": "adj.",
+      "meanings": [
+        "撕裂的",
+        "痛苦的",
+        "猛烈的，极端的"
+      ]
+    },
+    {
+      "word": "harmful",
+      "pos": "adj.",
+      "meanings": [
+        "有害的，造成伤害的"
+      ]
+    },
+    {
+      "word": "harmless",
+      "pos": "adj.",
+      "meanings": [
+        "无害的，不会导致损伤的",
+        "无恶意的，不会引起不快的"
+      ]
+    },
+    {
+      "word": "despairing",
+      "pos": "adj.",
+      "meanings": [
+        "感到绝望的，表现绝望的，无望的",
+        "despair 的现在分词，表示绝望、失望或失去希望"
+      ]
+    },
+    {
+      "word": "may",
+      "pos": "n.",
+      "meanings": [
+        "可能，也许（表示某情况是可能的）",
+        "可以（征求同意或表示允许）",
+        "可能（表示某情况属实，另一情况也属实）"
+      ]
+    },
+    {
+      "word": "mighty",
+      "pos": "adj.",
+      "meanings": [
+        "强大的，巨大的",
+        "（动作）用力的，需用力的",
+        "很，非常，十分"
+      ]
+    },
+    {
+      "word": "fabled",
+      "pos": "adj.",
+      "meanings": [
+        "传说中的，寓言中的",
+        "虚构的，假想的",
+        "（因品质高或罕见而）著名的"
+      ]
+    },
+    {
+      "word": "flexibility",
+      "pos": "n.",
+      "meanings": [
+        "灵活性",
+        "弹性，柔性"
+      ]
+    },
+    {
+      "word": "thereby",
+      "pos": "adv.",
+      "meanings": [
+        "因此，从而"
+      ]
+    },
+    {
+      "word": "tense",
+      "pos": "adj.",
+      "meanings": [
+        "紧张的，焦虑的",
+        "（气氛或局势）令人紧张的，引发恐慌的",
+        "（身体或肌肉）僵直的，绷紧的"
+      ]
+    },
+    {
+      "word": "tensed",
+      "pos": "adj.",
+      "meanings": [
+        "紧的，绷紧的",
+        "紧张的，忧虑不安的",
+        "tense 的过去式和过去分词"
+      ]
+    }
+  ]
+}

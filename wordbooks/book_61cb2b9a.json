@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "literal",
+      "pos": "adj.",
+      "meanings": [
+        "字面上的",
+        "逐字的",
+        "缺乏想象力的，刻板的"
+      ]
+    },
+    {
+      "word": "breathing",
+      "pos": "n.",
+      "meanings": [
+        "呼吸，呼吸声",
+        "（希腊语词首的）送气符号，不送气符号",
+        "呼吸"
+      ]
+    },
+    {
+      "word": "bounded",
+      "pos": "adj.",
+      "meanings": [
+        "有界限的",
+        "受限制的",
+        "以…为界的"
+      ]
+    },
+    {
+      "word": "scenic",
+      "pos": "adj.",
+      "meanings": [
+        "风景优美的",
+        "观光的",
+        "舞台布景的"
+      ]
+    },
+    {
+      "word": "awe",
+      "pos": "n.",
+      "meanings": [
+        "敬畏，惊叹",
+        "使人敬畏的力量",
+        "使敬畏，使惊叹"
+      ]
+    },
+    {
+      "word": "awed",
+      "pos": "adj.",
+      "meanings": [
+        "充满敬畏的，畏怯的",
+        "使……敬畏，使……惊叹（awe 的过去式和过去分词）",
+        "（Awed）（苏丹）奥德（人名）"
+      ]
+    },
+    {
+      "word": "awing",
+      "pos": "adj.",
+      "meanings": [
+        "飞翔的",
+        "令人敬畏的，令人惊叹的",
+        "飞翔地"
+      ]
+    },
+    {
+      "word": "peaked",
+      "pos": "adj.",
+      "meanings": [
+        "有帽檐的",
+        "尖顶的，有峰的，升至顶点的",
+        "苍白的，消瘦的"
+      ]
+    },
+    {
+      "word": "highlighting",
+      "pos": "n.",
+      "meanings": [
+        "突出，强调",
+        "用亮色标出，高亮显示",
+        "挑染（highlight 的现在分词）"
+      ]
+    },
+    {
+      "word": "drilling",
+      "pos": "n.",
+      "meanings": [
+        "钻孔",
+        "训练，教练",
+        "演练"
+      ]
+    },
+    {
+      "word": "frozen",
+      "pos": "adj.",
+      "meanings": [
+        "结冰的，冻硬的",
+        "（食物）冷冻的，冷藏的",
+        "冻坏的，冻僵的"
+      ]
+    },
+    {
+      "word": "anticipated",
+      "pos": "adj.",
+      "meanings": [
+        "受期待的，让人期盼的",
+        "预期，预料",
+        "期待，盼望"
+      ]
+    },
+    {
+      "word": "anticipation",
+      "pos": "n.",
+      "meanings": [
+        "预期，预料",
+        "期盼，期望",
+        "先现音"
+      ]
+    },
+    {
+      "word": "bunched",
+      "pos": "adj.",
+      "meanings": [
+        "bunch 的过去式和过去分词：变紧、成皱褶或隆起",
+        "挤作一团（常与 up 连用）",
+        "集中"
+      ]
+    },
+    {
+      "word": "thundering",
+      "pos": "adj.",
+      "meanings": [
+        "如雷鸣的，雷鸣般的",
+        "（程度）极大的，非常的，异乎寻常的",
+        "非常，异常（多用于 thundering great/big 等搭配）"
+      ]
+    },
+    {
+      "word": "thunderous",
+      "pos": "adj.",
+      "meanings": [
+        "雷鸣般的，声音很大的",
+        "面色阴沉的，怒气冲冲的",
+        "重大的，强有力的"
+      ]
+    },
+    {
+      "word": "frosted",
+      "pos": "adj.",
+      "meanings": [
+        "被霜覆盖的，结霜的",
+        "磨砂的，无光泽的（玻璃等表面）",
+        "冻伤的，受霜害的（植物、作物或身体组织）"
+      ]
+    },
+    {
+      "word": "frosting",
+      "pos": "n.",
+      "meanings": [
+        "糖霜，糖衣（用于装饰蛋糕等糕点的甜味糊状物）",
+        "结霜，起霜（形成的霜层）",
+        "（玻璃等表面的）磨砂（消光/去光泽）处理及其形成的无光泽表面"
+      ]
+    },
+    {
+      "word": "frosty",
+      "pos": "adj.",
+      "meanings": [
+        "严寒的，霜冻的",
+        "覆盖着霜的，结霜的",
+        "不友好的，冷淡的"
+      ]
+    },
+    {
+      "word": "bordered",
+      "pos": "adj.",
+      "meanings": [
+        "有边的，带边的，镶边的",
+        "border 的过去式和过去分词：给……镶边，在……边缘饰边",
+        "邻接，与……接壤"
+      ]
+    },
+    {
+      "word": "harbor",
+      "pos": "n.",
+      "meanings": [
+        "港，海港，港湾",
+        "避难所，避风港",
+        "（Harbor）哈伯（人名）"
+      ]
+    },
+    {
+      "word": "enrollment",
+      "pos": "n.",
+      "meanings": [
+        "登记，注册，入学，入伍",
+        "入学人数，注册人数"
+      ]
+    },
+    {
+      "word": "enrolment",
+      "pos": "n.",
+      "meanings": [
+        "登记，注册，入学",
+        "登记人数，注册人数，入学人数"
+      ]
+    },
+    {
+      "word": "anyway",
+      "pos": "adv.",
+      "meanings": [
+        "不管怎样，无论如何",
+        "而且，加之",
+        "尽管，即使这样"
+      ]
+    },
+    {
+      "word": "proceeding",
+      "pos": "n.",
+      "meanings": [
+        "诉讼，诉讼程序",
+        "事件，（一连串）发生的事（the proceedings/the proceeding）",
+        "（会议等的）正式记录（proceedings）"
+      ]
+    },
+    {
+      "word": "shoring",
+      "pos": "n.",
+      "meanings": [
+        "支柱，撑木",
+        "支撑设备",
+        "支撑，支护"
+      ]
+    },
+    {
+      "word": "astonishing",
+      "pos": "adj.",
+      "meanings": [
+        "惊人的，令人惊讶的",
+        "使惊奇，使惊讶（astonish 的现在分词）"
+      ]
+    },
+    {
+      "word": "astonishment",
+      "pos": "n.",
+      "meanings": [
+        "惊讶，惊愕"
+      ]
+    },
+    {
+      "word": "photograph",
+      "pos": "n.",
+      "meanings": [
+        "照片，相片",
+        "拍照，照相",
+        "在照片上显出某种样子"
+      ]
+    },
+    {
+      "word": "owing",
+      "pos": "adj.",
+      "meanings": [
+        "欠（钱）",
+        "应该给予（感激、尊敬等）",
+        "归因于，归功于（owe 的现在分词）"
+      ]
+    },
+    {
+      "word": "coherence",
+      "pos": "n.",
+      "meanings": [
+        "连贯性，条理性",
+        "凝聚，凝聚力"
+      ]
+    },
+    {
+      "word": "cohesion",
+      "pos": "n.",
+      "meanings": [
+        "凝聚力，团结",
+        "内聚力",
+        "（句子、文章等在语法或含义方面的）连贯，衔接"
+      ]
+    }
+  ]
+}

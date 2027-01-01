@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "locate",
+      "pos": "vi.",
+      "meanings": [
+        "确定……的位置，探明",
+        "设立，建立",
+        "迁居，开办公司"
+      ]
+    },
+    {
+      "word": "bake",
+      "pos": "n.",
+      "meanings": [
+        "炎热，灼热",
+        "烤，烘，焙",
+        "炙烤，受晒"
+      ]
+    },
+    {
+      "word": "joining",
+      "pos": "n.",
+      "meanings": [
+        "连接",
+        "接缝",
+        "连接物"
+      ]
+    },
+    {
+      "word": "jointed",
+      "pos": "adj.",
+      "meanings": [
+        "有接缝的",
+        "有节的，有关节的",
+        "连接，贴合（joint 的过去式和过去分词形式）"
+      ]
+    },
+    {
+      "word": "horned",
+      "pos": "adj.",
+      "meanings": [
+        "有角的，角状的",
+        "用角抵/顶伤",
+        "给……装角"
+      ]
+    },
+    {
+      "word": "pitched",
+      "pos": "adj.",
+      "meanings": [
+        "斜的，人字形的（常指屋顶等有坡度而非平顶）",
+        "音调…的（多用于 high-pitched、low-pitched 等复合形式）",
+        "（固定搭配 pitched battle）指激战、酣战"
+      ]
+    },
+    {
+      "word": "pitching",
+      "pos": "n.",
+      "meanings": [
+        "（航空、航海）俯仰，纵摇",
+        "（棒球）投手投球",
+        "（土木工程）铺地石"
+      ]
+    },
+    {
+      "word": "ministerial",
+      "pos": "adj.",
+      "meanings": [
+        "部长的，公使的，内阁的",
+        "牧师的"
+      ]
+    },
+    {
+      "word": "entitled",
+      "pos": "adj.",
+      "meanings": [
+        "有资格的",
+        "使享有权利",
+        "给……命名（或题名）（entitle 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "diving",
+      "pos": "n.",
+      "meanings": [
+        "跳水，跳水运动",
+        "（戴呼吸装备的）潜水",
+        "跳水"
+      ]
+    },
+    {
+      "word": "dove",
+      "pos": "n.",
+      "meanings": [
+        "鸽子",
+        "鸽派人士，主和派人士",
+        "（Dove）（基督教艺术作品和诗歌中的）圣灵"
+      ]
+    },
+    {
+      "word": "free",
+      "pos": "adj.",
+      "meanings": [
+        "免费的",
+        "自由的",
+        "随心所欲的"
+      ]
+    },
+    {
+      "word": "freed",
+      "pos": "adj.",
+      "meanings": [
+        "解放，释放，使自由",
+        "使摆脱（令人不快的事物）",
+        "解除，清除"
+      ]
+    },
+    {
+      "word": "sponsorship",
+      "pos": "n.",
+      "meanings": [
+        "赞助，赞助款",
+        "资助，倡议"
+      ]
+    },
+    {
+      "word": "golfing",
+      "pos": "n.",
+      "meanings": [
+        "打高尔夫球",
+        "打高尔夫球（golf 的 ing 形式）",
+        "高尔夫运动的"
+      ]
+    },
+    {
+      "word": "sampling",
+      "pos": "n.",
+      "meanings": [
+        "取样，抽样",
+        "代表性样本",
+        "（信号处理）采样"
+      ]
+    },
+    {
+      "word": "monumental",
+      "pos": "adj.",
+      "meanings": [
+        "丰碑式的，伟大的",
+        "极大（坏，好等）的",
+        "纪念碑的，纪念性的"
+      ]
+    },
+    {
+      "word": "distribute",
+      "pos": "vt.",
+      "meanings": [
+        "分发，分配",
+        "配送，分销",
+        "散布，使分布"
+      ]
+    },
+    {
+      "word": "distributed",
+      "pos": "adj.",
+      "meanings": [
+        "分布的，分散的",
+        "（计算机）分布式的",
+        "distribute 的过去式和过去分词"
+      ]
+    },
+    {
+      "word": "distributive",
+      "pos": "adj.",
+      "meanings": [
+        "分发的，分配的，配送的",
+        "经销的，分销的",
+        "分配（律）的"
+      ]
+    },
+    {
+      "word": "temporarily",
+      "pos": "adv.",
+      "meanings": [
+        "暂时地，临时地"
+      ]
+    },
+    {
+      "word": "licence",
+      "pos": "n.",
+      "meanings": [
+        "许可证，执照",
+        "许可，准许",
+        "（言论或行动的）自由，不受拘束"
+      ]
+    },
+    {
+      "word": "licenced",
+      "pos": "adj.",
+      "meanings": [
+        "得到许可的",
+        "领有执照的",
+        "许可（licensed 的拼写变体）"
+      ]
+    },
+    {
+      "word": "violently",
+      "pos": "adv.",
+      "meanings": [
+        "猛烈地，厉害地",
+        "凶猛地，暴力地",
+        "激烈地，强烈地"
+      ]
+    },
+    {
+      "word": "violate",
+      "pos": "vt.",
+      "meanings": [
+        "违反，违背",
+        "侵犯，打扰",
+        "亵渎，损毁（神圣之地等）"
+      ]
+    },
+    {
+      "word": "biological",
+      "pos": "adj.",
+      "meanings": [
+        "生物的，生物学的，生命的",
+        "亲生的",
+        "含酶的"
+      ]
+    },
+    {
+      "word": "biologist",
+      "pos": "n.",
+      "meanings": [
+        "生物学家"
+      ]
+    },
+    {
+      "word": "hatched",
+      "pos": "adj.",
+      "meanings": [
+        "孵化，孵出",
+        "策划，密谋（hatch 的过去式和过去分词）",
+        "孵出的，已孵化的"
+      ]
+    },
+    {
+      "word": "hatching",
+      "pos": "n.",
+      "meanings": [
+        "孵化，孵出",
+        "（制图、美术）剖面线，画影线",
+        "（绘画、制图）给……加影线"
+      ]
+    },
+    {
+      "word": "fencing",
+      "pos": "n.",
+      "meanings": [
+        "击剑，剑术",
+        "围栏，栅栏，围墙",
+        "筑栅栏的材料"
+      ]
+    }
+  ]
+}

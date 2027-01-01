@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "diversified",
+      "pos": "adj.",
+      "meanings": [
+        "多样化的，各种的，多元化的",
+        "使多样化，使变化（diversify 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "diversify",
+      "pos": "vt.",
+      "meanings": [
+        "（使）多样化，（使）不同",
+        "扩大经营范围，增加……的品种",
+        "（投资）多元化"
+      ]
+    },
+    {
+      "word": "chipping",
+      "pos": "n.",
+      "meanings": [
+        "chip 的现在分词或动名词：打破",
+        "凿下（碎片）",
+        "削成"
+      ]
+    },
+    {
+      "word": "admission",
+      "pos": "n.",
+      "meanings": [
+        "承认，供认",
+        "允许进入（加入），进入权",
+        "录取，录取人数"
+      ]
+    },
+    {
+      "word": "admittance",
+      "pos": "n.",
+      "meanings": [
+        "进入许可，加入许可",
+        "（物理）导纳",
+        "通道"
+      ]
+    },
+    {
+      "word": "occurrence",
+      "pos": "n.",
+      "meanings": [
+        "发生的事，事件",
+        "发生，出现（尤指意外且令人不快的事）"
+      ]
+    },
+    {
+      "word": "afterward",
+      "pos": "adv.",
+      "meanings": [
+        "以后，后来，其后"
+      ]
+    },
+    {
+      "word": "immigrate",
+      "pos": "vi.",
+      "meanings": [
+        "（从外地）移居，移民",
+        "使移居入境"
+      ]
+    },
+    {
+      "word": "immigration",
+      "pos": "n.",
+      "meanings": [
+        "移民（入境）",
+        "移民人数",
+        "移民局入境检查，移民局入境检查处"
+      ]
+    },
+    {
+      "word": "selected",
+      "pos": "adj.",
+      "meanings": [
+        "select 的过去式和过去分词：挑选，选择，选拔",
+        "（在计算机屏幕上）选定",
+        "（从菜单中）选择"
+      ]
+    },
+    {
+      "word": "selection",
+      "pos": "n.",
+      "meanings": [
+        "选择，挑选",
+        "被挑选的人（或物），精选品",
+        "可供选择的事物"
+      ]
+    },
+    {
+      "word": "selective",
+      "pos": "adj.",
+      "meanings": [
+        "认真挑选的，严格筛选的",
+        "选择性的，有选择的",
+        "（记忆）只记一部分的"
+      ]
+    },
+    {
+      "word": "journalism",
+      "pos": "n.",
+      "meanings": [
+        "新闻业，新闻工作",
+        "报刊杂志，新闻报道"
+      ]
+    },
+    {
+      "word": "escaped",
+      "pos": "adj.",
+      "meanings": [
+        "逃跑了的，逃脱了的",
+        "逃离，逃脱",
+        "避开"
+      ]
+    },
+    {
+      "word": "poetics",
+      "pos": "n.",
+      "meanings": [
+        "诗学",
+        "诗论",
+        "诗情"
+      ]
+    },
+    {
+      "word": "booted",
+      "pos": "adj.",
+      "meanings": [
+        "boot 的过去式和过去分词：猛踢",
+        "启动（电脑），引导装入系统",
+        "（非正式）赶走，解雇（常作 be booted from/out of）"
+      ]
+    },
+    {
+      "word": "poisoning",
+      "pos": "n.",
+      "meanings": [
+        "中毒",
+        "投毒，下毒",
+        "毒害，使中毒"
+      ]
+    },
+    {
+      "word": "folding",
+      "pos": "adj.",
+      "meanings": [
+        "可折叠的，折叠式的（常作定语）",
+        "折叠",
+        "折起"
+      ]
+    },
+    {
+      "word": "collect",
+      "pos": "adj.",
+      "meanings": [
+        "聚集，聚积",
+        "收集，采集",
+        "收藏"
+      ]
+    },
+    {
+      "word": "collected",
+      "pos": "adj.",
+      "meanings": [
+        "collect 的过去式和过去分词：收集，收藏",
+        "聚集，聚积",
+        "去领取，领取（工资等）"
+      ]
+    },
+    {
+      "word": "collective",
+      "pos": "adj.",
+      "meanings": [
+        "集体的，共同的",
+        "总的，集合的",
+        "集体农庄，集体企业"
+      ]
+    },
+    {
+      "word": "climatic",
+      "pos": "adj.",
+      "meanings": [
+        "气候的，与气候有关的",
+        "由气候引起的，受气候影响的"
+      ]
+    },
+    {
+      "word": "settled",
+      "pos": "adj.",
+      "meanings": [
+        "定居的，稳定的",
+        "习惯的，舒适自在的",
+        "有人居住的"
+      ]
+    },
+    {
+      "word": "settlement",
+      "pos": "n.",
+      "meanings": [
+        "（解决争端的）协议，和解",
+        "定居点，聚居地",
+        "殖民，开拓"
+      ]
+    },
+    {
+      "word": "settling",
+      "pos": "n.",
+      "meanings": [
+        "安置",
+        "固定",
+        "沉淀物"
+      ]
+    },
+    {
+      "word": "construct",
+      "pos": "n.",
+      "meanings": [
+        "建造，修建",
+        "组成，创立，构思",
+        "绘制，作图"
+      ]
+    },
+    {
+      "word": "materialism",
+      "pos": "n.",
+      "meanings": [
+        "唯物主义，唯物论",
+        "物质主义"
+      ]
+    },
+    {
+      "word": "materialist",
+      "pos": "n.",
+      "meanings": [
+        "物质享乐主义者，实利主义者",
+        "唯物主义者，唯物论者",
+        "唯物主义的，唯物论的"
+      ]
+    },
+    {
+      "word": "materialize",
+      "pos": "vi.",
+      "meanings": [
+        "实现，成为现实",
+        "突然显现，奇怪地出现"
+      ]
+    },
+    {
+      "word": "clothe",
+      "pos": "vt.",
+      "meanings": [
+        "给……穿衣",
+        "为……提供衣服",
+        "赋予（某人某品质）"
+      ]
+    },
+    {
+      "word": "suited",
+      "pos": "adj.",
+      "meanings": [
+        "合适的，适宜的，恰当的",
+        "适合（suit 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "suiting",
+      "pos": "n.",
+      "meanings": [
+        "西装毛料",
+        "一身西服，套装",
+        "适宜"
+      ]
+    },
+    {
+      "word": "contained",
+      "pos": "adj.",
+      "meanings": [
+        "泰然自若的，从容的",
+        "被控制的",
+        "包含，容纳，含有"
+      ]
+    },
+    {
+      "word": "container",
+      "pos": "n.",
+      "meanings": [
+        "容器",
+        "集装箱，货柜"
+      ]
+    },
+    {
+      "word": "containment",
+      "pos": "n.",
+      "meanings": [
+        "控制，抑制",
+        "（对他国力量的）遏制"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "sorrowful",
+      "pos": "adj.",
+      "meanings": [
+        "悲伤的，悲痛的，悲哀的",
+        "使人悲伤的"
+      ]
+    },
+    {
+      "word": "sorry",
+      "pos": "adj.",
+      "meanings": [
+        "抱歉的，惭愧的，歉疚的",
+        "表示同情的，难过的",
+        "后悔的，懊悔的"
+      ]
+    },
+    {
+      "word": "literacy",
+      "pos": "n.",
+      "meanings": [
+        "识字，读写能力",
+        "专业知识",
+        "精通文学"
+      ]
+    },
+    {
+      "word": "literate",
+      "pos": "adj.",
+      "meanings": [
+        "有读写能力的，受过良好教育的",
+        "熟练的，通晓的",
+        "精通文学的"
+      ]
+    },
+    {
+      "word": "rhymed",
+      "pos": "adj.",
+      "meanings": [
+        "押韵的",
+        "押韵（rhyme 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "rhyming",
+      "pos": "n.",
+      "meanings": [
+        "押韵，用韵",
+        "押韵的，同韵的",
+        "押韵（rhyme 的现在分词）"
+      ]
+    },
+    {
+      "word": "rhythmic",
+      "pos": "adj.",
+      "meanings": [
+        "有节奏的，有韵律的",
+        "规律性发生的",
+        "韵律学（=rhythmics）"
+      ]
+    },
+    {
+      "word": "bullied",
+      "pos": "adj.",
+      "meanings": [
+        "被欺负的，受欺凌的",
+        "因害怕而屈服顺从的，被吓住的",
+        "威胁，欺负，恃强欺弱（bully 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "bully",
+      "pos": "n.",
+      "meanings": [
+        "恃强凌弱者，横行霸道者",
+        "腌牛肉",
+        "威吓，欺侮"
+      ]
+    },
+    {
+      "word": "bullying",
+      "pos": "n.",
+      "meanings": [
+        "（不可数）恃强欺弱的行为，霸凌，欺凌",
+        "欺负，威吓（bully 的现在分词/动名词）",
+        "（常作定语）仗势欺人的，蛮横的，盛气凌人的"
+      ]
+    },
+    {
+      "word": "recitation",
+      "pos": "n.",
+      "meanings": [
+        "背诵，朗诵",
+        "背诵的诗",
+        "讲述，陈述"
+      ]
+    },
+    {
+      "word": "dawning",
+      "pos": "n.",
+      "meanings": [
+        "黎明，破晓，曙光",
+        "开端（常作 the dawning of...）",
+        "破晓"
+      ]
+    },
+    {
+      "word": "teasing",
+      "pos": "n.",
+      "meanings": [
+        "戏弄，取笑，嘲弄",
+        "调侃的，戏谑的",
+        "（多形容神态、目光或衣着）挑逗的，撩人的"
+      ]
+    },
+    {
+      "word": "blossoming",
+      "pos": "n.",
+      "meanings": [
+        "开花，绽放",
+        "（比喻）成功发展，兴旺",
+        "blossom 的现在分词：（树）开花"
+      ]
+    },
+    {
+      "word": "delicious",
+      "pos": "adj.",
+      "meanings": [
+        "美味的，芬芳的",
+        "令人愉快的，宜人的"
+      ]
+    },
+    {
+      "word": "revolution",
+      "pos": "n.",
+      "meanings": [
+        "（思想、工作方式等的）彻底变革",
+        "（使用武力、暴力的）革命",
+        "旋转"
+      ]
+    },
+    {
+      "word": "revolutionary",
+      "pos": "adj.",
+      "meanings": [
+        "革命的",
+        "革命性的，突破性的",
+        "革命者，革命家"
+      ]
+    },
+    {
+      "word": "revolved",
+      "pos": "adj.",
+      "meanings": [
+        "旋转，使转动，绕…旋转（revolve 的过去式和过去分词）",
+        "以…为中心，围绕…（revolve around 的过去式和过去分词）",
+        "反复思考，反复考虑（revolve 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "utterly",
+      "pos": "adv.",
+      "meanings": [
+        "完全地，彻底地"
+      ]
+    },
+    {
+      "word": "coring",
+      "pos": "n.",
+      "meanings": [
+        "（地质）取岩心（取芯作业）",
+        "（材）结晶偏析",
+        "去（果）核，挖去果心"
+      ]
+    },
+    {
+      "word": "sympathise",
+      "pos": "vi.",
+      "meanings": [
+        "同情，怜悯",
+        "赞同，支持，体谅",
+        "共鸣（等于 sympathize）"
+      ]
+    },
+    {
+      "word": "sympathize",
+      "pos": "vi.",
+      "meanings": [
+        "同情，体谅",
+        "赞同，支持"
+      ]
+    },
+    {
+      "word": "correspondent",
+      "pos": "n.",
+      "meanings": [
+        "（尤指从某一国家发回专题报道的）记者，通讯员",
+        "通信者，写信人"
+      ]
+    },
+    {
+      "word": "corresponding",
+      "pos": "adj.",
+      "meanings": [
+        "相应的，相关的",
+        "类似于，相当于",
+        "通信"
+      ]
+    },
+    {
+      "word": "seeded",
+      "pos": "adj.",
+      "meanings": [
+        "seed 的过去式和过去分词：在（土地上）播种",
+        "播种（特定种子）",
+        "（使）发芽，发展"
+      ]
+    },
+    {
+      "word": "dominance",
+      "pos": "n.",
+      "meanings": [
+        "优势，支配地位"
+      ]
+    },
+    {
+      "word": "contestant",
+      "pos": "n.",
+      "meanings": [
+        "参赛者，竞争者",
+        "争辩者"
+      ]
+    },
+    {
+      "word": "polished",
+      "pos": "adj.",
+      "meanings": [
+        "擦亮的，抛光的，磨光的",
+        "优美的，文雅的，精练的",
+        "圆滑的，世故的，老练的"
+      ]
+    },
+    {
+      "word": "polishing",
+      "pos": "n.",
+      "meanings": [
+        "（机械）抛光、磨光",
+        "擦亮",
+        "完善、润色、打磨（多用于作品、文章、表演、技能或产品等的改进）"
+      ]
+    },
+    {
+      "word": "polite",
+      "pos": "adj.",
+      "meanings": [
+        "有礼貌的，客气的",
+        "礼节性的，客套的",
+        "上流的，有教养的"
+      ]
+    },
+    {
+      "word": "grieve",
+      "pos": "vi.",
+      "meanings": [
+        "（尤指因某人亡故而）感到悲痛",
+        "使伤心",
+        "农庄总管"
+      ]
+    },
+    {
+      "word": "complicate",
+      "pos": "vt.",
+      "meanings": [
+        "使复杂化，使难以理解",
+        "引起并发症",
+        "使卷入，使陷入"
+      ]
+    },
+    {
+      "word": "complication",
+      "pos": "n.",
+      "meanings": [
+        "使复杂化的难题（或困难）",
+        "并发症"
+      ]
+    },
+    {
+      "word": "variant",
+      "pos": "n.",
+      "meanings": [
+        "变种，变形",
+        "（单词拼写或读音的）变异，变体",
+        "不同的，变体的，变种的"
+      ]
+    },
+    {
+      "word": "racism",
+      "pos": "n.",
+      "meanings": [
+        "种族主义，种族偏见",
+        "种族歧视，种族迫害"
+      ]
+    },
+    {
+      "word": "racist",
+      "pos": "n.",
+      "meanings": [
+        "种族主义者",
+        "种族主义的"
+      ]
+    },
+    {
+      "word": "prejudiced",
+      "pos": "adj.",
+      "meanings": [
+        "怀偏见的，有成见的，偏颇的（常与 against 连用）",
+        "使抱偏见，使产生偏见（常与 against 连用）",
+        "损害，侵害（prejudice 的过去式和过去分词）"
+      ]
+    }
+  ]
+}

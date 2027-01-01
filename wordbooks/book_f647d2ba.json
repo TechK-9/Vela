@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "precision",
+      "pos": "n.",
+      "meanings": [
+        "精确（性），准确（性）",
+        "严谨，细致",
+        "（测量、计算或说明的）精确化（尤以数字表现）"
+      ]
+    },
+    {
+      "word": "dimensional",
+      "pos": "adj.",
+      "meanings": [
+        "维度的"
+      ]
+    },
+    {
+      "word": "human",
+      "pos": "adj.",
+      "meanings": [
+        "人的，人类的",
+        "（尤指缺点或弱点）显示人的本性的",
+        "有人情味的"
+      ]
+    },
+    {
+      "word": "influence",
+      "pos": "n.",
+      "meanings": [
+        "影响，作用",
+        "势力，影响力",
+        "有影响的人（或事物）"
+      ]
+    },
+    {
+      "word": "nobility",
+      "pos": "n.",
+      "meanings": [
+        "贵族",
+        "崇高，高尚"
+      ]
+    },
+    {
+      "word": "ranking",
+      "pos": "adj.",
+      "meanings": [
+        "上级的",
+        "头等的",
+        "超群的"
+      ]
+    },
+    {
+      "word": "myth",
+      "pos": "n.",
+      "meanings": [
+        "错误的观点，荒诞的说法",
+        "神话，神话故事",
+        "虚构的人（或事），想象中的人（或事）"
+      ]
+    },
+    {
+      "word": "mythical",
+      "pos": "adj.",
+      "meanings": [
+        "神话的，神话中的",
+        "想象的，虚构的"
+      ]
+    },
+    {
+      "word": "photographic",
+      "pos": "adj.",
+      "meanings": [
+        "摄影的，照片的",
+        "（记忆）精确的，能详细记录的"
+      ]
+    },
+    {
+      "word": "emergence",
+      "pos": "n.",
+      "meanings": [
+        "出现，显现",
+        "崭露头角",
+        "摆脱困境"
+      ]
+    },
+    {
+      "word": "emerging",
+      "pos": "adj.",
+      "meanings": [
+        "新兴的，发展初期的",
+        "浮现，出现",
+        "显露，知悉"
+      ]
+    },
+    {
+      "word": "conveyance",
+      "pos": "n.",
+      "meanings": [
+        "运送，输送",
+        "运输工具，交通工具",
+        "表达，传达"
+      ]
+    },
+    {
+      "word": "subject",
+      "pos": "n.",
+      "meanings": [
+        "主题，话题",
+        "学科，科目，课程",
+        "主语"
+      ]
+    },
+    {
+      "word": "out",
+      "pos": "adv.",
+      "meanings": [
+        "出现",
+        "向外",
+        "在室外"
+      ]
+    },
+    {
+      "word": "outing",
+      "pos": "n.",
+      "meanings": [
+        "短途旅游，远足",
+        "出门，外出",
+        "（尤指在体育项目或电影中的）出场"
+      ]
+    },
+    {
+      "word": "outward",
+      "pos": "adj.",
+      "meanings": [
+        "外表的，表面的",
+        "（特定方面）可见的，外部的",
+        "朝外的，向外的"
+      ]
+    },
+    {
+      "word": "sculptured",
+      "pos": "adj.",
+      "meanings": [
+        "用刻纹装饰的",
+        "具刻纹的",
+        "雕刻"
+      ]
+    },
+    {
+      "word": "arching",
+      "pos": "adj.",
+      "meanings": [
+        "形成拱的，拱形的",
+        "使成弓形弯曲，弓起（arch 的现在分词形式）",
+        "弓状结构（拱形结构）"
+      ]
+    },
+    {
+      "word": "invest",
+      "pos": "vi.",
+      "meanings": [
+        "投资",
+        "投入（时间或精力）",
+        "赋予，授予"
+      ]
+    },
+    {
+      "word": "investor",
+      "pos": "n.",
+      "meanings": [
+        "投资者，投资机构"
+      ]
+    },
+    {
+      "word": "permanence",
+      "pos": "n.",
+      "meanings": [
+        "永久（性），持久（性）"
+      ]
+    },
+    {
+      "word": "criticise",
+      "pos": "vt.",
+      "meanings": [
+        "批评",
+        "评论",
+        "评判（criticize 的英式拼写）"
+      ]
+    },
+    {
+      "word": "criticize",
+      "pos": "vi.",
+      "meanings": [
+        "批评，指责",
+        "评论"
+      ]
+    },
+    {
+      "word": "framed",
+      "pos": "adj.",
+      "meanings": [
+        "遭到陷害的，被诬陷的",
+        "（图画、照片等）放在框中的，镶框的",
+        "（建筑物等）以某种材料构成框架的"
+      ]
+    },
+    {
+      "word": "framing",
+      "pos": "n.",
+      "meanings": [
+        "框架，构架",
+        "装框，加框",
+        "（摄影、影视）取景，构图"
+      ]
+    },
+    {
+      "word": "exhibit",
+      "pos": "n.",
+      "meanings": [
+        "表现出",
+        "卖弄，炫耀",
+        "提出（证据等）"
+      ]
+    },
+    {
+      "word": "artist",
+      "pos": "n.",
+      "meanings": [
+        "艺术家，美术家",
+        "表演艺术家",
+        "大师，行家"
+      ]
+    },
+    {
+      "word": "artistically",
+      "pos": "adv.",
+      "meanings": [
+        "艺术方面地"
+      ]
+    },
+    {
+      "word": "civilise",
+      "pos": "vt.",
+      "meanings": [
+        "教化，使文明化，使开化",
+        "使有教养，使文雅，培养品味和判断力（civilize 的英式拼写）",
+        "变成文明社会"
+      ]
+    },
+    {
+      "word": "civilization",
+      "pos": "n.",
+      "meanings": [
+        "文明",
+        "文明社会，文明国家",
+        "人类社会"
+      ]
+    },
+    {
+      "word": "civilize",
+      "pos": "vi.",
+      "meanings": [
+        "教化，熏陶",
+        "改善，改进",
+        "使文明，使开化"
+      ]
+    },
+    {
+      "word": "civilized",
+      "pos": "adj.",
+      "meanings": [
+        "文明的，开化的",
+        "有法制伦理的，有道德的",
+        "有礼貌的，举止得体的"
+      ]
+    },
+    {
+      "word": "recognized",
+      "pos": "adj.",
+      "meanings": [
+        "公认的，认可的",
+        "认识，辨别出",
+        "承认，意识到"
+      ]
+    },
+    {
+      "word": "guaranteed",
+      "pos": "adj.",
+      "meanings": [
+        "肯定的，保障的",
+        "（贷款）有担保的",
+        "保证，担保"
+      ]
+    },
+    {
+      "word": "worth",
+      "pos": "adj.",
+      "meanings": [
+        "价值……的，值……钱的",
+        "值得的，具有……价值的",
+        "拥有……财产的"
+      ]
+    },
+    {
+      "word": "worthless",
+      "pos": "adj.",
+      "meanings": [
+        "无价值的，没用处的",
+        "不中用的，品质差的"
+      ]
+    }
+  ]
+}

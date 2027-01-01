@@ -7,12 +7,37 @@ from dataclasses import dataclass
 
 
 @dataclass(frozen=True)
+class Sense:
+    """一个义项及其词性，用于区分同一个词不同词性下的释义。"""
+
+    pos: str
+    meaning: str
+
+
+@dataclass(frozen=True)
 class Word:
-    """词库中的一个词条：英文单词或短语、词性和全部中文义项。"""
+    """词库中的一个词条：英文单词或短语、词性和全部中文义项。
+
+    senses 记录每个义项各自的词性；为空时表示全部义项共用 pos。
+    """
 
     word: str
     pos: str
     meanings: tuple[str, ...]
+    senses: tuple[Sense, ...] = ()
+
+    def sense_list(self) -> tuple[Sense, ...]:
+        """按义项返回词性；没有 senses 时用整体 pos 补齐。"""
+        if self.senses:
+            return self.senses
+        return tuple(Sense(self.pos, meaning) for meaning in self.meanings)
+
+    def pos_for(self, meaning: str) -> str:
+        """返回指定义项的词性，找不到时回退到整体词性。"""
+        for sense in self.sense_list():
+            if sense.meaning == meaning:
+                return sense.pos
+        return self.pos
 
 
 @dataclass

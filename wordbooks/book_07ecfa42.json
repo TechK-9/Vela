@@ -1,0 +1,315 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "referee",
+      "pos": "n.",
+      "meanings": [
+        "（比赛的）裁判员",
+        "仲裁员，调解人",
+        "（求职等时的）证明人，介绍人"
+      ]
+    },
+    {
+      "word": "referenced",
+      "pos": "adj.",
+      "meanings": [
+        "引用的，参考的，有参考依据的",
+        "引用，提及，谈到",
+        "给……附参考书目，注明出处，附……以供参考（reference 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "systematic",
+      "pos": "adj.",
+      "meanings": [
+        "有系统的，有条理的，仔细周到的",
+        "一贯的，惯常的",
+        "分类的"
+      ]
+    },
+    {
+      "word": "systematically",
+      "pos": "adv.",
+      "meanings": [
+        "系统地，有条理地"
+      ]
+    },
+    {
+      "word": "factoring",
+      "pos": "n.",
+      "meanings": [
+        "保理（代理经营），应收账款保理",
+        "因式分解，因子分解",
+        "把……作为因素计入，将……纳入考虑（factor in/into 的现在分词）"
+      ]
+    },
+    {
+      "word": "factory",
+      "pos": "n.",
+      "meanings": [
+        "工厂，制造厂",
+        "（在外国的）代理店"
+      ]
+    },
+    {
+      "word": "boned",
+      "pos": "adj.",
+      "meanings": [
+        "（肉、鱼等）去骨的，去掉骨头的",
+        "（常用于 small-boned、large-boned 等复合词）有…骨骼（或骨架）的",
+        "（衣物、束身衣等）装有撑骨（骨架）的"
+      ]
+    },
+    {
+      "word": "bony",
+      "pos": "adj.",
+      "meanings": [
+        "骨瘦如柴的",
+        "似骨的，骨制的",
+        "多骨的，多刺的"
+      ]
+    },
+    {
+      "word": "shelled",
+      "pos": "adj.",
+      "meanings": [
+        "去壳的，脱粒的",
+        "有壳的（指动物或果实等）",
+        "（用于合成词）带有……壳的"
+      ]
+    },
+    {
+      "word": "shelling",
+      "pos": "n.",
+      "meanings": [
+        "炮击，炮轰",
+        "剥壳，脱壳，脱粒（shell 的现在分词/动名词）"
+      ]
+    },
+    {
+      "word": "symbolic",
+      "pos": "adj.",
+      "meanings": [
+        "用作象征的，被认为是象征的",
+        "有象征意义的",
+        "（行为举动）象征性的，没有甚么实际影响的"
+      ]
+    },
+    {
+      "word": "carved",
+      "pos": "adj.",
+      "meanings": [
+        "有雕刻的，雕刻成的",
+        "雕刻（carve 的过去式和过去分词）",
+        "（carved stone）石刻，石雕"
+      ]
+    },
+    {
+      "word": "carving",
+      "pos": "n.",
+      "meanings": [
+        "雕刻，雕刻品",
+        "雕刻术",
+        "雕，刻"
+      ]
+    },
+    {
+      "word": "characterise",
+      "pos": "vi.",
+      "meanings": [
+        "是……的特征",
+        "刻划……的性格（或特征）",
+        "使……具有特点"
+      ]
+    },
+    {
+      "word": "characterize",
+      "pos": "vi.",
+      "meanings": [
+        "描述，刻画",
+        "成为……的特征，是……的典型"
+      ]
+    },
+    {
+      "word": "characterized",
+      "pos": "adj.",
+      "meanings": [
+        "以……为特点的，具有……特征的（常用于 be characterized by 结构）",
+        "characterize 的过去式和过去分词（把……描述为",
+        "成为……的特征）"
+      ]
+    },
+    {
+      "word": "globalize",
+      "pos": "vt.",
+      "meanings": [
+        "（使）全球化"
+      ]
+    },
+    {
+      "word": "appreciation",
+      "pos": "n.",
+      "meanings": [
+        "欣赏，鉴赏",
+        "感激，感谢",
+        "理解，领会"
+      ]
+    },
+    {
+      "word": "appreciative",
+      "pos": "adj.",
+      "meanings": [
+        "欣赏的，赞赏的",
+        "感激的，感谢的"
+      ]
+    },
+    {
+      "word": "specifically",
+      "pos": "adv.",
+      "meanings": [
+        "特意，专门地",
+        "明确地，具体地",
+        "具体来说，确切地说"
+      ]
+    },
+    {
+      "word": "specification",
+      "pos": "n.",
+      "meanings": [
+        "规格，规范，明细单，说明书",
+        "明确说明，详述",
+        "（申请专利用的）发明物说明书"
+      ]
+    },
+    {
+      "word": "specified",
+      "pos": "adj.",
+      "meanings": [
+        "规定的，详细说明的",
+        "指定，详细说明（specify 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "specify",
+      "pos": "vt.",
+      "meanings": [
+        "明确指出",
+        "具体说明",
+        "把……列入说明书"
+      ]
+    },
+    {
+      "word": "struggling",
+      "pos": "adj.",
+      "meanings": [
+        "艰难奋斗的，苦苦挣扎的",
+        "奋斗，努力",
+        "搏斗，扭打"
+      ]
+    },
+    {
+      "word": "tongued",
+      "pos": "adj.",
+      "meanings": [
+        "有……舌头的",
+        "说话……的",
+        "用舌头"
+      ]
+    },
+    {
+      "word": "begging",
+      "pos": "n.",
+      "meanings": [
+        "乞讨，行乞",
+        "乞求，恳求（beg 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "equality",
+      "pos": "n.",
+      "meanings": [
+        "均等，平等",
+        "等式"
+      ]
+    },
+    {
+      "word": "equally",
+      "pos": "adv.",
+      "meanings": [
+        "（程度）相当地，同样地",
+        "平均地，相等地",
+        "（用于补充观点）同样（重要）地"
+      ]
+    },
+    {
+      "word": "demanding",
+      "pos": "adj.",
+      "meanings": [
+        "费时费力的",
+        "苛刻的，难以满足的",
+        "强烈要求"
+      ]
+    },
+    {
+      "word": "describe",
+      "pos": "vt.",
+      "meanings": [
+        "描述，形容",
+        "做……运动，形成……形状"
+      ]
+    },
+    {
+      "word": "described",
+      "pos": "adj.",
+      "meanings": [
+        "描述，描写，叙述，形容（describe 的过去式和过去分词）",
+        "被描述的，所述的，上述的"
+      ]
+    },
+    {
+      "word": "descriptive",
+      "pos": "adj.",
+      "meanings": [
+        "描写的，说明的，叙述的",
+        "描述性的（学科）"
+      ]
+    },
+    {
+      "word": "related",
+      "pos": "adj.",
+      "meanings": [
+        "相关的，有联系的",
+        "有亲戚关系的",
+        "（动植物、语言等）同类的，同族的"
+      ]
+    },
+    {
+      "word": "relation",
+      "pos": "n.",
+      "meanings": [
+        "（人或物间的）联系",
+        "（国家、公司、组织等之间的）（正式）关系",
+        "性关系"
+      ]
+    },
+    {
+      "word": "relationship",
+      "pos": "n.",
+      "meanings": [
+        "（人、团体、国家等相互间的）关系",
+        "（人或事物之间的）关联，关系",
+        "恋人关系，性爱关系"
+      ]
+    },
+    {
+      "word": "relative",
+      "pos": "n.",
+      "meanings": [
+        "亲戚，亲属",
+        "同类事物，亲缘动物（或植物）",
+        "（语法）关系代词，关系限定词，关系副词"
+      ]
+    }
+  ]
+}

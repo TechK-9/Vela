@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "melted",
+      "pos": "adj.",
+      "meanings": [
+        "融化的",
+        "熔化的",
+        "溶解的"
+      ]
+    },
+    {
+      "word": "melting",
+      "pos": "adj.",
+      "meanings": [
+        "令人爱怜的，让人同情的",
+        "（使）融化，（使）熔化",
+        "消散，消失"
+      ]
+    },
+    {
+      "word": "starvation",
+      "pos": "n.",
+      "meanings": [
+        "饥饿，捱饿，饿死"
+      ]
+    },
+    {
+      "word": "starving",
+      "pos": "adj.",
+      "meanings": [
+        "饥饿的，挨饿的（字面义，因缺乏食物而受苦或濒临饿死的）",
+        "（多作表语）非常饥饿的",
+        "（不及物）挨饿"
+      ]
+    },
+    {
+      "word": "sealed",
+      "pos": "adj.",
+      "meanings": [
+        "封闭的，密封的",
+        "封闭",
+        "盖印"
+      ]
+    },
+    {
+      "word": "sealing",
+      "pos": "n.",
+      "meanings": [
+        "密封",
+        "封闭",
+        "猎捕海豹"
+      ]
+    },
+    {
+      "word": "ecological",
+      "pos": "adj.",
+      "meanings": [
+        "生态的，生态学的",
+        "主张生态保护的"
+      ]
+    },
+    {
+      "word": "releasing",
+      "pos": "n.",
+      "meanings": [
+        "释放，放走（人或动物）",
+        "放开，松开",
+        "公布，发布（信息、文件等）"
+      ]
+    },
+    {
+      "word": "sustainability",
+      "pos": "n.",
+      "meanings": [
+        "持续性，能维持性"
+      ]
+    },
+    {
+      "word": "sustained",
+      "pos": "adj.",
+      "meanings": [
+        "持续的，持久的",
+        "坚定的，坚持不懈的",
+        "维持，保持"
+      ]
+    },
+    {
+      "word": "comprehend",
+      "pos": "vt.",
+      "meanings": [
+        "理解，领悟",
+        "包括，包含"
+      ]
+    },
+    {
+      "word": "broadcasting",
+      "pos": "n.",
+      "meanings": [
+        "广播，播放",
+        "广播业",
+        "广播节目"
+      ]
+    },
+    {
+      "word": "police",
+      "pos": "n.",
+      "meanings": [
+        "警察部门",
+        "警察",
+        "巡查，维护治安"
+      ]
+    },
+    {
+      "word": "restricted",
+      "pos": "adj.",
+      "meanings": [
+        "（大小或数量）有限的，很小的",
+        "（指能做的事）有限的，受限制的",
+        "受（法规）制约的，受控制的"
+      ]
+    },
+    {
+      "word": "restrictive",
+      "pos": "adj.",
+      "meanings": [
+        "限制（性）的，约束（性）的",
+        "（语法） 限定性的"
+      ]
+    },
+    {
+      "word": "seized",
+      "pos": "adj.",
+      "meanings": [
+        "查封的",
+        "逮住",
+        "咬住（seize 的过去分词）"
+      ]
+    },
+    {
+      "word": "seizing",
+      "pos": "n.",
+      "meanings": [
+        "抓住，捉住，把握（机会）",
+        "（用武力）夺取，占领",
+        "依法没收，查扣"
+      ]
+    },
+    {
+      "word": "seizure",
+      "pos": "n.",
+      "meanings": [
+        "夺取，控制",
+        "扣押，没收",
+        "（疾病的）突然发作"
+      ]
+    },
+    {
+      "word": "basined",
+      "pos": "adj.",
+      "meanings": [
+        "为盆地所围绕的"
+      ]
+    },
+    {
+      "word": "reformation",
+      "pos": "n.",
+      "meanings": [
+        "改革，革新",
+        "（16世纪促成新教产生的）宗教改革运动（the Reformation）"
+      ]
+    },
+    {
+      "word": "reformed",
+      "pos": "adj.",
+      "meanings": [
+        "改革过的",
+        "新教的",
+        "改革（reform 的过去分词和过去式）"
+      ]
+    },
+    {
+      "word": "reformist",
+      "pos": "adj.",
+      "meanings": [
+        "改良主义的，改革派的",
+        "改良者，改革者"
+      ]
+    },
+    {
+      "word": "implementation",
+      "pos": "n.",
+      "meanings": [
+        "实施，执行"
+      ]
+    },
+    {
+      "word": "moderated",
+      "pos": "adj.",
+      "meanings": [
+        "缓和，使适中，减轻，克制（moderate 的过去式和过去分词）",
+        "审核",
+        "主持"
+      ]
+    },
+    {
+      "word": "moderating",
+      "pos": "adj.",
+      "meanings": [
+        "趋于缓和的，减弱的，起缓和作用的",
+        "（物理）减速的，慢化的",
+        "缓和，和缓，减轻"
+      ]
+    },
+    {
+      "word": "moderator",
+      "pos": "n.",
+      "meanings": [
+        "仲裁人，调解人",
+        "（试卷）审核员，监考人",
+        "（会议或讨论的）主持人"
+      ]
+    },
+    {
+      "word": "submission",
+      "pos": "n.",
+      "meanings": [
+        "屈服，投降",
+        "提交，呈递",
+        "提交的文件，呈递材料"
+      ]
+    },
+    {
+      "word": "submissive",
+      "pos": "adj.",
+      "meanings": [
+        "顺从的，服从的，卑躬屈膝的"
+      ]
+    },
+    {
+      "word": "sensible",
+      "pos": "adj.",
+      "meanings": [
+        "理智的，合理的",
+        "朴素而实用的",
+        "可感觉到的，明显的"
+      ]
+    },
+    {
+      "word": "sensitivity",
+      "pos": "n.",
+      "meanings": [
+        "（对细节或质量的）感知，觉察",
+        "（对新情况的）灵敏度",
+        "敏感，易生气"
+      ]
+    },
+    {
+      "word": "smoggy",
+      "pos": "adj.",
+      "meanings": [
+        "烟雾弥漫的"
+      ]
+    },
+    {
+      "word": "voluminous",
+      "pos": "adj.",
+      "meanings": [
+        "（衣服）宽松的",
+        "浩繁的，长篇的，冗长的",
+        "（容器、家具等）容量大的"
+      ]
+    },
+    {
+      "word": "enterprising",
+      "pos": "adj.",
+      "meanings": [
+        "有事业心的，有进取心的",
+        "有魄力的，有胆量的"
+      ]
+    },
+    {
+      "word": "restoration",
+      "pos": "n.",
+      "meanings": [
+        "（对艺术品、建筑等的）修复",
+        "（做法、权利、惯例或情况的）恢复，重新实施",
+        "归还，返还"
+      ]
+    },
+    {
+      "word": "conservative",
+      "pos": "adj.",
+      "meanings": [
+        "保守的",
+        "保守派的，保守主义的（认为政府应该实行政治保守主义）",
+        "（衣着）守旧的，传统的"
+      ]
+    },
+    {
+      "word": "regulate",
+      "pos": "vt.",
+      "meanings": [
+        "（用规则条例）控制，管理",
+        "调节，调整",
+        "监控，监管"
+      ]
+    },
+    {
+      "word": "regulator",
+      "pos": "n.",
+      "meanings": [
+        "（某行业的）监管者，监管机构",
+        "调节器，校准器"
+      ]
+    },
+    {
+      "word": "regulatory",
+      "pos": "adj.",
+      "meanings": [
+        "管理的，控制的，监管的"
+      ]
+    },
+    {
+      "word": "dispose",
+      "pos": "n.",
+      "meanings": [
+        "处理，放置，安排",
+        "使易于，使倾向于",
+        "丢掉"
+      ]
+    },
+    {
+      "word": "disposed",
+      "pos": "adj.",
+      "meanings": [
+        "有……倾向的，愿意的，打算做……的（通常作表语，后接不定式）",
+        "持（某种）态度的，有好感的（常与 well、favourably、ill 等副词连用，后接 to 或 toward）",
+        "〈旧式〉（身体）有某种健康状态的"
+      ]
+    },
+    {
+      "word": "inspect",
+      "pos": "vi.",
+      "meanings": [
+        "检查，审视",
+        "检阅，视察",
+        "进行检查，进行视察"
+      ]
+    },
+    {
+      "word": "inspector",
+      "pos": "n.",
+      "meanings": [
+        "检查员，督察员",
+        "（警察）巡官",
+        "（英国公共汽车或火车上的）查票员"
+      ]
+    },
+    {
+      "word": "tolerance",
+      "pos": "n.",
+      "meanings": [
+        "忍受，容忍",
+        "（痛苦、困难等的）忍受程度，忍耐力",
+        "耐药力，耐受性"
+      ]
+    },
+    {
+      "word": "tolerant",
+      "pos": "adj.",
+      "meanings": [
+        "宽容的，容忍的",
+        "（植物、动物、机器）能耐……的，有耐受性的"
+      ]
+    }
+  ]
+}

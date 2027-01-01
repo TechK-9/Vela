@@ -1,0 +1,494 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "post",
+      "pos": "n.",
+      "meanings": [
+        "邮政，邮递",
+        "邮件，包裹",
+        "收集（或投递）邮件，邮班"
+      ]
+    },
+    {
+      "word": "hunted",
+      "pos": "adj.",
+      "meanings": [
+        "被追捕的，被捕猎的，受迫害的",
+        "（多指目光或神情）惶恐不安的，惴惴不安的",
+        "疲惫的，疲惫不堪的"
+      ]
+    },
+    {
+      "word": "hunting",
+      "pos": "n.",
+      "meanings": [
+        "打猎，狩猎",
+        "搜寻，寻找",
+        "摆动，不规则振荡"
+      ]
+    },
+    {
+      "word": "immediate",
+      "pos": "adj.",
+      "meanings": [
+        "立刻的，即时的",
+        "目前的，紧迫的",
+        "附近的，紧接的"
+      ]
+    },
+    {
+      "word": "alarmed",
+      "pos": "adj.",
+      "meanings": [
+        "担忧的，惊恐的",
+        "有警报装置的",
+        "报警（alarm 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "extinguish",
+      "pos": "vt.",
+      "meanings": [
+        "熄灭",
+        "消灭，使破灭",
+        "取消（权利，义务），使无效"
+      ]
+    },
+    {
+      "word": "awareness",
+      "pos": "n.",
+      "meanings": [
+        "认识，意识",
+        "感悟能力"
+      ]
+    },
+    {
+      "word": "endangered",
+      "pos": "adj.",
+      "meanings": [
+        "（动植物）濒危的"
+      ]
+    },
+    {
+      "word": "live",
+      "pos": "adj.",
+      "meanings": [
+        "生存，活着",
+        "生活在",
+        "居住"
+      ]
+    },
+    {
+      "word": "livelihood",
+      "pos": "n.",
+      "meanings": [
+        "生计，营生"
+      ]
+    },
+    {
+      "word": "lively",
+      "pos": "adj.",
+      "meanings": [
+        "活泼的，生气勃勃的",
+        "热闹的，激烈的",
+        "生动有趣的"
+      ]
+    },
+    {
+      "word": "liver",
+      "pos": "n.",
+      "meanings": [
+        "肝脏",
+        "（供食用的）动物肝脏",
+        "生活者，居民"
+      ]
+    },
+    {
+      "word": "adaptive",
+      "pos": "adj.",
+      "meanings": [
+        "适应的，有适应能力的"
+      ]
+    },
+    {
+      "word": "measurable",
+      "pos": "adj.",
+      "meanings": [
+        "显著的，有明显影响的",
+        "可测量的"
+      ]
+    },
+    {
+      "word": "measured",
+      "pos": "adj.",
+      "meanings": [
+        "慎重而缓慢的，慎重的",
+        "慢而稳的，有节奏的",
+        "量过的"
+      ]
+    },
+    {
+      "word": "measurement",
+      "pos": "n.",
+      "meanings": [
+        "（通常以数字形式呈现的）测量结果",
+        "三围，（身材）尺寸",
+        "测量，计量"
+      ]
+    },
+    {
+      "word": "measuring",
+      "pos": "n.",
+      "meanings": [
+        "测量，衡量，测定",
+        "测量，衡量（measure 的现在分词／动名词）",
+        "测量用的，计量用的"
+      ]
+    },
+    {
+      "word": "authoritative",
+      "pos": "adj.",
+      "meanings": [
+        "专断的，命令式的",
+        "可靠的，可信的，权威的"
+      ]
+    },
+    {
+      "word": "reservation",
+      "pos": "n.",
+      "meanings": [
+        "保留，保护",
+        "（房间，座位等的）预订",
+        "（美国印第安人的）居留地，保留地"
+      ]
+    },
+    {
+      "word": "reserved",
+      "pos": "adj.",
+      "meanings": [
+        "寡言少语的，内敛的",
+        "保留的，预订的",
+        "预订，预约"
+      ]
+    },
+    {
+      "word": "observant",
+      "pos": "adj.",
+      "meanings": [
+        "善于观察的，观察力敏锐的",
+        "严守教规的，遵守风俗的",
+        "（遵守严格教规的）方济各会分会修士"
+      ]
+    },
+    {
+      "word": "observation",
+      "pos": "n.",
+      "meanings": [
+        "观察，监视",
+        "观察力",
+        "观察资料，观察结果"
+      ]
+    },
+    {
+      "word": "observed",
+      "pos": "adj.",
+      "meanings": [
+        "observe 的过去式和过去分词：观察",
+        "注意到",
+        "评述"
+      ]
+    },
+    {
+      "word": "observer",
+      "pos": "n.",
+      "meanings": [
+        "观察者，目击者",
+        "观察家，评论员",
+        "（会议等的）观察员"
+      ]
+    },
+    {
+      "word": "observing",
+      "pos": "adj.",
+      "meanings": [
+        "（observe 的现在分词）注意到，观察到",
+        "观察，注视，监视",
+        "（科学研究中）观测，发现"
+      ]
+    },
+    {
+      "word": "beautiful",
+      "pos": "adj.",
+      "meanings": [
+        "美丽的，漂亮的",
+        "令人愉悦的，美妙的",
+        "（完成得）出色的，极好的"
+      ]
+    },
+    {
+      "word": "beautify",
+      "pos": "vi.",
+      "meanings": [
+        "使美丽，美化"
+      ]
+    },
+    {
+      "word": "reminder",
+      "pos": "n.",
+      "meanings": [
+        "提醒物，引起回忆的事物",
+        "（提醒做某事的）提示信，通知单"
+      ]
+    },
+    {
+      "word": "furred",
+      "pos": "adj.",
+      "meanings": [
+        "毛皮制的",
+        "穿毛皮的",
+        "长着软毛的"
+      ]
+    },
+    {
+      "word": "furring",
+      "pos": "n.",
+      "meanings": [
+        "（建筑用）内垫条，衬条，找平木条",
+        "（建筑用）内垫条安装",
+        "（医学）舌苔，苔状覆盖物"
+      ]
+    },
+    {
+      "word": "shooting",
+      "pos": "n.",
+      "meanings": [
+        "枪击，枪杀（事件）",
+        "射击（运动），打猎",
+        "拍摄"
+      ]
+    },
+    {
+      "word": "shot",
+      "pos": "n.",
+      "meanings": [
+        "射击，开枪（或炮），枪声",
+        "射手，枪手",
+        "弹丸"
+      ]
+    },
+    {
+      "word": "profitable",
+      "pos": "adj.",
+      "meanings": [
+        "盈利的，有利可图的",
+        "有益的，有用的"
+      ]
+    },
+    {
+      "word": "recovery",
+      "pos": "n.",
+      "meanings": [
+        "康复，痊愈",
+        "戒除",
+        "恢复，复苏"
+      ]
+    },
+    {
+      "word": "removal",
+      "pos": "n.",
+      "meanings": [
+        "移走，去掉",
+        "消除，清除",
+        "免职，开除"
+      ]
+    },
+    {
+      "word": "removed",
+      "pos": "adj.",
+      "meanings": [
+        "（亲属关系）隔代的，隔辈的",
+        "不同的",
+        "（时间或空间上）遥远的"
+      ]
+    },
+    {
+      "word": "intended",
+      "pos": "adj.",
+      "meanings": [
+        "预期的，打算中的",
+        "为……打算（或设计）的",
+        "故意的，蓄意的"
+      ]
+    },
+    {
+      "word": "threatened",
+      "pos": "adj.",
+      "meanings": [
+        "受到威胁的，感到危险的",
+        "威胁，恐吓",
+        "威胁到，危及"
+      ]
+    },
+    {
+      "word": "threatening",
+      "pos": "adj.",
+      "meanings": [
+        "威胁（性）的，恐吓（性）的",
+        "（天气状况）险恶的，（海）险恶的",
+        "凶兆的"
+      ]
+    },
+    {
+      "word": "existence",
+      "pos": "n.",
+      "meanings": [
+        "存在，实有",
+        "生存，生活，生活方式",
+        "存在物，实体"
+      ]
+    },
+    {
+      "word": "existent",
+      "pos": "adj.",
+      "meanings": [
+        "现存的，现有的",
+        "生存的",
+        "存在（或实有）的事物"
+      ]
+    },
+    {
+      "word": "existing",
+      "pos": "adj.",
+      "meanings": [
+        "现存的，现行的",
+        "存在，实有",
+        "生活，生活方式（exist 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "reduced",
+      "pos": "adj.",
+      "meanings": [
+        "减少的",
+        "[数] 简化的",
+        "缩减的"
+      ]
+    },
+    {
+      "word": "reducing",
+      "pos": "n.",
+      "meanings": [
+        "减少，降低",
+        "使（液体）变稠，收汁（reduce 的现在分词）",
+        "减低"
+      ]
+    },
+    {
+      "word": "reduction",
+      "pos": "n.",
+      "meanings": [
+        "减小，降低",
+        "减价，折扣",
+        "（照片、地图、图片等的）缩图，缩版"
+      ]
+    },
+    {
+      "word": "netted",
+      "pos": "adj.",
+      "meanings": [
+        "网状的，网眼状的",
+        "用网捕获的",
+        "获得，赚得"
+      ]
+    },
+    {
+      "word": "netting",
+      "pos": "n.",
+      "meanings": [
+        "网，网状物，网状材料",
+        "丝网，铁丝网",
+        "网鱼，用网捕（鱼、鸟等）"
+      ]
+    },
+    {
+      "word": "neighbor",
+      "pos": "n.",
+      "meanings": [
+        "邻居，邻人，邻舍",
+        "邻国等邻近的人或物",
+        "（Neighbor）人名，音译内伯"
+      ]
+    },
+    {
+      "word": "neighborhood",
+      "pos": "n.",
+      "meanings": [
+        "街区，社区（城镇中人们居住的地区）",
+        "附近，邻近地区",
+        "街坊，邻里（居住在同一地区的人们）"
+      ]
+    },
+    {
+      "word": "neighboring",
+      "pos": "adj.",
+      "meanings": [
+        "邻近的，附近的（等于 neighbouring）",
+        "与……为邻，位于附近（neighbor 的 ing 形式）"
+      ]
+    },
+    {
+      "word": "neighbour",
+      "pos": "n.",
+      "meanings": [
+        "邻居，邻人",
+        "邻近的人（或物）",
+        "邻国"
+      ]
+    },
+    {
+      "word": "neighbouring",
+      "pos": "adj.",
+      "meanings": [
+        "邻近的，附近的，接壤的（通常作定语",
+        "美式拼作 neighboring）"
+      ]
+    },
+    {
+      "word": "stirring",
+      "pos": "adj.",
+      "meanings": [
+        "激动人心的",
+        "移动轻快的，活跃的",
+        "（感情、想法或发展的）开始"
+      ]
+    },
+    {
+      "word": "emotional",
+      "pos": "adj.",
+      "meanings": [
+        "情感的，情绪的",
+        "激动人心的，有感染力的",
+        "情绪激动的（尤指哭泣），情感流露的"
+      ]
+    },
+    {
+      "word": "skinned",
+      "pos": "adj.",
+      "meanings": [
+        "skin 的过去式和过去分词：剥去…的皮",
+        "擦破…的表皮",
+        "（伤口）愈合，长出（新）皮"
+      ]
+    },
+    {
+      "word": "skinny",
+      "pos": "adj.",
+      "meanings": [
+        "极瘦的，皮包骨的",
+        "（衣服）紧身的",
+        "低脂肪的，加脱脂奶的"
+      ]
+    }
+  ]
+}

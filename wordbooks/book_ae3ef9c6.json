@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "technical",
+      "pos": "adj.",
+      "meanings": [
+        "工艺的，技术的",
+        "专业的，专门的",
+        "严格按照法律意义的，严格按字面解释的"
+      ]
+    },
+    {
+      "word": "virtually",
+      "pos": "adv.",
+      "meanings": [
+        "事实上，几乎",
+        "虚拟地，模拟地"
+      ]
+    },
+    {
+      "word": "performing",
+      "pos": "adj.",
+      "meanings": [
+        "（动物）受过训练会玩把戏的",
+        "表演的",
+        "（perform 的现在分词）演出，表演，演奏"
+      ]
+    },
+    {
+      "word": "enabling",
+      "pos": "adj.",
+      "meanings": [
+        "使可能的，促进性的",
+        "有利的",
+        "（法律）授权的，授予权力的"
+      ]
+    },
+    {
+      "word": "proved",
+      "pos": "adj.",
+      "meanings": [
+        "证实的，被证明的",
+        "prove 的过去式和过去分词：证明，证实",
+        "检验"
+      ]
+    },
+    {
+      "word": "originality",
+      "pos": "n.",
+      "meanings": [
+        "独创性，创意",
+        "独创能力，创造力"
+      ]
+    },
+    {
+      "word": "originally",
+      "pos": "adv.",
+      "meanings": [
+        "起初，原来",
+        "独创地，新颖地"
+      ]
+    },
+    {
+      "word": "staged",
+      "pos": "adj.",
+      "meanings": [
+        "分阶段的，分期的",
+        "经刻意安排的，摆拍的",
+        "为舞台演出而编排的，舞台版的"
+      ]
+    },
+    {
+      "word": "staging",
+      "pos": "n.",
+      "meanings": [
+        "上演，演出",
+        "分段运输",
+        "集结待命，中转集结"
+      ]
+    },
+    {
+      "word": "bandage",
+      "pos": "n.",
+      "meanings": [
+        "绷带",
+        "用绷带包扎"
+      ]
+    },
+    {
+      "word": "banded",
+      "pos": "adj.",
+      "meanings": [
+        "有带子的",
+        "带状的，有条纹的",
+        "（鸟等）腿上带识别环的"
+      ]
+    },
+    {
+      "word": "banding",
+      "pos": "n.",
+      "meanings": [
+        "捆扎，绑扎",
+        "条带，条纹",
+        "（鸟类学）鸟类环志"
+      ]
+    },
+    {
+      "word": "grade",
+      "pos": "n.",
+      "meanings": [
+        "等级，品级",
+        "（工作岗位，官衔等的）级别，职别",
+        "成绩，分数"
+      ]
+    },
+    {
+      "word": "capability",
+      "pos": "n.",
+      "meanings": [
+        "能力，才能",
+        "（国家的）军事力量",
+        "计算机性能"
+      ]
+    },
+    {
+      "word": "relieve",
+      "pos": "vt.",
+      "meanings": [
+        "缓解（疼痛或不快的感觉）",
+        "减轻（问题的严重性）",
+        "接替，替下"
+      ]
+    },
+    {
+      "word": "relieved",
+      "pos": "adj.",
+      "meanings": [
+        "放心的，宽慰的",
+        "缓和（不快或痛苦）",
+        "减轻（问题的严重性）"
+      ]
+    },
+    {
+      "word": "curable",
+      "pos": "adj.",
+      "meanings": [
+        "能治愈的，可矫正的",
+        "（塑料、清漆等）可用（添加剂等）硬化的"
+      ]
+    },
+    {
+      "word": "cured",
+      "pos": "adj.",
+      "meanings": [
+        "治愈的，康复的",
+        "熏制的、腌制的或风干的",
+        "（cure 的过去式和过去分词）治愈（人或动物）"
+      ]
+    },
+    {
+      "word": "curing",
+      "pos": "n.",
+      "meanings": [
+        "cure 的现在分词和动名词",
+        "（医学）治疗，治愈",
+        "（食品）腌制，调制，食物加工法"
+      ]
+    },
+    {
+      "word": "previously",
+      "pos": "adv.",
+      "meanings": [
+        "以前地，先前地"
+      ]
+    },
+    {
+      "word": "unemployment",
+      "pos": "n.",
+      "meanings": [
+        "失业人数，失业率",
+        "失业，失业状态",
+        "失业救济金"
+      ]
+    },
+    {
+      "word": "romance",
+      "pos": "n.",
+      "meanings": [
+        "（通常指短暂的）浪漫史，爱情关系，风流韵事",
+        "爱情，恋爱",
+        "传奇色彩，浪漫情调"
+      ]
+    },
+    {
+      "word": "impacted",
+      "pos": "adj.",
+      "meanings": [
+        "受影响的",
+        "受到冲击的",
+        "（牙齿）阻生的"
+      ]
+    },
+    {
+      "word": "equip",
+      "pos": "vt.",
+      "meanings": [
+        "装备，配备",
+        "使有所准备，使能够胜任"
+      ]
+    },
+    {
+      "word": "talented",
+      "pos": "adj.",
+      "meanings": [
+        "有天资的，有才能的"
+      ]
+    },
+    {
+      "word": "assumed",
+      "pos": "adj.",
+      "meanings": [
+        "假定的，假设的",
+        "篡夺的",
+        "假定，假设，认为"
+      ]
+    },
+    {
+      "word": "assuming",
+      "pos": "conj.",
+      "meanings": [
+        "假定，假设",
+        "傲慢的，自以为是的",
+        "假定，假设，认为"
+      ]
+    },
+    {
+      "word": "add",
+      "pos": "n.",
+      "meanings": [
+        "添加，掺入",
+        "（使）相加，加",
+        "增加"
+      ]
+    },
+    {
+      "word": "additional",
+      "pos": "adj.",
+      "meanings": [
+        "附加的，额外的"
+      ]
+    },
+    {
+      "word": "diseased",
+      "pos": "adj.",
+      "meanings": [
+        "患病的，有病的",
+        "病态的，不健全的",
+        "使生病"
+      ]
+    },
+    {
+      "word": "aching",
+      "pos": "adj.",
+      "meanings": [
+        "疼痛的，酸痛的",
+        "心痛的",
+        "疼痛"
+      ]
+    },
+    {
+      "word": "treat",
+      "pos": "n.",
+      "meanings": [
+        "对待，看待",
+        "治疗，医治",
+        "请客，招待"
+      ]
+    },
+    {
+      "word": "leaning",
+      "pos": "n.",
+      "meanings": [
+        "倾斜",
+        "倚靠",
+        "（使）斜靠"
+      ]
+    },
+    {
+      "word": "more",
+      "pos": "adv.",
+      "meanings": [
+        "det. （数、量等）更多的，更大的（much、a lot of 和 many 的比较级）",
+        "另外的，附加的",
+        "（数、量等）更多的，更大的（much、a lot of 和 many 的比较级）"
+      ]
+    },
+    {
+      "word": "satisfactory",
+      "pos": "adj.",
+      "meanings": [
+        "令人满意的，合适的",
+        "（病人）未恶化的，没有生命危险的",
+        "（证据，判决）满足案情需要的"
+      ]
+    },
+    {
+      "word": "satisfied",
+      "pos": "adj.",
+      "meanings": [
+        "满意的，满足的",
+        "确信的，信服的",
+        "使满意"
+      ]
+    },
+    {
+      "word": "satisfy",
+      "pos": "vi.",
+      "meanings": [
+        "使满意，使满足",
+        "满足（要求、需要等）",
+        "符合（规定、条件或标准）"
+      ]
+    },
+    {
+      "word": "satisfying",
+      "pos": "adj.",
+      "meanings": [
+        "令人满意的",
+        "令人满足的",
+        "satisfy 的现在分词或动名词（满足，使满意）"
+      ]
+    },
+    {
+      "word": "repetitive",
+      "pos": "adj.",
+      "meanings": [
+        "重复乏味的",
+        "多次重复的"
+      ]
+    },
+    {
+      "word": "reactionary",
+      "pos": "adj.",
+      "meanings": [
+        "反动的，保守的",
+        "反动派，保守人士"
+      ]
+    }
+  ]
+}

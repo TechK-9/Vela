@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "create",
+      "pos": "vt.",
+      "meanings": [
+        "创造，创建",
+        "设计，创作",
+        "造成，引起"
+      ]
+    },
+    {
+      "word": "creation",
+      "pos": "n.",
+      "meanings": [
+        "创造，创建",
+        "作品，创作",
+        "（上帝）创造天地"
+      ]
+    },
+    {
+      "word": "creativity",
+      "pos": "n.",
+      "meanings": [
+        "创造力，独创性"
+      ]
+    },
+    {
+      "word": "creator",
+      "pos": "n.",
+      "meanings": [
+        "创作者，发明者",
+        "造物主，上帝（the Creator）"
+      ]
+    },
+    {
+      "word": "mounted",
+      "pos": "adj.",
+      "meanings": [
+        "骑马的，骑在马上的",
+        "安装好的，固定在…上的",
+        "裱好的，镶好的"
+      ]
+    },
+    {
+      "word": "mounting",
+      "pos": "adj.",
+      "meanings": [
+        "上升的，增长的",
+        "底座，座架",
+        "架设，安装"
+      ]
+    },
+    {
+      "word": "preservation",
+      "pos": "n.",
+      "meanings": [
+        "保护，维护",
+        "保留，维持",
+        "（食物的）保存，保藏"
+      ]
+    },
+    {
+      "word": "preservative",
+      "pos": "n.",
+      "meanings": [
+        "防腐剂，保护剂",
+        "保护的，保存的"
+      ]
+    },
+    {
+      "word": "preserving",
+      "pos": "n.",
+      "meanings": [
+        "保存，保留",
+        "保护",
+        "维持"
+      ]
+    },
+    {
+      "word": "promotion",
+      "pos": "n.",
+      "meanings": [
+        "提拔，晋升",
+        "促销，推销",
+        "促进，提倡"
+      ]
+    },
+    {
+      "word": "applicable",
+      "pos": "adj.",
+      "meanings": [
+        "适用的，适当的"
+      ]
+    },
+    {
+      "word": "balanced",
+      "pos": "adj.",
+      "meanings": [
+        "平衡的，均衡的，和谐的",
+        "（指报道、文章等）全面公正的，公允的",
+        "（指人）沉着冷静的，安定的"
+      ]
+    },
+    {
+      "word": "balancing",
+      "pos": "n.",
+      "meanings": [
+        "平衡，均衡，权衡",
+        "（会计）结算，轧平账目",
+        "（机械/工程）平衡校正"
+      ]
+    },
+    {
+      "word": "propose",
+      "pos": "vi.",
+      "meanings": [
+        "提议，建议",
+        "提出（理论或解释）",
+        "提名，推荐"
+      ]
+    },
+    {
+      "word": "proposed",
+      "pos": "adj.",
+      "meanings": [
+        "被提议的，建议的，拟议中的",
+        "提议，建议",
+        "计划，打算"
+      ]
+    },
+    {
+      "word": "proposition",
+      "pos": "n.",
+      "meanings": [
+        "主张，观点",
+        "（尤指商业或政治上的）提议，建议",
+        "（美国的）法律修正案"
+      ]
+    },
+    {
+      "word": "like",
+      "pos": "prep.",
+      "meanings": [
+        "像，如同",
+        "符合……的方式",
+        "（指某人常做的事）符合……的特点，像……才会"
+      ]
+    },
+    {
+      "word": "likelihood",
+      "pos": "n.",
+      "meanings": [
+        "可能，可能性",
+        "可能的事"
+      ]
+    },
+    {
+      "word": "established",
+      "pos": "adj.",
+      "meanings": [
+        "确立已久的，早已投入使用的",
+        "资深的，知名的",
+        "（植物）已生根的，长势良好的"
+      ]
+    },
+    {
+      "word": "establishment",
+      "pos": "n.",
+      "meanings": [
+        "建立，设立",
+        "权势集团，现存体制",
+        "企业，公共机构，家庭"
+      ]
+    },
+    {
+      "word": "limitation",
+      "pos": "n.",
+      "meanings": [
+        "限制，制约",
+        "起限制作用的规则（或事实、条件）",
+        "局限，缺陷"
+      ]
+    },
+    {
+      "word": "limited",
+      "pos": "adj.",
+      "meanings": [
+        "有限的",
+        "受限的",
+        "受宪法限制的"
+      ]
+    },
+    {
+      "word": "limiting",
+      "pos": "adj.",
+      "meanings": [
+        "限制的，局限的",
+        "限制性的，制约的",
+        "限制，限定（limit 的现在分词）"
+      ]
+    },
+    {
+      "word": "prevention",
+      "pos": "n.",
+      "meanings": [
+        "预防，防止"
+      ]
+    },
+    {
+      "word": "preventive",
+      "pos": "adj.",
+      "meanings": [
+        "预防（性）的，防备的",
+        "预防药，预防疗法"
+      ]
+    },
+    {
+      "word": "contributing",
+      "pos": "adj.",
+      "meanings": [
+        "捐赠，捐助",
+        "（为……）做贡献",
+        "促成，是……的原因之一"
+      ]
+    },
+    {
+      "word": "contributor",
+      "pos": "n.",
+      "meanings": [
+        "捐赠者，作出贡献者",
+        "促成因素",
+        "撰稿人，投稿人"
+      ]
+    },
+    {
+      "word": "funding",
+      "pos": "n.",
+      "meanings": [
+        "专款，拨款",
+        "资助，为……提供资金（fund 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "investigation",
+      "pos": "n.",
+      "meanings": [
+        "调查，审查",
+        "科学研究，学术研究"
+      ]
+    },
+    {
+      "word": "investigator",
+      "pos": "n.",
+      "meanings": [
+        "调查者，侦察员"
+      ]
+    },
+    {
+      "word": "issuing",
+      "pos": "n.",
+      "meanings": [
+        "宣布，发布",
+        "发放，供给，分配",
+        "出版，发行"
+      ]
+    },
+    {
+      "word": "conductor",
+      "pos": "n.",
+      "meanings": [
+        "（乐队等的）指挥",
+        "售票员，检票员",
+        "导体"
+      ]
+    },
+    {
+      "word": "documentary",
+      "pos": "n.",
+      "meanings": [
+        "纪实节目，纪录片",
+        "书面的，文件的，文献的",
+        "记录的，纪实的"
+      ]
+    },
+    {
+      "word": "donated",
+      "pos": "adj.",
+      "meanings": [
+        "捐赠的，捐献的",
+        "捐赠，捐献（donate 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "donation",
+      "pos": "n.",
+      "meanings": [
+        "捐赠物，捐赠，赠送"
+      ]
+    },
+    {
+      "word": "disappearance",
+      "pos": "n.",
+      "meanings": [
+        "消失，失踪",
+        "消亡，灭绝"
+      ]
+    },
+    {
+      "word": "republican",
+      "pos": "adj.",
+      "meanings": [
+        "共和政体的，共和国的",
+        "拥护共和政体的，共和主义的",
+        "（美国）共和党的，支持共和党的（Republican）"
+      ]
+    },
+    {
+      "word": "entranced",
+      "pos": "adj.",
+      "meanings": [
+        "着迷的",
+        "狂喜的",
+        "出神的"
+      ]
+    },
+    {
+      "word": "entrancing",
+      "pos": "adj.",
+      "meanings": [
+        "使人入神的，令人欣喜的",
+        "使入迷（entrance 的 ing 形式）"
+      ]
+    },
+    {
+      "word": "pyramiding",
+      "pos": "n.",
+      "meanings": [
+        "把……堆成尖塔（或角锥）形",
+        "成金字塔状",
+        "在（小投资）上获得丰厚的收益"
+      ]
+    },
+    {
+      "word": "procession",
+      "pos": "n.",
+      "meanings": [
+        "（人或车辆的）行列，队伍",
+        "一连串的人（或物）",
+        "（神学）圣灵流出"
+      ]
+    },
+    {
+      "word": "processor",
+      "pos": "n.",
+      "meanings": [
+        "（计算机的）处理器（机）",
+        "处理程序",
+        "加工机（者）"
+      ]
+    },
+    {
+      "word": "sheeting",
+      "pos": "n.",
+      "meanings": [
+        "床单布，被单料子",
+        "塑料薄膜、金属薄板等片状材料",
+        "（土木工程）挡板，支护板"
+      ]
+    },
+    {
+      "word": "mirrored",
+      "pos": "adj.",
+      "meanings": [
+        "有镜子的，带镜子的",
+        "镜面的，反光的，像镜子一样的",
+        "（计算机）镜像的，镜像备份的"
+      ]
+    },
+    {
+      "word": "roofed",
+      "pos": "adj.",
+      "meanings": [
+        "有屋顶的",
+        "带特定类型屋顶的（常构成复合词，如 tile-roofed）",
+        "给……盖上屋顶（roof 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "roofing",
+      "pos": "n.",
+      "meanings": [
+        "屋顶",
+        "盖屋顶",
+        "屋顶盖法"
+      ]
+    },
+    {
+      "word": "forgiving",
+      "pos": "adj.",
+      "meanings": [
+        "宽容的，慈悲的",
+        "容许失误的，考虑到弱点的",
+        "（物件）易于摆弄的，安全的"
+      ]
+    },
+    {
+      "word": "digit",
+      "pos": "n.",
+      "meanings": [
+        "（零到九中的任一）数字",
+        "手指，脚趾"
+      ]
+    },
+    {
+      "word": "imaging",
+      "pos": "n.",
+      "meanings": [
+        "成像",
+        "作……的像，描绘……的形象",
+        "（以探测器或电磁束）扫描出……的直观图"
+      ]
+    },
+    {
+      "word": "traditional",
+      "pos": "adj.",
+      "meanings": [
+        "传统的",
+        "根据传统而制造（或使用）的",
+        "因袭的，守旧的"
+      ]
+    },
+    {
+      "word": "historian",
+      "pos": "n.",
+      "meanings": [
+        "历史学家，史学工作者"
+      ]
+    },
+    {
+      "word": "history",
+      "pos": "n.",
+      "meanings": [
+        "历史",
+        "沿革，发展过程",
+        "历史课，历史学"
+      ]
+    },
+    {
+      "word": "quotation",
+      "pos": "n.",
+      "meanings": [
+        "引语，引文",
+        "音乐（或艺术品）片段的引用",
+        "引用，引述"
+      ]
+    },
+    {
+      "word": "comparable",
+      "pos": "adj.",
+      "meanings": [
+        "可比的，可比较的",
+        "类似的，同类的"
+      ]
+    },
+    {
+      "word": "comparative",
+      "pos": "n.",
+      "meanings": [
+        "（形容词或副词的）比较级",
+        "对手",
+        "比较的，相比的"
+      ]
+    },
+    {
+      "word": "comparing",
+      "pos": "n.",
+      "meanings": [
+        "比较，对照",
+        "比较，对照（compare 的 ing 形式）"
+      ]
+    },
+    {
+      "word": "identification",
+      "pos": "n.",
+      "meanings": [
+        "辨认，识别",
+        "确认，确定",
+        "身份证明"
+      ]
+    },
+    {
+      "word": "identified",
+      "pos": "adj.",
+      "meanings": [
+        "被识别的",
+        "经鉴定的",
+        "被认同的"
+      ]
+    },
+    {
+      "word": "identifying",
+      "pos": "n.",
+      "meanings": [
+        "确认，识别",
+        "找到，发现",
+        "显示，说明身份"
+      ]
+    }
+  ]
+}

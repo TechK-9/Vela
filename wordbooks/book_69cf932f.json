@@ -1,0 +1,558 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "alcoholic",
+      "pos": "adj.",
+      "meanings": [
+        "酒精的，含酒精的",
+        "酒精中毒的，酗酒的",
+        "喝酒引起的，由酒精引起的"
+      ]
+    },
+    {
+      "word": "abused",
+      "pos": "adj.",
+      "meanings": [
+        "（尤指药物、物质）被滥用的",
+        "受虐待（或辱骂）的",
+        "滥用"
+      ]
+    },
+    {
+      "word": "abusive",
+      "pos": "adj.",
+      "meanings": [
+        "辱骂的，侮辱的",
+        "凌辱的，虐待的",
+        "受虐待的"
+      ]
+    },
+    {
+      "word": "physicist",
+      "pos": "n.",
+      "meanings": [
+        "物理学家"
+      ]
+    },
+    {
+      "word": "physics",
+      "pos": "n.",
+      "meanings": [
+        "物理学",
+        "物理特性，物理现象"
+      ]
+    },
+    {
+      "word": "dominated",
+      "pos": "adj.",
+      "meanings": [
+        "受…支配的，受控的",
+        "由…主导的",
+        "控制，支配，统治"
+      ]
+    },
+    {
+      "word": "dominating",
+      "pos": "adj.",
+      "meanings": [
+        "主要的，主导的，有影响力的",
+        "专横的，盛气凌人的，独裁的",
+        "高耸的，居高临下的"
+      ]
+    },
+    {
+      "word": "domination",
+      "pos": "n.",
+      "meanings": [
+        "控制，统治"
+      ]
+    },
+    {
+      "word": "repeat",
+      "pos": "n.",
+      "meanings": [
+        "重复，重说",
+        "复述，跟读（尤指为学习）",
+        "转述，转告"
+      ]
+    },
+    {
+      "word": "repeated",
+      "pos": "adj.",
+      "meanings": [
+        "重复的，反复发生的",
+        "重说，重写",
+        "重做"
+      ]
+    },
+    {
+      "word": "psychological",
+      "pos": "adj.",
+      "meanings": [
+        "心理的，精神的",
+        "心理学的，关于心理学的",
+        "由焦虑（或悲伤）引起的，存在于心理上的"
+      ]
+    },
+    {
+      "word": "psychologist",
+      "pos": "n.",
+      "meanings": [
+        "心理学家"
+      ]
+    },
+    {
+      "word": "facilitation",
+      "pos": "n.",
+      "meanings": [
+        "简便化，促进",
+        "（神经元对刺激反应的）增强"
+      ]
+    },
+    {
+      "word": "examination",
+      "pos": "n.",
+      "meanings": [
+        "考试",
+        "审查，调查",
+        "医学检查"
+      ]
+    },
+    {
+      "word": "examinee",
+      "pos": "n.",
+      "meanings": [
+        "应试人，参加考试者",
+        "受检查（或审查、查询的人）"
+      ]
+    },
+    {
+      "word": "examiner",
+      "pos": "n.",
+      "meanings": [
+        "考官，主考人",
+        "审查人，检查人"
+      ]
+    },
+    {
+      "word": "negate",
+      "pos": "n.",
+      "meanings": [
+        "否认，否定",
+        "使无效，取消",
+        "使（单词或短语）变否定"
+      ]
+    },
+    {
+      "word": "negation",
+      "pos": "n.",
+      "meanings": [
+        "否认，拒绝",
+        "否定，对立面",
+        "取消，无效"
+      ]
+    },
+    {
+      "word": "pessimism",
+      "pos": "n.",
+      "meanings": [
+        "悲观，悲观情绪",
+        "（哲）悲观主义"
+      ]
+    },
+    {
+      "word": "pessimist",
+      "pos": "n.",
+      "meanings": [
+        "悲观主义者"
+      ]
+    },
+    {
+      "word": "disciplinary",
+      "pos": "adj.",
+      "meanings": [
+        "有关纪律的，惩戒性的"
+      ]
+    },
+    {
+      "word": "disciplined",
+      "pos": "adj.",
+      "meanings": [
+        "训练有素的，遵守纪律的",
+        "惩罚，处分",
+        "训练，管教（discipline 的过去式和过去分词形式）"
+      ]
+    },
+    {
+      "word": "deletion",
+      "pos": "n.",
+      "meanings": [
+        "删除，删去的部分",
+        "（核酸分子或染色体的）缺失"
+      ]
+    },
+    {
+      "word": "composed",
+      "pos": "adj.",
+      "meanings": [
+        "平静的，镇定的",
+        "由……组成（或构成）的",
+        "（色拉）码放整齐的"
+      ]
+    },
+    {
+      "word": "composing",
+      "pos": "n.",
+      "meanings": [
+        "组成",
+        "（印刷）排字",
+        "作曲（乐曲创作）"
+      ]
+    },
+    {
+      "word": "surgical",
+      "pos": "adj.",
+      "meanings": [
+        "外科的，外科手术的",
+        "外科手术使用的",
+        "（衣服）用于外科治疗的"
+      ]
+    },
+    {
+      "word": "liberate",
+      "pos": "vt.",
+      "meanings": [
+        "解放，解救",
+        "使自由，使摆脱约束",
+        "偷窃"
+      ]
+    },
+    {
+      "word": "liberated",
+      "pos": "adj.",
+      "meanings": [
+        "被解放的，获得自由的",
+        "思想解放的，无拘束的",
+        "放纵的（尤指在社交和性关系方面）"
+      ]
+    },
+    {
+      "word": "shaver",
+      "pos": "n.",
+      "meanings": [
+        "电动剃须刀，剃毛器",
+        "理发师",
+        "小伙子"
+      ]
+    },
+    {
+      "word": "shaving",
+      "pos": "n.",
+      "meanings": [
+        "修面，剃（shave 的现在分词）",
+        "剃须，修面，刮胡子",
+        "刨花，削屑（常用复数 shavings）"
+      ]
+    },
+    {
+      "word": "bearded",
+      "pos": "adj.",
+      "meanings": [
+        "有胡子的",
+        "有须的",
+        "有芒的"
+      ]
+    },
+    {
+      "word": "disturbance",
+      "pos": "n.",
+      "meanings": [
+        "干扰，扰乱",
+        "骚乱，动乱",
+        "失调，紊乱"
+      ]
+    },
+    {
+      "word": "disturbed",
+      "pos": "adj.",
+      "meanings": [
+        "有精神病的，心理不正常的",
+        "焦虑的，烦恼的",
+        "不幸的，多灾多难的"
+      ]
+    },
+    {
+      "word": "disturbing",
+      "pos": "adj.",
+      "meanings": [
+        "令人不安的，引起恐慌的",
+        "打扰，妨碍",
+        "使焦虑，使烦恼（disturb 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "special",
+      "pos": "adj.",
+      "meanings": [
+        "特殊的，特别的",
+        "格外看重的，特别要好的",
+        "专门的，特设的"
+      ]
+    },
+    {
+      "word": "specialisation",
+      "pos": "n.",
+      "meanings": [
+        "专业化，专门化（英式拼写，等于 specialization）",
+        "专业，专长，专门领域",
+        "（生物学）特化，适应化"
+      ]
+    },
+    {
+      "word": "specialise",
+      "pos": "vi.",
+      "meanings": [
+        "专门研究，专攻，专门从事（specialize 的英式拼写，后常接 in）",
+        "（生物学）特化",
+        "使专门化"
+      ]
+    },
+    {
+      "word": "specialised",
+      "pos": "adj.",
+      "meanings": [
+        "（英国英语）专门的，专业的，专科的",
+        "特别的（等于 specialized）",
+        "（英国英语）specialise 的过去式和过去分词"
+      ]
+    },
+    {
+      "word": "specialization",
+      "pos": "n.",
+      "meanings": [
+        "专业",
+        "专业化，专门化",
+        "（生物）特化作用"
+      ]
+    },
+    {
+      "word": "specialize",
+      "pos": "vi.",
+      "meanings": [
+        "专门研究（或从事），专攻",
+        "专营",
+        "（生）使（器官）专化，使特化"
+      ]
+    },
+    {
+      "word": "specialized",
+      "pos": "adj.",
+      "meanings": [
+        "专业的，专门的",
+        "专门研究（或从事），专攻",
+        "专营"
+      ]
+    },
+    {
+      "word": "consult",
+      "pos": "vi.",
+      "meanings": [
+        "咨询，请教",
+        "商量，商讨",
+        "查询，查阅"
+      ]
+    },
+    {
+      "word": "stimulant",
+      "pos": "n.",
+      "meanings": [
+        "引起兴奋的物质，兴奋剂",
+        "刺激物，激励因素",
+        "酒精饮料"
+      ]
+    },
+    {
+      "word": "stimulated",
+      "pos": "adj.",
+      "meanings": [
+        "受激的，被激起的",
+        "促进，激发",
+        "刺激（stimulate 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "stimulating",
+      "pos": "adj.",
+      "meanings": [
+        "使人兴奋的，饶有趣味的，充满新思想的",
+        "增加活力的，增进健康的",
+        "促进，激发（某事物）"
+      ]
+    },
+    {
+      "word": "stimulation",
+      "pos": "n.",
+      "meanings": [
+        "刺激，激励，兴奋作用"
+      ]
+    },
+    {
+      "word": "stimulus",
+      "pos": "n.",
+      "meanings": [
+        "刺激（物）, 促进因素",
+        "（使生物产生反应的）刺激，刺激物",
+        "刺激性，趣味性"
+      ]
+    },
+    {
+      "word": "dent",
+      "pos": "n.",
+      "meanings": [
+        "使产生凹痕",
+        "损害，削弱",
+        "凹痕"
+      ]
+    },
+    {
+      "word": "dental",
+      "pos": "adj.",
+      "meanings": [
+        "牙齿的，牙科的",
+        "齿音的",
+        "齿音"
+      ]
+    },
+    {
+      "word": "sugar",
+      "pos": "n.",
+      "meanings": [
+        "食糖",
+        "一匙糖，一块方糖",
+        "（植物、水果等所含的）糖"
+      ]
+    },
+    {
+      "word": "sugared",
+      "pos": "adj.",
+      "meanings": [
+        "加了糖的",
+        "甜蜜的",
+        "加糖于（sugar 的过去式）"
+      ]
+    },
+    {
+      "word": "skate",
+      "pos": "n.",
+      "meanings": [
+        "溜冰鞋，滑冰鞋",
+        "四轮溜冰鞋，旱冰鞋",
+        "（滑冰鞋上的）冰刀"
+      ]
+    },
+    {
+      "word": "skateboarding",
+      "pos": "n.",
+      "meanings": [
+        "滑板运动，滑板"
+      ]
+    },
+    {
+      "word": "skating",
+      "pos": "n.",
+      "meanings": [
+        "滑冰，溜冰，滑板",
+        "滑冰，溜冰",
+        "在滑板上滑行，溜出（花样）"
+      ]
+    },
+    {
+      "word": "dynamics",
+      "pos": "n.",
+      "meanings": [
+        "动力学，力学",
+        "动力",
+        "（乐曲的）力度变化"
+      ]
+    },
+    {
+      "word": "bowl",
+      "pos": "n.",
+      "meanings": [
+        "碗，盆",
+        "一碗之量",
+        "碗状物"
+      ]
+    },
+    {
+      "word": "month",
+      "pos": "n.",
+      "meanings": [
+        "月，月份",
+        "一个月的时间",
+        "数月，很长时间（months）"
+      ]
+    },
+    {
+      "word": "enhanced",
+      "pos": "adj.",
+      "meanings": [
+        "提高，增强（enhance 的过去式及过去分词）",
+        "提高的，增强的"
+      ]
+    },
+    {
+      "word": "enhancement",
+      "pos": "n.",
+      "meanings": [
+        "增加，增强，改善"
+      ]
+    },
+    {
+      "word": "refreshing",
+      "pos": "adj.",
+      "meanings": [
+        "令人耳目一新的",
+        "使人精神振作的",
+        "使恢复精力，使凉爽"
+      ]
+    },
+    {
+      "word": "refreshment",
+      "pos": "n.",
+      "meanings": [
+        "茶点，点心（refreshments）",
+        "食物和饮料",
+        "恢复活力，焕发精神"
+      ]
+    },
+    {
+      "word": "absorbed",
+      "pos": "adj.",
+      "meanings": [
+        "极感兴趣的，全神贯注的",
+        "被吸收的",
+        "吸收"
+      ]
+    },
+    {
+      "word": "absorbing",
+      "pos": "adj.",
+      "meanings": [
+        "十分有趣的",
+        "引人入胜的",
+        "吸收"
+      ]
+    },
+    {
+      "word": "absorption",
+      "pos": "n.",
+      "meanings": [
+        "(液体、气体等的)吸收",
+        "吸纳，同化",
+        "专注，着迷"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "castled",
+      "pos": "adj.",
+      "meanings": [
+        "如城堡的",
+        "有城堡的"
+      ]
+    },
+    {
+      "word": "castling",
+      "pos": "n.",
+      "meanings": [
+        "王车易位",
+        "安居于",
+        "使（王）与车易位（castle 的现在分词）"
+      ]
+    },
+    {
+      "word": "applied",
+      "pos": "adj.",
+      "meanings": [
+        "应用的，实用的",
+        "申请",
+        "涂，敷"
+      ]
+    },
+    {
+      "word": "rental",
+      "pos": "n.",
+      "meanings": [
+        "租费，租金",
+        "出租，租赁",
+        "租用物（尤指房屋或车辆）"
+      ]
+    },
+    {
+      "word": "packaging",
+      "pos": "n.",
+      "meanings": [
+        "包装材料，外包装",
+        "包装工作",
+        "包装，美化"
+      ]
+    },
+    {
+      "word": "packed",
+      "pos": "adj.",
+      "meanings": [
+        "挤满人的，非常拥挤的",
+        "充满的，装满的",
+        "收拾妥当的，收拾好了的"
+      ]
+    },
+    {
+      "word": "packing",
+      "pos": "n.",
+      "meanings": [
+        "包装，打包，装箱",
+        "包装材料，填充物",
+        "填料，密封填料（化工、机械等领域）"
+      ]
+    },
+    {
+      "word": "amaze",
+      "pos": "vt.",
+      "meanings": [
+        "使惊奇，使惊愕"
+      ]
+    },
+    {
+      "word": "amazement",
+      "pos": "n.",
+      "meanings": [
+        "惊诧，惊奇"
+      ]
+    },
+    {
+      "word": "arrange",
+      "pos": "vi.",
+      "meanings": [
+        "安排，筹备",
+        "整理，布置，排列",
+        "改编"
+      ]
+    },
+    {
+      "word": "arranged",
+      "pos": "adj.",
+      "meanings": [
+        "安置于……的，……布置的",
+        "安排，筹备",
+        "整理，排列，布置"
+      ]
+    },
+    {
+      "word": "extreme",
+      "pos": "adj.",
+      "meanings": [
+        "极大的，极度的",
+        "极端的，严重的",
+        "过分的，偏激的"
+      ]
+    },
+    {
+      "word": "extremity",
+      "pos": "n.",
+      "meanings": [
+        "手足，四肢",
+        "尽头，末端",
+        "极端，绝境"
+      ]
+    },
+    {
+      "word": "narrowly",
+      "pos": "adv.",
+      "meanings": [
+        "刚好，勉强地",
+        "狭隘地，受限地",
+        "仔细地，严密地"
+      ]
+    },
+    {
+      "word": "situation",
+      "pos": "n.",
+      "meanings": [
+        "情况，形势",
+        "重要问题，突发情况",
+        "（建筑物或城镇的）地理位置，环境特点"
+      ]
+    },
+    {
+      "word": "officer",
+      "pos": "n.",
+      "meanings": [
+        "军官",
+        "（政府或大机构的）官员，高级职员",
+        "警察，警官"
+      ]
+    },
+    {
+      "word": "recognised",
+      "pos": "adj.",
+      "meanings": [
+        "承认，认可",
+        "认出，识别，辨别（英式拼写 recognise 的过去式和过去分词）",
+        "认可的，公认的"
+      ]
+    },
+    {
+      "word": "typewriter",
+      "pos": "n.",
+      "meanings": [
+        "打字机"
+      ]
+    },
+    {
+      "word": "accommodate",
+      "pos": "vi.",
+      "meanings": [
+        "为……提供住宿",
+        "容纳，提供空间",
+        "考虑到，顾及"
+      ]
+    },
+    {
+      "word": "accommodating",
+      "pos": "adj.",
+      "meanings": [
+        "乐于助人的",
+        "肯通融的",
+        "随和的，温顺的"
+      ]
+    },
+    {
+      "word": "admirable",
+      "pos": "adj.",
+      "meanings": [
+        "令人钦佩的，极其出色的"
+      ]
+    },
+    {
+      "word": "admiration",
+      "pos": "n.",
+      "meanings": [
+        "钦佩，赞美，欣赏",
+        "赞美对象"
+      ]
+    },
+    {
+      "word": "admired",
+      "pos": "adj.",
+      "meanings": [
+        "被赞美的，被钦佩的",
+        "钦佩，赞赏，欣赏",
+        "羡慕，赞美（admire 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "admiring",
+      "pos": "adj.",
+      "meanings": [
+        "钦佩的，赞美的",
+        "钦佩，仰慕",
+        "欣赏，观赏（admire 的现在分词）"
+      ]
+    },
+    {
+      "word": "packaged",
+      "pos": "adj.",
+      "meanings": [
+        "包装好的",
+        "已包装的",
+        "package 的过去式和过去分词：把……装袋、装盒或包装好"
+      ]
+    },
+    {
+      "word": "soldiering",
+      "pos": "n.",
+      "meanings": [
+        "当兵",
+        "军旅生活",
+        "从军"
+      ]
+    },
+    {
+      "word": "transportation",
+      "pos": "n.",
+      "meanings": [
+        "运输，运送",
+        "交通运输系统",
+        "运输工具，交通方式"
+      ]
+    },
+    {
+      "word": "hiking",
+      "pos": "n.",
+      "meanings": [
+        "徒步旅行，远足",
+        "去……远足",
+        "把（价格、税率等）大幅提高"
+      ]
+    },
+    {
+      "word": "economical",
+      "pos": "adj.",
+      "meanings": [
+        "经济实惠的",
+        "节约的",
+        "简练的"
+      ]
+    },
+    {
+      "word": "economics",
+      "pos": "n.",
+      "meanings": [
+        "经济学",
+        "经济情况",
+        "经济体制"
+      ]
+    },
+    {
+      "word": "economist",
+      "pos": "n.",
+      "meanings": [
+        "经济学家"
+      ]
+    },
+    {
+      "word": "creditable",
+      "pos": "adj.",
+      "meanings": [
+        "值得表扬的，令人钦佩的",
+        "合乎道德的，高尚的"
+      ]
+    },
+    {
+      "word": "detailed",
+      "pos": "adj.",
+      "meanings": [
+        "详尽的，详细的",
+        "（装饰）精细的，细致的",
+        "详细说明，详述"
+      ]
+    },
+    {
+      "word": "detailing",
+      "pos": "n.",
+      "meanings": [
+        "（建筑、服装等的）装饰细部，细部设计",
+        "（汽车的）彻底清洗、抛光等精细美容养护",
+        "（detail 的现在分词）详细说明，详述"
+      ]
+    },
+    {
+      "word": "viewing",
+      "pos": "n.",
+      "meanings": [
+        "察看，观看",
+        "收看（电视）",
+        "亲眼目睹的机会（尤指观看艺术作品）"
+      ]
+    },
+    {
+      "word": "sighted",
+      "pos": "adj.",
+      "meanings": [
+        "有视力的，不盲的",
+        "有视力的人（常作 the sighted，与盲人相对）",
+        "看见，观测（sight 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "sighting",
+      "pos": "n.",
+      "meanings": [
+        "目击，看见（尤指看到罕见或意外的事物）",
+        "（技术）瞄准，照准",
+        "看见"
+      ]
+    },
+    {
+      "word": "commentary",
+      "pos": "n.",
+      "meanings": [
+        "现场解说，实况报道",
+        "评注性著作，评论文",
+        "讨论，评论"
+      ]
+    },
+    {
+      "word": "commentator",
+      "pos": "n.",
+      "meanings": [
+        "现场解说员，实况播音员",
+        "评论员"
+      ]
+    }
+  ]
+}

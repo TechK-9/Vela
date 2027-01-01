@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "stuffing",
+      "pos": "n.",
+      "meanings": [
+        "（烹饪前塞在鸡、蔬菜等里的）填料，馅",
+        "（垫子、玩具等的）填充物",
+        "（体育比赛中的）惨败"
+      ]
+    },
+    {
+      "word": "sliced",
+      "pos": "adj.",
+      "meanings": [
+        "（食物）已切成薄片的",
+        "按片切好的，常与 bread、meat 等连用",
+        "切成薄片"
+      ]
+    },
+    {
+      "word": "slicing",
+      "pos": "n.",
+      "meanings": [
+        "slice 的现在分词：把…切成薄片",
+        "切开，割破",
+        "切成薄片，切片"
+      ]
+    },
+    {
+      "word": "elegance",
+      "pos": "n.",
+      "meanings": [
+        "优雅，雅致",
+        "简练"
+      ]
+    },
+    {
+      "word": "except",
+      "pos": "prep.",
+      "meanings": [
+        "除……外，不包括",
+        "除了，只是",
+        "要不是"
+      ]
+    },
+    {
+      "word": "exception",
+      "pos": "n.",
+      "meanings": [
+        "例外，除外"
+      ]
+    },
+    {
+      "word": "minimal",
+      "pos": "adj.",
+      "meanings": [
+        "极小的，极少的",
+        "极简抽象艺术的",
+        "简朴的，朴实无华的"
+      ]
+    },
+    {
+      "word": "minimize",
+      "pos": "vi.",
+      "meanings": [
+        "使减少到最低限度",
+        "贬低，使显得不重要",
+        "（尤指在计算机屏幕上）使最小化"
+      ]
+    },
+    {
+      "word": "minimized",
+      "pos": "adj.",
+      "meanings": [
+        "最小化的，减到最低限度的",
+        "minimize 的过去式和过去分词：使减少，使降到最低限度",
+        "极度轻视，贬低"
+      ]
+    },
+    {
+      "word": "consumed",
+      "pos": "adj.",
+      "meanings": [
+        "深受影响的（尤指被强烈情感或想法深深影响）",
+        "（consume 的过去式和过去分词）消耗，耗费，消费",
+        "吃，喝"
+      ]
+    },
+    {
+      "word": "consumer",
+      "pos": "n.",
+      "meanings": [
+        "消费者，顾客，用户",
+        "食用者，使用者，消耗者"
+      ]
+    },
+    {
+      "word": "consuming",
+      "pos": "adj.",
+      "meanings": [
+        "（感情）强烈的，支配人的",
+        "吃，喝",
+        "消耗，花费（时间、能源或燃料等）"
+      ]
+    },
+    {
+      "word": "tempered",
+      "pos": "adj.",
+      "meanings": [
+        "（常作复合词成分）脾气……的，性情……的，有……气质的",
+        "温和的，不暴力的，被缓和的",
+        "（金属）回火的，（玻璃）钢化的"
+      ]
+    },
+    {
+      "word": "tempering",
+      "pos": "n.",
+      "meanings": [
+        "（机械）回火",
+        "（玻璃）钢化",
+        "调和，缓和（temper 的现在分词或动名词）"
+      ]
+    },
+    {
+      "word": "branded",
+      "pos": "adj.",
+      "meanings": [
+        "（指商品）有品牌的，名牌商标的",
+        "（多指牲畜）打有烙印的",
+        "打烙印于"
+      ]
+    },
+    {
+      "word": "branding",
+      "pos": "n.",
+      "meanings": [
+        "品牌化（品牌术），品牌推广，品牌建设（亦可指包装、宣传上的品牌标识与品牌形象）",
+        "烙印，给牲畜打烙印（用热烙铁在牲畜皮肤上留标记）",
+        "（Branding）人名"
+      ]
+    },
+    {
+      "word": "stabling",
+      "pos": "n.",
+      "meanings": [
+        "马厩设备",
+        "马厩"
+      ]
+    },
+    {
+      "word": "something",
+      "pos": "adv.",
+      "meanings": [
+        "某事，某物",
+        "……或诸如此类的东西，……什么的",
+        "大致，大约，左右"
+      ]
+    },
+    {
+      "word": "associate",
+      "pos": "adj.",
+      "meanings": [
+        "联想，联系",
+        "支持，同意",
+        "交往，（尤指）混在一起"
+      ]
+    },
+    {
+      "word": "associated",
+      "pos": "adj.",
+      "meanings": [
+        "有关联的，相关的",
+        "联合的，联营的",
+        "联想，联系"
+      ]
+    },
+    {
+      "word": "quantify",
+      "pos": "vi.",
+      "meanings": [
+        "测定……的数量，用数量表示，量化",
+        "用量词限定（术语，命题）"
+      ]
+    },
+    {
+      "word": "quantitative",
+      "pos": "adj.",
+      "meanings": [
+        "数量的，量化的，定量的",
+        "（诗）由长短步组成的"
+      ]
+    },
+    {
+      "word": "idealism",
+      "pos": "n.",
+      "meanings": [
+        "理想主义",
+        "唯心主义，唯心论"
+      ]
+    },
+    {
+      "word": "idealistic",
+      "pos": "adj.",
+      "meanings": [
+        "理想主义的，空想的",
+        "唯心主义者的，空想家的"
+      ]
+    },
+    {
+      "word": "consistency",
+      "pos": "n.",
+      "meanings": [
+        "一致性，连贯性",
+        "黏稠度，平滑度"
+      ]
+    },
+    {
+      "word": "modesty",
+      "pos": "n.",
+      "meanings": [
+        "谦虚，谦逊",
+        "保守，端庄",
+        "适度，有限"
+      ]
+    }
+  ]
+}

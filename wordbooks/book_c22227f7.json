@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "vitality",
+      "pos": "n.",
+      "meanings": [
+        "活力，热情",
+        "生机，生命力"
+      ]
+    },
+    {
+      "word": "commissioned",
+      "pos": "adj.",
+      "meanings": [
+        "受委任的，受任命的，受委托的",
+        "（军事）（军官）服役的，现役的",
+        "委任，委托（commission 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "commission",
+      "pos": "n.",
+      "meanings": [
+        "考察团，委员会",
+        "佣金，回扣",
+        "犯罪"
+      ]
+    },
+    {
+      "word": "academician",
+      "pos": "n.",
+      "meanings": [
+        "学会会员，院士",
+        "学者，知识分子",
+        "大学教师"
+      ]
+    },
+    {
+      "word": "object",
+      "pos": "n.",
+      "meanings": [
+        "物体，实物",
+        "目的，目标",
+        "宾语"
+      ]
+    },
+    {
+      "word": "evaluation",
+      "pos": "n.",
+      "meanings": [
+        "评价，评估"
+      ]
+    },
+    {
+      "word": "distinction",
+      "pos": "n.",
+      "meanings": [
+        "差别，区分",
+        "杰出，卓越",
+        "特点"
+      ]
+    },
+    {
+      "word": "distinctive",
+      "pos": "adj.",
+      "meanings": [
+        "独特的，与众不同的"
+      ]
+    },
+    {
+      "word": "boiled",
+      "pos": "adj.",
+      "meanings": [
+        "煮沸的，煮熟的",
+        "煮，煮沸（boil 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "boiler",
+      "pos": "n.",
+      "meanings": [
+        "汽锅，锅炉",
+        "烧水装置（或容器）"
+      ]
+    },
+    {
+      "word": "boiling",
+      "pos": "adj.",
+      "meanings": [
+        "沸腾的，滚烫的",
+        "激昂的，狂怒的，翻腾的",
+        "沸腾，煮沸"
+      ]
+    },
+    {
+      "word": "liquor",
+      "pos": "n.",
+      "meanings": [
+        "烈性酒",
+        "酒精类饮料",
+        "（某种加工过程中所产生或使用的）液，汁"
+      ]
+    },
+    {
+      "word": "acknowledged",
+      "pos": "adj.",
+      "meanings": [
+        "公认的，被普遍认可的",
+        "（acknowledge 的过去式和过去分词）承认，认可",
+        "确认收到，告知已收到"
+      ]
+    },
+    {
+      "word": "acknowledgement",
+      "pos": "n.",
+      "meanings": [
+        "承认",
+        "感谢",
+        "（作者的）致谢"
+      ]
+    },
+    {
+      "word": "analytic",
+      "pos": "adj.",
+      "meanings": [
+        "分析的，分析性的（=analytical）",
+        "具备分析能力的，善于分析的（=analytical）",
+        "逻辑必然的"
+      ]
+    },
+    {
+      "word": "analytical",
+      "pos": "adj.",
+      "meanings": [
+        "具备分析能力的，善于分析的",
+        "分析的，分析性的"
+      ]
+    },
+    {
+      "word": "apparent",
+      "pos": "adj.",
+      "meanings": [
+        "显而易见的，易懂的",
+        "貌似的，表面上的"
+      ]
+    },
+    {
+      "word": "insistence",
+      "pos": "n.",
+      "meanings": [
+        "坚决要求，坚持主张"
+      ]
+    },
+    {
+      "word": "insistent",
+      "pos": "adj.",
+      "meanings": [
+        "坚持的，坚决要求的",
+        "再三的，反复的"
+      ]
+    },
+    {
+      "word": "science",
+      "pos": "n.",
+      "meanings": [
+        "科学，科学知识",
+        "专门科学",
+        "（大学学习的）学科"
+      ]
+    },
+    {
+      "word": "scientist",
+      "pos": "n.",
+      "meanings": [
+        "科学家"
+      ]
+    },
+    {
+      "word": "most",
+      "pos": "adv.",
+      "meanings": [
+        "det. （数量上）最多，最大（ much, a lot of, many 的最高级）",
+        "大多数",
+        "（数量上）最多，最大（ much, a lot of, many 的最高级）"
+      ]
+    },
+    {
+      "word": "conclude",
+      "pos": "vi.",
+      "meanings": [
+        "断定，推断出",
+        "结束，终止",
+        "达成，做成，完成"
+      ]
+    },
+    {
+      "word": "concluded",
+      "pos": "adj.",
+      "meanings": [
+        "conclude 的过去式和过去分词：结束，终止，以…告终",
+        "推断，作结论，断定",
+        "缔结，达成，订立（协议、条约、合同等）"
+      ]
+    },
+    {
+      "word": "concluding",
+      "pos": "adj.",
+      "meanings": [
+        "（使）结束，终止",
+        "缔结，达成（协定、条约、交易等）",
+        "推断，断定（均为 conclude 的现在分词/动名词）"
+      ]
+    },
+    {
+      "word": "conclusive",
+      "pos": "adj.",
+      "meanings": [
+        "结论性的，毫无疑问的"
+      ]
+    },
+    {
+      "word": "novelty",
+      "pos": "n.",
+      "meanings": [
+        "新颖，新奇性",
+        "新奇的事物（或人、环境）",
+        "廉价小饰物，小玩意儿"
+      ]
+    },
+    {
+      "word": "flowing",
+      "pos": "adj.",
+      "meanings": [
+        "流动的",
+        "平滑的，流畅的",
+        "上涨的，涨潮的"
+      ]
+    },
+    {
+      "word": "founder",
+      "pos": "n.",
+      "meanings": [
+        "铸造工，铸造厂业主（或厂长）",
+        "创立者，缔造者",
+        "（动物）新群体建立者（尤指已受孕的雌性昆虫）"
+      ]
+    },
+    {
+      "word": "inference",
+      "pos": "n.",
+      "meanings": [
+        "推断，推理",
+        "推断结果，结论"
+      ]
+    },
+    {
+      "word": "theoretical",
+      "pos": "adj.",
+      "meanings": [
+        "理论的",
+        "理论上存在的，假设的"
+      ]
+    },
+    {
+      "word": "relatively",
+      "pos": "adv.",
+      "meanings": [
+        "相当地，相对地"
+      ]
+    },
+    {
+      "word": "formulate",
+      "pos": "vt.",
+      "meanings": [
+        "制定，规划",
+        "确切表达，认真阐述",
+        "用公式表示"
+      ]
+    },
+    {
+      "word": "formulation",
+      "pos": "n.",
+      "meanings": [
+        "（政策、计划等的）制定，构想",
+        "（想法的）阐述方式，表达方法",
+        "（药品或化妆品的）配方，配方产品"
+      ]
+    },
+    {
+      "word": "gently",
+      "pos": "adv.",
+      "meanings": [
+        "文静地，温柔地",
+        "轻柔地",
+        "渐进地，平缓地"
+      ]
+    },
+    {
+      "word": "patented",
+      "pos": "adj.",
+      "meanings": [
+        "专利的",
+        "受专利保护的",
+        "（patent 的过去式和过去分词）为（发明、产品等）申请并取得专利"
+      ]
+    },
+    {
+      "word": "passionate",
+      "pos": "adj.",
+      "meanings": [
+        "热诚的，狂热的",
+        "热恋的，情意绵绵的",
+        "易怒的"
+      ]
+    },
+    {
+      "word": "doctor",
+      "pos": "n.",
+      "meanings": [
+        "医生，大夫",
+        "诊所（the doctor）",
+        "博士"
+      ]
+    },
+    {
+      "word": "doctoral",
+      "pos": "adj.",
+      "meanings": [
+        "博士的，博士学位的"
+      ]
+    },
+    {
+      "word": "institutional",
+      "pos": "adj.",
+      "meanings": [
+        "机构的，慈善机构的",
+        "制度的，惯例的",
+        "根深蒂固的"
+      ]
+    },
+    {
+      "word": "consequent",
+      "pos": "adj.",
+      "meanings": [
+        "随之发生的，由此引起的",
+        "（河流，山谷）顺向的",
+        "后件，推断"
+      ]
+    },
+    {
+      "word": "consequently",
+      "pos": "adv.",
+      "meanings": [
+        "因此，结果"
+      ]
+    },
+    {
+      "word": "peculiar",
+      "pos": "adj.",
+      "meanings": [
+        "奇怪的，不寻常的",
+        "特别的，独特的",
+        "不舒服的"
+      ]
+    },
+    {
+      "word": "mourning",
+      "pos": "n.",
+      "meanings": [
+        "伤逝，哀悼",
+        "丧服",
+        "沉痛哀悼之情"
+      ]
+    },
+    {
+      "word": "remark",
+      "pos": "n.",
+      "meanings": [
+        "言论，评述",
+        "（正式演讲时的）言论（remarks）",
+        "引人注目，显耀"
+      ]
+    },
+    {
+      "word": "summarise",
+      "pos": "vt.",
+      "meanings": [
+        "概括，总结（英式拼写，等于 summarize）"
+      ]
+    },
+    {
+      "word": "summarize",
+      "pos": "vi.",
+      "meanings": [
+        "总结，概述"
+      ]
+    },
+    {
+      "word": "drafting",
+      "pos": "n.",
+      "meanings": [
+        "起草，草拟",
+        "挑选（draft 的现在分词/动名词）",
+        "制图，绘图"
+      ]
+    }
+  ]
+}

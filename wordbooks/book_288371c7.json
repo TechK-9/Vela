@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "exchanged",
+      "pos": "adj.",
+      "meanings": [
+        "交换",
+        "互换",
+        "交流"
+      ]
+    },
+    {
+      "word": "lecturer",
+      "pos": "n.",
+      "meanings": [
+        "讲授者，讲演者",
+        "（大学的）讲师"
+      ]
+    },
+    {
+      "word": "registered",
+      "pos": "adj.",
+      "meanings": [
+        "已登记的，已注册的",
+        "（信或包裹）挂号的",
+        "（家畜等）附有血统证明的"
+      ]
+    },
+    {
+      "word": "registrar",
+      "pos": "n.",
+      "meanings": [
+        "（负责登记出生、婚姻和死亡等的）登记员，户籍管理员",
+        "（大学的）注册主任，教务主任",
+        "高等法院注册官"
+      ]
+    },
+    {
+      "word": "sexed",
+      "pos": "adj.",
+      "meanings": [
+        "性感的",
+        "有性别的",
+        "确定性别"
+      ]
+    },
+    {
+      "word": "sexy",
+      "pos": "adj.",
+      "meanings": [
+        "性感的，引起性欲的",
+        "性兴奋的，性冲动的",
+        "让人兴奋的，吸引人的"
+      ]
+    },
+    {
+      "word": "national",
+      "pos": "adj.",
+      "meanings": [
+        "国家的，全国的",
+        "国家所有的，国立的",
+        "国内的，本国的"
+      ]
+    },
+    {
+      "word": "nationalism",
+      "pos": "n.",
+      "meanings": [
+        "国家主义，民族主义",
+        "民族自豪感，民族优越感",
+        "民族自决主义"
+      ]
+    },
+    {
+      "word": "nationalist",
+      "pos": "n.",
+      "meanings": [
+        "国家主义者",
+        "国家主义（或民族主义）政党成员",
+        "民族主义者，怀有本民族优越感者"
+      ]
+    },
+    {
+      "word": "designed",
+      "pos": "adj.",
+      "meanings": [
+        "设计",
+        "计划（design 的过去式和过去分词）",
+        "be designed to/for 旨在，为…而设计"
+      ]
+    },
+    {
+      "word": "designing",
+      "pos": "adj.",
+      "meanings": [
+        "有计划的",
+        "狡猾的，不怀好意的",
+        "设计"
+      ]
+    },
+    {
+      "word": "form",
+      "pos": "n.",
+      "meanings": [
+        "（使）出现",
+        "（使）（关系、习惯或想法）形成",
+        "构成，是……的组成部分"
+      ]
+    },
+    {
+      "word": "formality",
+      "pos": "n.",
+      "meanings": [
+        "（性质）正式，正式性",
+        "遵守礼节",
+        "例行公事"
+      ]
+    },
+    {
+      "word": "annoyance",
+      "pos": "n.",
+      "meanings": [
+        "烦恼，气恼",
+        "令人恼火的事"
+      ]
+    },
+    {
+      "word": "annoying",
+      "pos": "adj.",
+      "meanings": [
+        "令人恼火的，令人烦躁的",
+        "使恼怒，使烦恼",
+        "打扰，骚扰（annoy 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "fright",
+      "pos": "n.",
+      "meanings": [
+        "惊骇，恐怖，惊吓",
+        "恐怖的经历",
+        "不整洁的人，奇怪、丑陋的东西"
+      ]
+    },
+    {
+      "word": "frighten",
+      "pos": "vi.",
+      "meanings": [
+        "使惊吓，使惊恐"
+      ]
+    },
+    {
+      "word": "frightening",
+      "pos": "adj.",
+      "meanings": [
+        "可怕的，骇人的",
+        "令人不安的，令人担心的"
+      ]
+    },
+    {
+      "word": "seniority",
+      "pos": "n.",
+      "meanings": [
+        "年长，职位高",
+        "资历，年资"
+      ]
+    },
+    {
+      "word": "impressive",
+      "pos": "adj.",
+      "meanings": [
+        "给人印象深刻的，令人钦佩的"
+      ]
+    },
+    {
+      "word": "concentrated",
+      "pos": "adj.",
+      "meanings": [
+        "集中的",
+        "全神贯注的，全力以赴的",
+        "浓缩的"
+      ]
+    },
+    {
+      "word": "concentration",
+      "pos": "n.",
+      "meanings": [
+        "专心，专注",
+        "关注，重视",
+        "集中，聚集"
+      ]
+    },
+    {
+      "word": "experimental",
+      "pos": "adj.",
+      "meanings": [
+        "实验性的，试验性的",
+        "根据经验的，经验上的"
+      ]
+    },
+    {
+      "word": "exploration",
+      "pos": "n.",
+      "meanings": [
+        "勘探，勘察",
+        "研究，探究"
+      ]
+    },
+    {
+      "word": "confidential",
+      "pos": "adj.",
+      "meanings": [
+        "机密的，保密的",
+        "（言谈举止）神秘的，隐秘的",
+        "受信任的，委以机密的"
+      ]
+    },
+    {
+      "word": "forwarding",
+      "pos": "adj.",
+      "meanings": [
+        "转递（信）",
+        "递交",
+        "运送（货物）"
+      ]
+    },
+    {
+      "word": "forwards",
+      "pos": "adv.",
+      "meanings": [
+        "（主要用于英式英语）向前，朝前方",
+        "今后，向将来",
+        "（forward 的复数）前锋，锋线"
+      ]
+    },
+    {
+      "word": "flashing",
+      "pos": "n.",
+      "meanings": [
+        "（防屋顶等渗水的）防水板，遮雨板",
+        "（使）闪耀，闪光",
+        "（向……）用光发出（信号）"
+      ]
+    },
+    {
+      "word": "organised",
+      "pos": "adj.",
+      "meanings": [
+        "有组织的，组织起来的",
+        "有条理的",
+        "加入工会的，有工会组织的（均为英国英语拼写，等于 organized）"
+      ]
+    },
+    {
+      "word": "organized",
+      "pos": "adj.",
+      "meanings": [
+        "有组织的，系统的",
+        "参加工会的",
+        "有条理的，有安排的"
+      ]
+    },
+    {
+      "word": "strategic",
+      "pos": "adj.",
+      "meanings": [
+        "战略（性）的， 策略（上）的",
+        "（计划或战略上）有用的，重要的",
+        "（武器、战争或地方）战略性的，有战略优势的"
+      ]
+    },
+    {
+      "word": "partnership",
+      "pos": "n.",
+      "meanings": [
+        "合伙（关系），合股",
+        "合伙企业",
+        "合伙人"
+      ]
+    },
+    {
+      "word": "improved",
+      "pos": "adj.",
+      "meanings": [
+        "改良的，改进过的，改善的",
+        "（土地等）已开发整理并具备设施的",
+        "improve 的过去式和过去分词：改进，改善，提高"
+      ]
+    },
+    {
+      "word": "improvement",
+      "pos": "n.",
+      "meanings": [
+        "改善",
+        "改进之处"
+      ]
+    },
+    {
+      "word": "improving",
+      "pos": "adj.",
+      "meanings": [
+        "提高，改善",
+        "变得更好",
+        "康复"
+      ]
+    },
+    {
+      "word": "curiosity",
+      "pos": "n.",
+      "meanings": [
+        "好奇心，求知欲",
+        "珍品，奇事"
+      ]
+    },
+    {
+      "word": "companion",
+      "pos": "n.",
+      "meanings": [
+        "同伴，伴侣",
+        "（受雇照料老人或病人的）陪护",
+        "成对的物品之一"
+      ]
+    },
+    {
+      "word": "companionship",
+      "pos": "n.",
+      "meanings": [
+        "情谊，友谊"
+      ]
+    },
+    {
+      "word": "personal",
+      "pos": "adj.",
+      "meanings": [
+        "个人的，私人的",
+        "私密的，隐私的",
+        "针对个人的，人身攻击的"
+      ]
+    },
+    {
+      "word": "personally",
+      "pos": "adv.",
+      "meanings": [
+        "就个人而言",
+        "亲自地，本人地",
+        "当面地，直接地"
+      ]
+    },
+    {
+      "word": "stylish",
+      "pos": "adj.",
+      "meanings": [
+        "时髦的，流行的，有格调的",
+        "潇洒的"
+      ]
+    },
+    {
+      "word": "revised",
+      "pos": "adj.",
+      "meanings": [
+        "修正过的，经过修改的",
+        "改变，修正",
+        "修改，修订（书刊、估算等）"
+      ]
+    },
+    {
+      "word": "revision",
+      "pos": "n.",
+      "meanings": [
+        "修改，修订",
+        "修订本，订正版",
+        "复习，温习"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "endure",
+      "pos": "vi.",
+      "meanings": [
+        "持续存在，持久",
+        "忍受，忍耐"
+      ]
+    },
+    {
+      "word": "enduring",
+      "pos": "adj.",
+      "meanings": [
+        "持久的，持续的",
+        "持续存在，持久",
+        "忍受，忍耐（endure 的现在分词）"
+      ]
+    },
+    {
+      "word": "enthusiasm",
+      "pos": "n.",
+      "meanings": [
+        "热情，热忱",
+        "热衷的活动，热爱的事物"
+      ]
+    },
+    {
+      "word": "enthusiast",
+      "pos": "n.",
+      "meanings": [
+        "热衷者，爱好者",
+        "热烈支持者，热情赞成者",
+        "基督教狂热分子"
+      ]
+    },
+    {
+      "word": "enthusiastically",
+      "pos": "adv.",
+      "meanings": [
+        "热心地，满腔热情地"
+      ]
+    },
+    {
+      "word": "assignment",
+      "pos": "n.",
+      "meanings": [
+        "作业，任务",
+        "（工作等的）分配，指派",
+        "（财产、权利的）转让"
+      ]
+    },
+    {
+      "word": "envious",
+      "pos": "adj.",
+      "meanings": [
+        "羡慕的，嫉妒的"
+      ]
+    },
+    {
+      "word": "crushing",
+      "pos": "adj.",
+      "meanings": [
+        "（强调糟糕或严重的程度）惨重的，毁坏性的，压倒性的",
+        "（评论、回答等）强烈批评的",
+        "（crush 的现在分词）压坏，压伤"
+      ]
+    },
+    {
+      "word": "sinking",
+      "pos": "adj.",
+      "meanings": [
+        "（情绪突然）颓丧的，抑郁的",
+        "下沉的",
+        "沉没"
+      ]
+    },
+    {
+      "word": "abandoned",
+      "pos": "adj.",
+      "meanings": [
+        "被抛弃的",
+        "废弃的，被丢弃的",
+        "放纵的，不羁的"
+      ]
+    },
+    {
+      "word": "self",
+      "pos": "n.",
+      "meanings": [
+        "自己，自我",
+        "（指一个人）自己，本人",
+        "私心，私利"
+      ]
+    },
+    {
+      "word": "selfless",
+      "pos": "adj.",
+      "meanings": [
+        "无私的，忘我的"
+      ]
+    },
+    {
+      "word": "persist",
+      "pos": "vi.",
+      "meanings": [
+        "继续存在，持续",
+        "坚持，执意",
+        "坚持说，反复说"
+      ]
+    },
+    {
+      "word": "persevering",
+      "pos": "adj.",
+      "meanings": [
+        "坚忍的，不屈不挠的",
+        "坚持，锲而不舍（persevere 的现在分词和动名词）"
+      ]
+    },
+    {
+      "word": "persistence",
+      "pos": "n.",
+      "meanings": [
+        "继续存在，维持",
+        "坚持不懈，执意"
+      ]
+    },
+    {
+      "word": "persistent",
+      "pos": "adj.",
+      "meanings": [
+        "执意的，坚持不懈的",
+        "持续的，反复出现的",
+        "（化学品，放射性）作用持久的，挥发慢的"
+      ]
+    },
+    {
+      "word": "resolved",
+      "pos": "adj.",
+      "meanings": [
+        "下定决心的，坚决的",
+        "已解决的，已了结的",
+        "解决"
+      ]
+    },
+    {
+      "word": "resolving",
+      "pos": "n.",
+      "meanings": [
+        "resolve 的现在分词/动名词：解决（问题、争端、矛盾等）",
+        "决定（做某事）",
+        "分解"
+      ]
+    },
+    {
+      "word": "resolute",
+      "pos": "adj.",
+      "meanings": [
+        "坚决的，果断的"
+      ]
+    },
+    {
+      "word": "cruelty",
+      "pos": "n.",
+      "meanings": [
+        "残酷，残忍",
+        "不公，虐待"
+      ]
+    },
+    {
+      "word": "thoroughly",
+      "pos": "adv.",
+      "meanings": [
+        "完全地，极度地",
+        "仔细地，认真地，彻底地"
+      ]
+    },
+    {
+      "word": "fortunate",
+      "pos": "adj.",
+      "meanings": [
+        "幸运的",
+        "带来幸运的，吉利的",
+        "富足的"
+      ]
+    },
+    {
+      "word": "batting",
+      "pos": "n.",
+      "meanings": [
+        "打击",
+        "打球",
+        "棉絮"
+      ]
+    },
+    {
+      "word": "dampen",
+      "pos": "vi.",
+      "meanings": [
+        "使潮湿，弄湿",
+        "减弱，抑制"
+      ]
+    },
+    {
+      "word": "recreational",
+      "pos": "adj.",
+      "meanings": [
+        "娱乐的，消遣的"
+      ]
+    },
+    {
+      "word": "guide",
+      "pos": "n.",
+      "meanings": [
+        "带领，引导（某人至某地）",
+        "任向导",
+        "指导，影响"
+      ]
+    },
+    {
+      "word": "advertised",
+      "pos": "adj.",
+      "meanings": [
+        "广告的，被广告宣传的",
+        "做广告，登广告，宣传（advertise 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "corporation",
+      "pos": "n.",
+      "meanings": [
+        "社团，公司，法人（团体）",
+        "市政当局"
+      ]
+    },
+    {
+      "word": "roughly",
+      "pos": "adv.",
+      "meanings": [
+        "粗略地，大约",
+        "粗暴地，粗鲁地",
+        "粗糙地，不精细地"
+      ]
+    },
+    {
+      "word": "loyalty",
+      "pos": "n.",
+      "meanings": [
+        "忠诚，忠贞",
+        "忠于……的强烈情感"
+      ]
+    },
+    {
+      "word": "motored",
+      "pos": "adj.",
+      "meanings": [
+        "装有发动机的",
+        "驾驶汽车",
+        "乘汽车经过（motor 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "motoring",
+      "pos": "n.",
+      "meanings": [
+        "驾驶汽车",
+        "乘汽车出行",
+        "（英国英语，多用于名词前）汽车的，汽车驾驶的"
+      ]
+    },
+    {
+      "word": "candidacy",
+      "pos": "n.",
+      "meanings": [
+        "候选人资格（或身份）"
+      ]
+    }
+  ]
+}

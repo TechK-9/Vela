@@ -1,0 +1,489 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "bouncing",
+      "pos": "adj.",
+      "meanings": [
+        "健壮的，茁壮的，有活力的（尤指婴儿）",
+        "活泼的，生气勃勃的",
+        "（球等）弹跳的，跳跃的"
+      ]
+    },
+    {
+      "word": "assembled",
+      "pos": "adj.",
+      "meanings": [
+        "装配，组装",
+        "集合，聚集，收集（assemble 的过去式和过去分词）",
+        "聚集的，集合的"
+      ]
+    },
+    {
+      "word": "assembling",
+      "pos": "n.",
+      "meanings": [
+        "装配，组装",
+        "（计算机）汇编",
+        "装配"
+      ]
+    },
+    {
+      "word": "assembly",
+      "pos": "n.",
+      "meanings": [
+        "议会，代表大会",
+        "集会，集会者",
+        "装配，组装"
+      ]
+    },
+    {
+      "word": "draw",
+      "pos": "n.",
+      "meanings": [
+        "画，绘画",
+        "草拟，制定",
+        "吸引，使注意"
+      ]
+    },
+    {
+      "word": "geometric",
+      "pos": "adj.",
+      "meanings": [
+        "几何图形的",
+        "几何的，几何学的",
+        "（与）英国早期花格窗饰（有关）的"
+      ]
+    },
+    {
+      "word": "debtor",
+      "pos": "n.",
+      "meanings": [
+        "债务人，借方"
+      ]
+    },
+    {
+      "word": "profiling",
+      "pos": "n.",
+      "meanings": [
+        "（有关人或事物的）资料收集，剖析研究",
+        "（执法中）特征排查",
+        "种族定性（racial profiling）"
+      ]
+    },
+    {
+      "word": "coding",
+      "pos": "n.",
+      "meanings": [
+        "编码",
+        "编程，写代码",
+        "制码法（用色标、条形码等对物品或信息进行标记、分类）"
+      ]
+    },
+    {
+      "word": "oriental",
+      "pos": "adj.",
+      "meanings": [
+        "东方（尤指中国和日本）的，东方人的",
+        "（动物学）（与）东方界（有关）的（Oriental）",
+        "（珍珠或其他珠宝）有光泽的"
+      ]
+    },
+    {
+      "word": "orientation",
+      "pos": "n.",
+      "meanings": [
+        "目标，定位",
+        "方向，朝向",
+        "（基本的）态度，倾向"
+      ]
+    },
+    {
+      "word": "oriented",
+      "pos": "adj.",
+      "meanings": [
+        "以……为方向的，重视……的（=orientated）",
+        "朝向，面对，使适合",
+        "定向放置（某物）"
+      ]
+    },
+    {
+      "word": "graphically",
+      "pos": "adv.",
+      "meanings": [
+        "形象地，生动地",
+        "以图表形式"
+      ]
+    },
+    {
+      "word": "graphics",
+      "pos": "n.",
+      "meanings": [
+        "（常作复数）图形，图像（书刊、广告、网页或计算机程序中的图案、图样、图表等视觉内容）",
+        "计算机图形技术（图像的生成、显示与处理，如显卡、图形软件）",
+        "制图学，制图法（按数学原理或规则绘图）"
+      ]
+    },
+    {
+      "word": "accountancy",
+      "pos": "n.",
+      "meanings": [
+        "会计学，会计工作，会计行业"
+      ]
+    },
+    {
+      "word": "accounting",
+      "pos": "n.",
+      "meanings": [
+        "会计，会计学",
+        "会计工作，会计职业（=accountancy）",
+        "账单"
+      ]
+    },
+    {
+      "word": "spying",
+      "pos": "n.",
+      "meanings": [
+        "间谍活动，谍报活动",
+        "暗中监视，秘密监视",
+        "spy 的现在分词和动名词：从事间谍活动"
+      ]
+    },
+    {
+      "word": "accusation",
+      "pos": "n.",
+      "meanings": [
+        "控告，指责，谴责",
+        "（尚未证实的被控告的）罪名，罪状"
+      ]
+    },
+    {
+      "word": "accused",
+      "pos": "n.",
+      "meanings": [
+        "被告（the accused）",
+        "控告，指控",
+        "指责，谴责，归咎于（accuse 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "accusing",
+      "pos": "adj.",
+      "meanings": [
+        "（多形容目光、语气等）指责的，非难的，归咎的",
+        "指责，指控，归咎于（accuse 的现在分词）"
+      ]
+    },
+    {
+      "word": "entrepreneurial",
+      "pos": "adj.",
+      "meanings": [
+        "具有企业家素质的，富于企业家精神的"
+      ]
+    },
+    {
+      "word": "receive",
+      "pos": "vi.",
+      "meanings": [
+        "得到，收到",
+        "遭受，经受（特定待遇）",
+        "对……作出反应"
+      ]
+    },
+    {
+      "word": "received",
+      "pos": "adj.",
+      "meanings": [
+        "广为接受的，公认的",
+        "得到，收到",
+        "遭受，经受（特定待遇）"
+      ]
+    },
+    {
+      "word": "reception",
+      "pos": "n.",
+      "meanings": [
+        "接待处，服务台",
+        "欢迎会，招待会",
+        "欢迎，反响"
+      ]
+    },
+    {
+      "word": "receptive",
+      "pos": "adj.",
+      "meanings": [
+        "（对观点、建议等）愿意倾听的，乐于接受的",
+        "能容纳的，可以接受的",
+        "（对治疗）反应良好的"
+      ]
+    },
+    {
+      "word": "social",
+      "pos": "adj.",
+      "meanings": [
+        "社会的",
+        "社会地位的，社会阶层的",
+        "社交的，交际的"
+      ]
+    },
+    {
+      "word": "socialise",
+      "pos": "vt.",
+      "meanings": [
+        "使社会化，使适应社会生活",
+        "使社会主义化",
+        "参加社交活动，与人交往，发生社交往来（等于 socialize）"
+      ]
+    },
+    {
+      "word": "socialism",
+      "pos": "n.",
+      "meanings": [
+        "社会主义，社会主义制度",
+        "（马克思主义理论）社会主义社会"
+      ]
+    },
+    {
+      "word": "socialize",
+      "pos": "vi.",
+      "meanings": [
+        "交往，交际",
+        "使合群，使适应社会生活",
+        "使社会主义化，按社会主义原则行事"
+      ]
+    },
+    {
+      "word": "socialized",
+      "pos": "adj.",
+      "meanings": [
+        "社会化的，指经社会化形成或能适应社会生活的",
+        "（医疗卫生、教育、所有制等）由政府或集体控制或出资的",
+        "socialize 的过去式和过去分词：使社会化，使适应社会生活"
+      ]
+    },
+    {
+      "word": "society",
+      "pos": "n.",
+      "meanings": [
+        "社会（以群体形式生活在一起的人的总称）",
+        "社群（某国家、地区、时期等的群体组织）",
+        "社团，协会"
+      ]
+    },
+    {
+      "word": "communism",
+      "pos": "n.",
+      "meanings": [
+        "共产主义，共产主义理论（或制度）"
+      ]
+    },
+    {
+      "word": "dedicated",
+      "pos": "adj.",
+      "meanings": [
+        "专心致志的，献身的",
+        "专用的，专门用途的",
+        "致力于，献身于"
+      ]
+    },
+    {
+      "word": "councillor",
+      "pos": "n.",
+      "meanings": [
+        "市议员，政务委员会委员"
+      ]
+    },
+    {
+      "word": "counsellor",
+      "pos": "n.",
+      "meanings": [
+        "顾问，辅导顾问",
+        "律师",
+        "夏令营负责人"
+      ]
+    },
+    {
+      "word": "counselor",
+      "pos": "n.",
+      "meanings": [
+        "顾问，咨询师",
+        "律师，法律顾问",
+        "（学校或夏令营的）辅导员（counsellor 的美式拼写）"
+      ]
+    },
+    {
+      "word": "supervised",
+      "pos": "adj.",
+      "meanings": [
+        "有监督的，受监督的",
+        "（机器学习）监督式的",
+        "监督"
+      ]
+    },
+    {
+      "word": "supervising",
+      "pos": "n.",
+      "meanings": [
+        "监督，管理，指导（supervise 的现在分词或动名词形式）",
+        "监督，管理（supervise 的动名词用法，指监督、管理的行为或过程）",
+        "监控（计算机、自动控制等）"
+      ]
+    },
+    {
+      "word": "supervision",
+      "pos": "n.",
+      "meanings": [
+        "监督，管理"
+      ]
+    },
+    {
+      "word": "supervisor",
+      "pos": "n.",
+      "meanings": [
+        "监督者，管理者",
+        "（英国大学里负责学生研究工作的）指导教师",
+        "镇长，县长"
+      ]
+    },
+    {
+      "word": "park",
+      "pos": "n.",
+      "meanings": [
+        "公园",
+        "自然保护区",
+        "（乡间大宅的）庭园，园林"
+      ]
+    },
+    {
+      "word": "fried",
+      "pos": "adj.",
+      "meanings": [
+        "油炸的",
+        "累得昏头昏脑的",
+        "油炸（fry 的过去分词形式）"
+      ]
+    },
+    {
+      "word": "frying",
+      "pos": "n.",
+      "meanings": [
+        "油炸，油煎",
+        "用热油烹饪的过程",
+        "油炸，油煎（fry 的现在分词）"
+      ]
+    },
+    {
+      "word": "sewing",
+      "pos": "n.",
+      "meanings": [
+        "缝纫，缝纫业",
+        "缝制品，缝补物",
+        "缝纫"
+      ]
+    },
+    {
+      "word": "knitting",
+      "pos": "n.",
+      "meanings": [
+        "编织，针织",
+        "编织物，针织品",
+        "[外科]骨愈合"
+      ]
+    },
+    {
+      "word": "woolen",
+      "pos": "adj.",
+      "meanings": [
+        "羊毛的，羊毛制的",
+        "毛织品",
+        "毛料衣物（常用复数 woolens）"
+      ]
+    },
+    {
+      "word": "woollen",
+      "pos": "adj.",
+      "meanings": [
+        "羊毛制成的",
+        "毛纺织业的",
+        "毛织物，毛料织物"
+      ]
+    },
+    {
+      "word": "intermediary",
+      "pos": "adj.",
+      "meanings": [
+        "中间的，过渡的",
+        "调解人，中间人",
+        "媒介"
+      ]
+    },
+    {
+      "word": "proficient",
+      "pos": "adj.",
+      "meanings": [
+        "熟练的，精通的",
+        "专家，能手"
+      ]
+    },
+    {
+      "word": "caging",
+      "pos": "n.",
+      "meanings": [
+        "把……关入笼内",
+        "（非正式）把……关入监狱（cage 的现在分词）"
+      ]
+    },
+    {
+      "word": "financing",
+      "pos": "n.",
+      "meanings": [
+        "融资，筹资，资金筹措",
+        "融资款项，筹集到的资金",
+        "为…提供资金，资助，筹措资金（finance 的现在分词或动名词）"
+      ]
+    },
+    {
+      "word": "certificated",
+      "pos": "adj.",
+      "meanings": [
+        "有证书或证明文件的，经认证的，业经证明的",
+        "（证券、股份、债券等）以证书或凭证形式存在的，凭证式的"
+      ]
+    },
+    {
+      "word": "deserted",
+      "pos": "adj.",
+      "meanings": [
+        "空无一人的，空旷的",
+        "被遗弃的，被抛弃的",
+        "废弃的"
+      ]
+    },
+    {
+      "word": "desertion",
+      "pos": "n.",
+      "meanings": [
+        "逃跑，擅离职守，开小差",
+        "遗弃"
+      ]
+    },
+    {
+      "word": "acquired",
+      "pos": "adj.",
+      "meanings": [
+        "[医]后天的",
+        "已获得的",
+        "已成习惯的"
+      ]
+    },
+    {
+      "word": "acquiring",
+      "pos": "n.",
+      "meanings": [
+        "获得，取得，购买",
+        "习得，养成，学到（acquire 的现在分词）",
+        "获得，取得（的行为）"
+      ]
+    }
+  ]
+}

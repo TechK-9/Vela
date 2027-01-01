@@ -24,6 +24,7 @@ from models import (
     Question,
     Sentence,
     SentenceImportResult,
+    Sense,
     Word,
     WordBook,
     WordGroup,
@@ -280,7 +281,42 @@ def parse_import_text(text: str, existing_words: list[Word]) -> ImportResult:
             duplicates.append(word)
             continue
         batch_keys.add(key)
-        added.append(Word(word=word, pos=pos, meanings=tuple(meanings)))
+
+        # 可选字段：逐义项词性
+        senses: list[Sense] = []
+        raw_senses = item.get("senses")
+        if isinstance(raw_senses, list):
+            for entry in raw_senses:
+                if not isinstance(entry, dict):
+                    continue
+                sense_pos_raw = entry.get("pos")
+                sense_meaning = entry.get("meaning")
+                if not isinstance(sense_pos_raw, str) or not isinstance(sense_meaning, str):
+                    continue
+                sense_pos, sense_error = _validate_import_pos(sense_pos_raw.strip())
+                sense_meaning = sense_meaning.strip()
+                if sense_error or not sense_meaning:
+                    warnings.append(
+                        f'单词 "{word}" 有义项的词性无效，已忽略该条义项词性。'
+                    )
+                    continue
+                assert sense_pos is not None
+                sense = Sense(sense_pos, sense_meaning)
+                if sense.meaning not in meanings:
+                    meanings.append(sense.meaning)
+                if sense not in senses:
+                    senses.append(sense)
+            if len({sense.pos for sense in senses}) <= 1:
+                senses = []
+
+        added.append(
+            Word(
+                word=word,
+                pos=pos,
+                meanings=tuple(meanings),
+                senses=tuple(senses),
+            )
+        )
 
     return ImportResult(
         added=added,
@@ -677,7 +713,7 @@ def build_question(
         for meaning in word.meanings:
             if meaning not in used:
                 used.add(meaning)
-                scored.append((score, meaning, word.pos))
+                scored.append((score, meaning, word.pos_for(meaning)))
 
     if not scored:
         return None
@@ -685,7 +721,7 @@ def build_question(
     scored.sort(key=lambda item: (-item[0], rng.random()))
     # 检测词的全部义项都是正确答案，再混入干扰项；
     # 每个选项携带来源单词的词性，题目顶部不再显示检测词词性
-    pairs = [(meaning, target.pos) for meaning in target.meanings]
+    pairs = _sense_pairs(target)
     pairs += [(meaning, pos) for _score, meaning, pos in scored[:count]]
     rng.shuffle(pairs)
     return Question(
@@ -757,6 +793,76 @@ def _pos_badge(pos: str, *, size: float = 13) -> ft.Container:
         padding=ft.Padding.symmetric(horizontal=10, vertical=4),
         tooltip=f"词性：{pos}",
     )
+
+
+def _sense_pairs(word: Word) -> list[tuple[str, str]]:
+    """返回单词的 [(词性, 义项)]；没有逐义项词性时用整体词性补齐。"""
+    return [(sense.pos, sense.meaning) for sense in word.sense_list()]
+
+
+def _meaning_pos_text(word: Word) -> str:
+    """渲染义项文本：多词性时按词性归并义项，如「adj. …；adv. …」。"""
+    pairs = _sense_pairs(word)
+    if len({pos for pos, _ in pairs}) <= 1:
+        return "、".join(meaning for _pos, meaning in pairs)
+    groups: list[tuple[str, list[str]]] = []
+    for pos, meaning in pairs:
+        if groups and groups[-1][0] == pos:
+            groups[-1][1].append(meaning)
+        else:
+            groups.append((pos, [meaning]))
+    return "；".join(
+        f"{pos} {'、'.join(meanings)}" for pos, meanings in groups
+    )
+
+
+def _merge_senses(
+    word: Word,
+    pos: str,
+    meanings: list[str],
+) -> tuple[Sense, ...]:
+    """编辑义项后保留原有逐义项词性，新增义项回退到整体词性。"""
+    known = {sense.meaning: sense.pos for sense in word.sense_list()}
+    merged = tuple(Sense(known.get(m, pos), m) for m in meanings)
+    if len({sense.pos for sense in merged}) <= 1:
+        return ()
+    return merged
+
+
+def _sense_list_controls(
+    word: Word,
+    *,
+    size: float,
+    meaning_size: float,
+) -> list[ft.Control]:
+    """按义项渲染「词性徽章 + 义项」，单词性时退化为一行文本。"""
+    pairs = _sense_pairs(word)
+    if len({pos for pos, _ in pairs}) <= 1:
+        return [
+            _text(
+                "、".join(meaning for _pos, meaning in pairs),
+                meaning_size,
+                INK,
+                weight=ft.FontWeight.BOLD,
+            )
+        ]
+    return [
+        ft.Row(
+            controls=[
+                _pos_badge(pos, size=size),
+                _text(
+                    meaning,
+                    meaning_size,
+                    INK,
+                    weight=ft.FontWeight.W_600,
+                    expand=True,
+                ),
+            ],
+            spacing=8,
+            vertical_alignment=ft.CrossAxisAlignment.CENTER,
+        )
+        for pos, meaning in pairs
+    ]
 
 
 def _primary_button(text: str, icon: str, on_click: Any) -> ft.FilledButton:
@@ -1867,9 +1973,9 @@ class EnglishStudyApp:
                     for meaning in word.meanings:
                         if meaning not in used:
                             used.add(meaning)
-                            distractors.append((meaning, word.pos))
+                            distractors.append((meaning, word.pos_for(meaning)))
                 self.rng.shuffle(distractors)
-                pairs = [(m, target.pos) for m in target.meanings]
+                pairs = _sense_pairs(target)
                 pairs += distractors[:3]
                 self.rng.shuffle(pairs)
                 return Question(
@@ -3562,7 +3668,7 @@ class EnglishStudyApp:
                 if meaning_hidden:
                     value_controls: list[ft.Control] = [
                         _text(
-                            "、".join(word.meanings),
+                            _meaning_pos_text(word),
                             16,
                             INK,
                             weight=ft.FontWeight.BOLD,
@@ -8230,7 +8336,7 @@ class EnglishStudyApp:
                 ft.Container(
                     expand=4,
                     content=_text(
-                        "、".join(word.meanings),
+                        _meaning_pos_text(word),
                         13,
                         INK,
                         weight=ft.FontWeight.BOLD,
@@ -8697,6 +8803,7 @@ class EnglishStudyApp:
                 word=raw_word,
                 pos=pos,
                 meanings=tuple(meanings),
+                senses=_merge_senses(original, pos, meanings),
             )
             try:
                 self.store.update_word(book.id, original.word, new_word)
@@ -9012,27 +9119,35 @@ class EnglishStudyApp:
                     spacing=8,
                 )
             )
+            sense_pairs = _sense_pairs(word)
+            multi_pos = len({pos for pos, _ in sense_pairs}) > 1
             meaning_items = [
                 ft.Row(
-                    controls=[
-                        ft.Container(
-                            width=6,
-                            height=6,
-                            bgcolor=PINK,
-                            border_radius=ft.BorderRadius.all(3),
-                        ),
+                    controls=(
+                        [_pos_badge(pos, size=12)]
+                        if multi_pos
+                        else [
+                            ft.Container(
+                                width=6,
+                                height=6,
+                                bgcolor=PINK,
+                                border_radius=ft.BorderRadius.all(3),
+                            )
+                        ]
+                    )
+                    + [
                         ft.Text(
                             meaning,
                             size=17,
                             color=INK,
                             weight=ft.FontWeight.BOLD,
                             expand=True,
-                        ),
+                        )
                     ],
                     spacing=8,
                     vertical_alignment=ft.CrossAxisAlignment.CENTER,
                 )
-                for meaning in word.meanings
+                for pos, meaning in sense_pairs
             ]
             content.append(
                 ft.Column(

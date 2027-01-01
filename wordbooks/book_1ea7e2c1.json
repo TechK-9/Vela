@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "devoted",
+      "pos": "adj.",
+      "meanings": [
+        "挚爱的，忠诚的",
+        "热衷的",
+        "专用于……的"
+      ]
+    },
+    {
+      "word": "devotion",
+      "pos": "n.",
+      "meanings": [
+        "挚爱，忠诚",
+        "奉献",
+        "（宗教的）虔诚"
+      ]
+    },
+    {
+      "word": "short",
+      "pos": "adj.",
+      "meanings": [
+        "短暂的，短期的",
+        "（长度或距离）短的",
+        "个子矮的"
+      ]
+    },
+    {
+      "word": "yielding",
+      "pos": "adj.",
+      "meanings": [
+        "柔软的，易弯曲的",
+        "顺从的，屈从的，让步的",
+        "产生……的，带来……收成（或利润等）的，收益率为……的"
+      ]
+    },
+    {
+      "word": "convinced",
+      "pos": "adj.",
+      "meanings": [
+        "确信的，信服的",
+        "坚信不疑的，有坚定信仰的",
+        "使确信，使信服"
+      ]
+    },
+    {
+      "word": "convincing",
+      "pos": "adj.",
+      "meanings": [
+        "令人信服的，有说服力的",
+        "（胜利）轻松的，确定无疑的",
+        "使确信，使信服"
+      ]
+    },
+    {
+      "word": "attainment",
+      "pos": "n.",
+      "meanings": [
+        "达到，获得",
+        "成就，造诣"
+      ]
+    },
+    {
+      "word": "convention",
+      "pos": "n.",
+      "meanings": [
+        "习俗，惯例",
+        "大会，集会",
+        "公约，协定"
+      ]
+    },
+    {
+      "word": "intensify",
+      "pos": "vi.",
+      "meanings": [
+        "加剧，增强",
+        "增强（底片）的阻光度，增加（底片）的厚度"
+      ]
+    },
+    {
+      "word": "intensity",
+      "pos": "n.",
+      "meanings": [
+        "强烈，剧烈",
+        "（光、声音等的）强度"
+      ]
+    },
+    {
+      "word": "intensive",
+      "pos": "adj.",
+      "meanings": [
+        "加强的，集中的，深入细致的",
+        "精耕细作的，集约的",
+        "加强词意的"
+      ]
+    },
+    {
+      "word": "expanded",
+      "pos": "adj.",
+      "meanings": [
+        "扩大的，扩展的，展开的",
+        "（材料）发泡的，多孔的",
+        "（金属板）网眼的，钢板网状的"
+      ]
+    },
+    {
+      "word": "expansive",
+      "pos": "adj.",
+      "meanings": [
+        "广阔的",
+        "广泛的",
+        "扩张的，发展的"
+      ]
+    },
+    {
+      "word": "estimation",
+      "pos": "n.",
+      "meanings": [
+        "估计，估算",
+        "判断，评价",
+        "尊重，尊敬"
+      ]
+    },
+    {
+      "word": "generalize",
+      "pos": "vi.",
+      "meanings": [
+        "概括，归纳",
+        "推广，普及",
+        "笼统地表达"
+      ]
+    },
+    {
+      "word": "generator",
+      "pos": "n.",
+      "meanings": [
+        "发电机",
+        "产生者",
+        "电力公司"
+      ]
+    },
+    {
+      "word": "strained",
+      "pos": "adj.",
+      "meanings": [
+        "紧张的，忧虑的",
+        "勉强的，不自然的",
+        "牵强附会的"
+      ]
+    },
+    {
+      "word": "graining",
+      "pos": "n.",
+      "meanings": [
+        "（木、皮革等表面的）纹理，纹路",
+        "漆纹理（仿木纹涂饰）",
+        "粒化，颗粒化（赛车中指轮胎粒化）"
+      ]
+    },
+    {
+      "word": "visionary",
+      "pos": "adj.",
+      "meanings": [
+        "有眼力的，有远见卓识的",
+        "（宗教）幻觉的",
+        "想象力丰富的，空想的"
+      ]
+    },
+    {
+      "word": "visualize",
+      "pos": "vi.",
+      "meanings": [
+        "想象，使形象化",
+        "使可见，使显现"
+      ]
+    },
+    {
+      "word": "real",
+      "pos": "adj.",
+      "meanings": [
+        "实际存在的，非想象的",
+        "名副其实的",
+        "真正的，真实的"
+      ]
+    },
+    {
+      "word": "realization",
+      "pos": "n.",
+      "meanings": [
+        "认识，领悟",
+        "（目标等的）实现",
+        "变现，变卖"
+      ]
+    },
+    {
+      "word": "realize",
+      "pos": "vt.",
+      "meanings": [
+        "了解，意识到",
+        "（所担心的事）发生，产生（be realized）",
+        "实现（目标、梦想等）"
+      ]
+    },
+    {
+      "word": "realized",
+      "pos": "adj.",
+      "meanings": [
+        "已实现的，已完成的（realised 的美式拼写）",
+        "realize 的过去式和过去分词（英式拼写亦作 realised）：意识到，认识到，理解",
+        "实现，达成"
+      ]
+    },
+    {
+      "word": "really",
+      "pos": "adv.",
+      "meanings": [
+        "真正地，事实上",
+        "确实的，的确（用于加强语气）",
+        "很，十分"
+      ]
+    },
+    {
+      "word": "salt",
+      "pos": "n.",
+      "meanings": [
+        "盐，食盐（=common salt）",
+        "（化学）盐",
+        "盐状物（用于某种特殊目的的物质或药品）（salts）"
+      ]
+    },
+    {
+      "word": "salted",
+      "pos": "adj.",
+      "meanings": [
+        "加盐的，含盐的，咸的",
+        "盐腌的，腌制的",
+        "加盐于"
+      ]
+    },
+    {
+      "word": "urbanization",
+      "pos": "n.",
+      "meanings": [
+        "城市化，都市化"
+      ]
+    },
+    {
+      "word": "urbanize",
+      "pos": "vt.",
+      "meanings": [
+        "使城市化，使都市化",
+        "使文雅"
+      ]
+    },
+    {
+      "word": "urbanized",
+      "pos": "adj.",
+      "meanings": [
+        "城市化的，都市化的",
+        "使城市化（urbanize 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "bombing",
+      "pos": "n.",
+      "meanings": [
+        "轰炸，投弹",
+        "炸弹袭击事件（尤指恐怖袭击）",
+        "轰炸，投弹，轰击"
+      ]
+    },
+    {
+      "word": "flavoring",
+      "pos": "n.",
+      "meanings": [
+        "调味品，调味料（美国英语",
+        "英国英语作 flavouring）",
+        "给……调味，加味于……（flavor 的现在分词和动名词）"
+      ]
+    },
+    {
+      "word": "flavour",
+      "pos": "n.",
+      "meanings": [
+        "特色，特点",
+        "调味品，调味香料",
+        "种类"
+      ]
+    },
+    {
+      "word": "flavouring",
+      "pos": "n.",
+      "meanings": [
+        "香料，调味料",
+        "给……调味，加味（flavour 的 ing 形式）"
+      ]
+    },
+    {
+      "word": "fertile",
+      "pos": "adj.",
+      "meanings": [
+        "肥沃的，富饶的",
+        "可繁殖的，能结果的",
+        "能产生好结果的，促进的"
+      ]
+    },
+    {
+      "word": "nutrient",
+      "pos": "n.",
+      "meanings": [
+        "养分，营养物",
+        "营养的，滋养的"
+      ]
+    },
+    {
+      "word": "organizational",
+      "pos": "adj.",
+      "meanings": [
+        "组织的，安排的",
+        "有关组织（或机构）的",
+        "（组织或机构）结构的"
+      ]
+    },
+    {
+      "word": "digestion",
+      "pos": "n.",
+      "meanings": [
+        "消化",
+        "消化能力",
+        "（使用酶或溶剂的）分解，提炼"
+      ]
+    },
+    {
+      "word": "digestive",
+      "pos": "adj.",
+      "meanings": [
+        "消化的，与消化有关的",
+        "助消化的食物（或药物）",
+        "（全麦）消化饼干"
+      ]
+    },
+    {
+      "word": "essence",
+      "pos": "n.",
+      "meanings": [
+        "本质，要素",
+        "香精，香料",
+        "【名】 （Essence）（英）埃森丝（人名）"
+      ]
+    },
+    {
+      "word": "mine",
+      "pos": "n.",
+      "meanings": [
+        "我的",
+        "我的家",
+        "矿，矿井"
+      ]
+    },
+    {
+      "word": "grocer",
+      "pos": "n.",
+      "meanings": [
+        "食品杂货商",
+        "食品杂货店"
+      ]
+    },
+    {
+      "word": "deep",
+      "pos": "adj.",
+      "meanings": [
+        "深的，厚的",
+        "纵深的，宽的",
+        "有……深的"
+      ]
+    },
+    {
+      "word": "deeply",
+      "pos": "adv.",
+      "meanings": [
+        "很，非常",
+        "深刻地，深沉地",
+        "至深处"
+      ]
+    },
+    {
+      "word": "rooted",
+      "pos": "adj.",
+      "meanings": [
+        "根深蒂固的",
+        "植根于…的，源于…的（be rooted in）",
+        "生根的，有根的（植物、插条等）"
+      ]
+    },
+    {
+      "word": "rooting",
+      "pos": "adj.",
+      "meanings": [
+        "生根的",
+        "（植物、插条等）生根或使……生根",
+        "使固定，使……站立不动"
+      ]
+    },
+    {
+      "word": "entire",
+      "pos": "adj.",
+      "meanings": [
+        "全部的，整个的",
+        "完全的，绝对的",
+        "（公马）未经阉割的"
+      ]
+    },
+    {
+      "word": "entirety",
+      "pos": "n.",
+      "meanings": [
+        "全部，整体"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "fit",
+      "pos": "adj.",
+      "meanings": [
+        "适合，合身",
+        "适应，合得来",
+        "可容纳，装进"
+      ]
+    },
+    {
+      "word": "fitted",
+      "pos": "adj.",
+      "meanings": [
+        "合身的，紧身的，订做的",
+        "合适的",
+        "装有……的，配备……的"
+      ]
+    },
+    {
+      "word": "fitting",
+      "pos": "n.",
+      "meanings": [
+        "配件，附件",
+        "试穿，试衣",
+        "可移动的定位安装家具"
+      ]
+    },
+    {
+      "word": "box",
+      "pos": "n.",
+      "meanings": [
+        "盒，箱，匣",
+        "（戏院的）包厢，（法庭的）专席",
+        "小亭，岗亭"
+      ]
+    },
+    {
+      "word": "boxed",
+      "pos": "adj.",
+      "meanings": [
+        "盒装的，整盒出售的",
+        "加框的，用方框标出的",
+        "被困住的，被束缚的（常作 boxed in）"
+      ]
+    },
+    {
+      "word": "eventful",
+      "pos": "adj.",
+      "meanings": [
+        "充满大事的，多变故的",
+        "重大的，重要的"
+      ]
+    },
+    {
+      "word": "eventual",
+      "pos": "adj.",
+      "meanings": [
+        "最终的，结局的",
+        "有条件的"
+      ]
+    },
+    {
+      "word": "skiing",
+      "pos": "n.",
+      "meanings": [
+        "滑雪运动，滑水运动",
+        "滑雪，滑水（ski 的现在分词形式）"
+      ]
+    },
+    {
+      "word": "hostess",
+      "pos": "n.",
+      "meanings": [
+        "女主人，女东道主",
+        "女主持人",
+        "（餐馆的）女迎宾，女门迎"
+      ]
+    },
+    {
+      "word": "tracked",
+      "pos": "adj.",
+      "meanings": [
+        "有履带的，履带式的",
+        "被跟踪的，被追踪的",
+        "跟踪，追踪，追查（track 的过去式和过去分词）"
+      ]
+    },
+    {
+      "word": "tracking",
+      "pos": "n.",
+      "meanings": [
+        "追踪，跟踪",
+        "（排版）字距",
+        "跟踪，追踪（track 的现在分词或动名词）"
+      ]
+    },
+    {
+      "word": "gymnasium",
+      "pos": "n.",
+      "meanings": [
+        "体育馆，健身房"
+      ]
+    },
+    {
+      "word": "sweater",
+      "pos": "n.",
+      "meanings": [
+        "针织套衫，毛线衫",
+        "大量出汗的人",
+        "发汗剂"
+      ]
+    },
+    {
+      "word": "sweating",
+      "pos": "n.",
+      "meanings": [
+        "出汗",
+        "（人）拼命干，辛苦工作",
+        "担心，焦虑"
+      ]
+    },
+    {
+      "word": "legendary",
+      "pos": "adj.",
+      "meanings": [
+        "非常有名的，大名鼎鼎的",
+        "传说（中）的"
+      ]
+    },
+    {
+      "word": "athletic",
+      "pos": "adj.",
+      "meanings": [
+        "运动的，体育的",
+        "强壮的，健壮的",
+        "运动员用的"
+      ]
+    },
+    {
+      "word": "mastery",
+      "pos": "n.",
+      "meanings": [
+        "精通，熟练掌握",
+        "控制，驾驭"
+      ]
+    },
+    {
+      "word": "honor",
+      "pos": "n.",
+      "meanings": [
+        "荣誉，光荣",
+        "名誉，信用，正直",
+        "殊荣，荣幸"
+      ]
+    },
+    {
+      "word": "honorary",
+      "pos": "adj.",
+      "meanings": [
+        "荣誉的",
+        "（职位）无报酬的，义务的",
+        "（成员）名誉的"
+      ]
+    },
+    {
+      "word": "honored",
+      "pos": "adj.",
+      "meanings": [
+        "光荣的，荣幸的",
+        "受尊敬的",
+        "（票据）已承兑或付款的"
+      ]
+    },
+    {
+      "word": "honourable",
+      "pos": "adj.",
+      "meanings": [
+        "可敬的，值得敬佩的",
+        "品格高尚的",
+        "保护声誉的，体面的"
+      ]
+    },
+    {
+      "word": "glorious",
+      "pos": "adj.",
+      "meanings": [
+        "光荣的，值得称道的",
+        "辉煌的，绚丽的",
+        "极其愉快的"
+      ]
+    },
+    {
+      "word": "injurious",
+      "pos": "adj.",
+      "meanings": [
+        "有害的，致伤的",
+        "中伤的，诽谤的"
+      ]
+    },
+    {
+      "word": "strong",
+      "pos": "adj.",
+      "meanings": [
+        "强壮的，健壮的",
+        "坚固的，结实的",
+        "坚强的，有主见的"
+      ]
+    },
+    {
+      "word": "fail",
+      "pos": "n.",
+      "meanings": [
+        "失败",
+        "未能做到，未能做",
+        "辜负，使失望"
+      ]
+    },
+    {
+      "word": "failed",
+      "pos": "adj.",
+      "meanings": [
+        "失败的",
+        "难以为继的",
+        "有故障的"
+      ]
+    },
+    {
+      "word": "failing",
+      "pos": "n.",
+      "meanings": [
+        "弱点，缺点",
+        "衰退的，衰弱的",
+        "衰老的"
+      ]
+    },
+    {
+      "word": "competing",
+      "pos": "adj.",
+      "meanings": [
+        "竞争",
+        "争夺",
+        "参赛（compete 的现在分词）"
+      ]
+    },
+    {
+      "word": "competition",
+      "pos": "n.",
+      "meanings": [
+        "竞争",
+        "比赛，竞赛",
+        "竞争者，对手"
+      ]
+    },
+    {
+      "word": "competitive",
+      "pos": "adj.",
+      "meanings": [
+        "竞争的",
+        "好竞争的，好胜的",
+        "有竞争力的"
+      ]
+    },
+    {
+      "word": "competitor",
+      "pos": "n.",
+      "meanings": [
+        "竞争者，对手",
+        "选手，参赛者"
+      ]
+    },
+    {
+      "word": "pretence",
+      "pos": "n.",
+      "meanings": [
+        "假象，伪装",
+        "借口，托词",
+        "装扮游戏角色"
+      ]
+    },
+    {
+      "word": "pretended",
+      "pos": "adj.",
+      "meanings": [
+        "假装的，虚假的",
+        "假装，佯装",
+        "（游戏中）装扮"
+      ]
+    },
+    {
+      "word": "pretense",
+      "pos": "n.",
+      "meanings": [
+        "假象，伪装",
+        "借口，托词",
+        "装扮游戏角色"
+      ]
+    },
+    {
+      "word": "millionaire",
+      "pos": "n.",
+      "meanings": [
+        "富豪，百万富翁"
+      ]
+    },
+    {
+      "word": "cheating",
+      "pos": "n.",
+      "meanings": [
+        "作弊，舞弊",
+        "欺骗，行骗",
+        "欺骗的，不诚实的"
+      ]
+    },
+    {
+      "word": "dietary",
+      "pos": "adj.",
+      "meanings": [
+        "饮食的",
+        "规定（或限制）的饮食"
+      ]
+    },
+    {
+      "word": "dieting",
+      "pos": "n.",
+      "meanings": [
+        "节食，节食减肥",
+        "节食",
+        "给……规定饮食（diet 的现在分词）"
+      ]
+    },
+    {
+      "word": "jogging",
+      "pos": "n.",
+      "meanings": [
+        "慢跑锻炼",
+        "慢跑",
+        "轻推，轻撞"
+      ]
+    },
+    {
+      "word": "stressful",
+      "pos": "adj.",
+      "meanings": [
+        "紧张的，压力大的"
+      ]
+    },
+    {
+      "word": "err",
+      "pos": "vi.",
+      "meanings": [
+        "犯错，出错",
+        "作恶，犯罪"
+      ]
+    },
+    {
+      "word": "erring",
+      "pos": "adj.",
+      "meanings": [
+        "犯错误的，做错的，错误的",
+        "不忠的，偏离正道的，失足的",
+        "犯错误，出错"
+      ]
+    }
+  ]
+}
