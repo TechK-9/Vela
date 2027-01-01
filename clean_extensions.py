@@ -34,9 +34,6 @@ PROJECT_DIR = Path(__file__).resolve().parent
 REPORT_PATH = PROJECT_DIR / "exports" / "extension_cleanup_report.csv"
 BACKUP_ROOT = PROJECT_DIR / "backups"
 
-INFLECTION_SUFFIXES = (
-    "s", "es", "ies", "ed", "d", "ied", "ing", "ying", "er", "est", "ers",
-)
 
 
 def _normalize_spelling(word: str) -> str:
@@ -50,30 +47,45 @@ def _normalize_spelling(word: str) -> str:
     )
 
 
-def is_inflection(base: str, word: str) -> bool:
-    """判断 word 是否只是 base 的屈折变化或拼写变体。"""
+PLURAL_SUFFIXES = ("s", "es", "ies")
+COMPARATIVE_SUFFIXES = ("er", "est", "ers")
+NOUN_OR_VERB = ("n.", "v.", "vt.", "vi.")
+ADJ_OR_ADV = ("adj.", "adv.")
+
+
+def _suffix_hit(base: str, word: str, suffix: str) -> bool:
+    """判断 word 是否等于 base 加该后缀（含去 e、双写、y 变 i 三种拼写规则）。"""
+    if word == base + suffix:
+        return True
+    if base.endswith("e") and word == base[:-1] + suffix:
+        return True
+    # 双写辅音，如 stop -> stopped
+    if word == base + base[-1] + suffix:
+        return True
+    # 辅音 + y 结尾，如 carry -> carried
+    if base.endswith("y") and word == base[:-1] + "i" + suffix:
+        return True
+    return False
+
+
+def is_inflection(base: str, word: str, pos: str = "") -> bool:
+    """判断 word 是否只是 base 的屈折变化或拼写变体。
+
+    只把「复数/三单」和「比较级/最高级」视为屈折：
+    explorer、defender 这类 -er 施事名词是有用派生词，保留。
+    """
     b, x = base.casefold(), word.casefold()
     if b == x:
         return True
     if _normalize_spelling(b) == _normalize_spelling(x):
         return True
-    for suffix in INFLECTION_SUFFIXES:
-        if x == b + suffix:
+    if pos in NOUN_OR_VERB and not x.endswith("ics"):
+        if any(_suffix_hit(b, x, suffix) for suffix in PLURAL_SUFFIXES):
             return True
-        if b.endswith("e") and x == b[:-1] + suffix:
-            return True
-        # 双写辅音，如 stop -> stopped
-        if x == b + b[-1] + suffix:
-            return True
-        # 辅音 + y 结尾，如 carry -> carried
-        if b.endswith("y") and x == b[:-1] + "i" + suffix:
+    if pos in ADJ_OR_ADV:
+        if any(_suffix_hit(b, x, suffix) for suffix in COMPARATIVE_SUFFIXES):
             return True
     return False
-
-
-def is_form_like(word: str) -> bool:
-    """-ing / -ed 结尾多由词典关系带出的分词形式，作为单词记忆价值低。"""
-    return word.casefold().endswith(("ing", "ed"))
 
 
 def _exam_tagged(tags) -> bool:
@@ -84,10 +96,8 @@ def classify(entry: dict, member: dict) -> tuple[bool, str]:
     """返回 (是否保留, 原因)。"""
     base = entry.get("word", "")
     word = member.get("word", "")
-    if is_inflection(base, word):
+    if is_inflection(base, word, member.get("pos", "")):
         return False, "屈折或拼写变体"
-    if is_form_like(word):
-        return False, "分词形式（-ing/-ed）"
     if member.get("tier") != "core":
         return False, "非核心派生（extra）"
     if " " in base or "-" in base:
