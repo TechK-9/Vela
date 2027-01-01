@@ -44,6 +44,24 @@ jobs:
         run: |
           python -c "import main; print('import main 成功')"
 
+      - name: Align flet dependency with probe version
+        env:
+          FLET_VERSION: ${{ inputs.flet_version }}
+        run: |
+          python - <<'PY'
+          import os
+          import pathlib
+          import re
+
+          version = os.environ["FLET_VERSION"]
+          path = pathlib.Path("pyproject.toml")
+          text = path.read_text(encoding="utf-8")
+          # 仅本次 CI 工作副本内对齐版本，不改仓库内容
+          text = re.sub(r'dependencies = \[[^\]]*\]', f'dependencies = ["flet=={version}"]', text)
+          path.write_text(text, encoding="utf-8")
+          print(text)
+          PY
+
       - name: Generate seed data
         run: python make_seed.py
 
