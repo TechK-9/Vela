@@ -8,6 +8,7 @@ venv/
 # 打包产物
 build/
 dist/
+*.spec
 
 # 个人练习数据（不纳入版本库）
 settings.json
