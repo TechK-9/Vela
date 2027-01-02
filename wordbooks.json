@@ -370,6 +370,11 @@
       "id": "book_d4bbd4b3",
       "name": "选修四 Unit 5 · 拓展",
       "file": "wordbooks/book_d4bbd4b3.json"
+    },
+    {
+      "id": "book_9f457a34",
+      "name": "高考 3500 · 缺口",
+      "file": "wordbooks/book_9f457a34.json"
     }
   ],
   "groups": [
@@ -577,6 +582,13 @@
         "book_d4bbd4b3"
       ],
       "parent_id": "group_d930b230"
+    },
+    {
+      "id": "group_cfb1a455",
+      "name": "高考",
+      "book_ids": [
+        "book_9f457a34"
+      ]
     }
   ]
 }
