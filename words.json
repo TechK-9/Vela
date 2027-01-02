@@ -3,18 +3,48 @@
   "words": [
     {
       "word": "possess",
-      "pos": "vt.",
+      "pos": "vt./vi.",
       "meanings": [
         "拥有",
-        "具有"
+        "具有",
+        "具有（品质或能力）"
+      ],
+      "senses": [
+        {
+          "pos": "vt.",
+          "meaning": "拥有"
+        },
+        {
+          "pos": "vt.",
+          "meaning": "具有"
+        },
+        {
+          "pos": "vt./vi.",
+          "meaning": "具有（品质或能力）"
+        }
       ]
     },
     {
       "word": "provide",
-      "pos": "vt.",
+      "pos": "vt./vi.",
       "meanings": [
         "提供",
-        "供应"
+        "供应",
+        "配备，准备好"
+      ],
+      "senses": [
+        {
+          "pos": "vt.",
+          "meaning": "提供"
+        },
+        {
+          "pos": "vt.",
+          "meaning": "供应"
+        },
+        {
+          "pos": "vt./vi.",
+          "meaning": "配备，准备好"
+        }
       ]
     },
     {
@@ -35,10 +65,25 @@
     },
     {
       "word": "encourage",
-      "pos": "vt.",
+      "pos": "vt./vi.",
       "meanings": [
         "鼓励",
-        "鼓舞"
+        "鼓舞",
+        "刺激，促进"
+      ],
+      "senses": [
+        {
+          "pos": "vt.",
+          "meaning": "鼓励"
+        },
+        {
+          "pos": "vt.",
+          "meaning": "鼓舞"
+        },
+        {
+          "pos": "vt./vi.",
+          "meaning": "刺激，促进"
+        }
       ]
     },
     {
@@ -46,23 +91,54 @@
       "pos": "adj.",
       "meanings": [
         "频繁的",
-        "经常的"
+        "经常的",
+        "间隔很近的"
       ]
     },
     {
       "word": "recognize",
-      "pos": "vt.",
+      "pos": "vt./vi.",
       "meanings": [
         "认出",
-        "承认"
+        "承认",
+        "表扬，表彰"
+      ],
+      "senses": [
+        {
+          "pos": "vt.",
+          "meaning": "认出"
+        },
+        {
+          "pos": "vt.",
+          "meaning": "承认"
+        },
+        {
+          "pos": "vt./vi.",
+          "meaning": "表扬，表彰"
+        }
       ]
     },
     {
       "word": "remain",
-      "pos": "vi.",
+      "pos": "vi./vt.",
       "meanings": [
         "保持",
-        "剩下"
+        "剩下",
+        "仍需去做（或处理）"
+      ],
+      "senses": [
+        {
+          "pos": "vi.",
+          "meaning": "保持"
+        },
+        {
+          "pos": "vi.",
+          "meaning": "剩下"
+        },
+        {
+          "pos": "vt./vi.",
+          "meaning": "仍需去做（或处理）"
+        }
       ]
     },
     {
